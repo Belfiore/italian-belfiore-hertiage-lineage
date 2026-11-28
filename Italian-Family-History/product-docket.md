@@ -94,7 +94,7 @@ Multiple rounds of corrections and additions based on:
 - User providing new family information (additional children, corrected relationships)
 - Discovery of new documents during research
 - Factual corrections from Italian civil records
-- Adding newly found family members (Beth, Karen, Violet, Patricia Fleming's children)
+- Adding newly found family members (Beth, Karen, Patricia Fleming's children, and a baby)
 - Integrating PDF documents with inline viewers
 
 ---
