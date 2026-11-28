@@ -5,7 +5,7 @@
  "engine": {
   "channel": "stable"
  },
- "admin": {"enabled": true},
+ "admin": {"enabled": true, "configPath": "Italian-Family-History/site.config.json"},
  "timeline": {
   "enabled": true
  },
