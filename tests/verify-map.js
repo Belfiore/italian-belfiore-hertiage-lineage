@@ -89,9 +89,10 @@ function serve() {
     const disc = fs.readFileSync(path.join(DIST, 'discoveries.html'), 'utf8');
     check(!/class="tl-conf"/.test(disc), 'Discoveries does not draw confidence labels');
     check(/class="tl-source" href="https:\/\/antenati\.cultura\.gov\.it\//.test(disc), 'a Discoveries source with a web address is a link');
-    check(disc.includes('id="tl-lang-de"'), 'Discoveries has a German copy of the page');
+    check(!disc.includes('id="tl-lang-de"'), 'Discoveries has no German copy of the page');
     const builtCfg = fs.readFileSync(path.join(DIST, 'site-config.js'), 'utf8');
-    check(/"visitor"/.test(builtCfg) && /"language"/.test(builtCfg) && !/"access"/.test(builtCfg), 'visitor identity and English plus German are on, and the password gate stays off');
+    const langOnlyEn = !/"language"/.test(builtCfg) || /"available":\s*\[\s*"en"\s*\]/.test(builtCfg);
+    check(/"visitor"/.test(builtCfg) && langOnlyEn && !/"access"/.test(builtCfg), 'visitor identity is on, the site is English only, and the password gate stays off');
 
     const srv = await serve();
     const base = 'http://127.0.0.1:' + srv.address().port + '/';
@@ -285,12 +286,13 @@ function serve() {
     await de.goto(base + 'tree-canvas.html#/person/michael-belfiore');
     await de.waitForFunction(() => window.__tree && __tree.S.drawerFor === 'michael-belfiore' && document.querySelector('#drawerBody .pf-story, #drawerBody .story, #drawerBody p'), null, { timeout: 20000 });
     const deStory = await de.evaluate(() => document.querySelector('#drawerBody').innerText);
-    check(/Musterung/.test(deStory) && !/registered for the draft/.test(deStory), 'Michael\'s profile is in German when DE is chosen', deStory.slice(0, 180));
-    await de.waitForFunction(() => /familienkarte/i.test(document.querySelector('nav.main-nav').innerText), null, { timeout: 5000 });
-    check(true, 'the navigation uses the German labels');
+    check(/registered for the draft/.test(deStory) && !/Musterung/.test(deStory), 'Michael\'s profile stays in English when a leftover DE choice is in the browser', deStory.slice(0, 180));
+    const navText = await de.evaluate(() => (document.querySelector('nav.main-nav') || document.querySelector('nav') || document.body).innerText);
+    check(/Family Map/i.test(navText) && !/Familienkarte/i.test(navText), 'the navigation stays in English', navText.slice(0, 180));
     await de.goto(base + 'discoveries.html');
-    await de.waitForFunction(() => [...document.querySelectorAll('.tl-root .tl-headline')].some(h => /steigt noch immer/.test(h.textContent)), null, { timeout: 5000 });
-    check(true, 'Discoveries headlines are in German');
+    await de.waitForFunction(() => document.querySelectorAll('.tl-root .tl-headline').length > 0, null, { timeout: 10000 });
+    const deHead = await de.evaluate(() => [...document.querySelectorAll('.tl-root .tl-headline')].map(h => h.textContent).join('\n'));
+    check(!/steigt noch immer/.test(deHead), 'Discoveries headlines stay in English', deHead.slice(0, 180));
     await de.goto(base + 'map.html?place=41-brook-street');
     await de.waitForFunction(() => window.FM && FM.ready, null, { timeout: 30000 });
     await de.waitForTimeout(600);
@@ -299,7 +301,7 @@ function serve() {
         const c = document.querySelector('#panelBody .chip[data-person="leonardantonio-belfiore"] .chip-vp');
         return c ? c.textContent : '';
     });
-    check(/Urgroßvater|Ururgroßvater/.test(deRel), 'the map\'s German relationship matches the tree\'s words', deRel);
+    check(!/Urgroßvater|Ururgroßvater/.test(deRel), 'the map\'s relationship stays in English', deRel);
     await deCtx.close();
 
     for (const [w, h] of [[1440, 900], [820, 1180], [390, 844]]) {
