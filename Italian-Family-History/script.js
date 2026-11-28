@@ -297,7 +297,7 @@ const personData = {
         name: "Seb Belfiore",
         subtitle: "Fifth Generation — Davis Island, Tampa",
         tags: ["You", "5th Generation", "Tampa FL"],
-        description: `Seb Belfiore was born in 1991 in the United Kingdom. He holds dual US/UK citizenship. He is a product designer living on Davis Island, Tampa, FL. He married Valeria (German). He is the great-great-grandson of Anthony and Maria Belfiore — the immigrants from San Bartolomeo in Galdo. Through his father Robert, grandfather Joseph, great-grandfather Michael, and great-great-grandparents Anthony and Maria, the line stretches back five generations to the mountains of Campania. His son Enzo, born January 2026, carries the name into the sixth generation.`,
+        description: `Seb Belfiore was born in 1991 in the United Kingdom. He holds dual US/UK citizenship. He is a product designer living on Davis Island, Tampa, FL. He married Valeria (German). He is the great-great-grandson of Anthony and Maria Belfiore — the immigrants from San Bartolomeo in Galdo. Through his father Robert, grandfather Joseph, great-grandfather Michael, and great-great-grandparents Anthony and Maria, the line stretches back five generations to the mountains of Campania. They have a baby.`,
         details: {
             "Born": "1991, United Kingdom",
             "Citizenship": "UK, US (dual)",
@@ -311,37 +311,30 @@ const personData = {
         name: "Valeria Belfiore",
         subtitle: "Seb's Wife — German",
         tags: ["Spouse", "German", "Tampa FL"],
-        description: `Valeria Belfiore is the wife of Seb Belfiore and the mother of Enzo Belfiore. She is German. Together with Seb, she lives on Davis Island, Tampa, FL. Enzo, born January 2026, holds triple citizenship — US, UK, and German — with the German citizenship coming through Valeria.`,
+        description: `Valeria Belfiore is the wife of Seb Belfiore. She is German. Together with Seb, she lives on Davis Island, Tampa, FL. They have a baby.`,
         details: {
             "Husband": "Seb Belfiore",
-            "Son": "Enzo Belfiore (b. January 2026)",
+            "Child": "A baby",
             "Nationality": "German",
             "Residence": "Davis Island, Tampa, FL"
         }
     },
-    enzo: {
-        name: "Enzo Belfiore",
-        subtitle: "Sixth Generation — Born January 2026",
-        tags: ["6th Generation", "Tampa FL", "Triple Citizenship"],
-        description: `Enzo Belfiore was born in January 2026 in Tampa, Florida, to Seb and Valeria Belfiore. He holds triple citizenship: US, UK, and German — the German citizenship through his mother Valeria. Named in the Italian tradition, he is the sixth generation from the immigrants Anthony and Maria. His great-great-great-grandparents left a mountain town in southern Italy in the 1890s. Six generations later, the Belfiore name continues on the Gulf Coast of Florida. His cousin Violet is the daughter of Alexander and Lauren Belfiore.`,
+    "baby-seb-valeria": {
+        name: "Baby",
+        subtitle: "A baby",
+        tags: ["6th Generation"],
+        description: `A baby.`,
         details: {
-            "Born": "January 2026, Tampa, FL",
-            "Parents": "Seb & Valeria Belfiore",
-            "Citizenship": "US, UK, German (triple)",
-            "Cousin": "Violet Belfiore",
-            "Heritage": "6th generation from the immigrants"
+            "Parents": "Seb & Valeria Belfiore"
         }
     },
-    violet: {
-        name: "Violet Belfiore",
-        subtitle: "Sixth Generation — Alexander & Lauren's Daughter",
-        tags: ["6th Generation", "Enzo's Cousin"],
-        description: `Violet Belfiore is the daughter of Alexander and Lauren Belfiore. She is Enzo's cousin — together they represent the sixth generation of Belfiores from the immigrants Leonardantonio and Maria Donata Circelli.`,
+    "baby-alexander-lauren": {
+        name: "Baby",
+        subtitle: "A baby",
+        tags: ["6th Generation"],
+        description: `A baby.`,
         details: {
-            "Father": "Alexander Belfiore",
-            "Mother": "Lauren Belfiore",
-            "Cousin": "Enzo Belfiore",
-            "Heritage": "6th generation from the immigrants"
+            "Parents": "Alexander & Lauren Belfiore"
         }
     },
     lena: {
@@ -527,12 +520,12 @@ const personData = {
         name: "Alexander Belfiore",
         subtitle: "b. 1989 — Seb's Brother",
         tags: ["Generation 5", "Robert's Son"],
-        description: `Alexander Belfiore was born in 1989 in the United Kingdom. He is the son of Robert Belfiore and Seb's older brother. He married Lauren Belfiore. They have a daughter, Violet — Enzo's cousin.`,
+        description: `Alexander Belfiore was born in 1989 in the United Kingdom. He is the son of Robert Belfiore and Seb's older brother. He married Lauren Belfiore. They have a baby.`,
         details: {
             "Born": "1989, United Kingdom",
             "Father": "Robert Belfiore",
             "Wife": "Lauren Belfiore",
-            "Daughter": "Violet Belfiore",
+            "Child": "A baby",
             "Sibling": "Seb Belfiore"
         }
     },
@@ -540,10 +533,10 @@ const personData = {
         name: "Lauren Belfiore",
         subtitle: "Alexander's Wife",
         tags: ["Spouse", "Generation 5"],
-        description: `Lauren Belfiore is the wife of Alexander Belfiore (Seb's brother). They have a daughter, Violet.`,
+        description: `Lauren Belfiore is the wife of Alexander Belfiore (Seb's brother). They have a baby.`,
         details: {
             "Husband": "Alexander Belfiore",
-            "Daughter": "Violet Belfiore"
+            "Child": "A baby"
         }
     },
     karen: {

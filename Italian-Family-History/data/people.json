@@ -11588,7 +11588,7 @@
     "robert-belfiore"
    ],
    "children": [
-    "enzo-belfiore"
+    "baby-seb-valeria"
    ],
    "spouses": [
     {
@@ -11630,8 +11630,8 @@
    "occupations": [],
    "immigration": null,
    "cardPlace": null,
-   "summary": "Seb's wife and Enzo's mother.",
-   "story": "Seb's wife and Enzo's mother.[^family-knowledge]",
+   "summary": "Seb's wife.",
+   "story": "Seb's wife.[^family-knowledge]",
    "timeline": [],
    "facts": [],
    "media": [],
@@ -11639,7 +11639,7 @@
    "relatedPages": [],
    "parents": [],
    "children": [
-    "enzo-belfiore"
+    "baby-seb-valeria"
    ],
    "spouses": [
     {
@@ -11659,8 +11659,8 @@
    "photo": null,
    "portrait": null,
    "isLiving": true,
-   "summary_de": "Sebs Ehefrau und Mutter von Enzo.",
-   "story_de": "Sebs Ehefrau und Mutter von Enzo.[^family-knowledge]",
+   "summary_de": "Sebs Ehefrau.",
+   "story_de": "Sebs Ehefrau.[^family-knowledge]",
    "disambiguator_de": "Sebs Ehefrau"
   },
   {
@@ -11690,7 +11690,7 @@
     "robert-belfiore"
    ],
    "children": [
-    "violet-belfiore"
+    "baby-alexander-lauren"
    ],
    "spouses": [
     {
@@ -11732,8 +11732,8 @@
    "occupations": [],
    "immigration": null,
    "cardPlace": null,
-   "summary": "Alexander Belfiore's wife and Violet's mother.",
-   "story": "Alexander Belfiore's wife and Violet's mother.[^family-knowledge]",
+   "summary": "Alexander Belfiore's wife.",
+   "story": "Alexander Belfiore's wife.[^family-knowledge]",
    "timeline": [],
    "facts": [],
    "media": [],
@@ -11741,7 +11741,7 @@
    "relatedPages": [],
    "parents": [],
    "children": [
-    "violet-belfiore"
+    "baby-alexander-lauren"
    ],
    "spouses": [
     {
@@ -11761,8 +11761,8 @@
    "photo": null,
    "portrait": null,
    "isLiving": true,
-   "summary_de": "Ehefrau von Alexander Belfiore und Mutter von Violet.",
-   "story_de": "Ehefrau von Alexander Belfiore und Mutter von Violet.[^family-knowledge]",
+   "summary_de": "Ehefrau von Alexander Belfiore.",
+   "story_de": "Ehefrau von Alexander Belfiore.[^family-knowledge]",
    "disambiguator_de": "Alexanders Ehefrau"
   },
   {
@@ -12039,11 +12039,12 @@
    "disambiguator_de": "Sohn von William und Susan"
   },
   {
-   "id": "enzo-belfiore",
-   "displayName": "Enzo Belfiore",
-   "disambiguator": "Seb & Valeria's son",
-   "givenNames": "Enzo",
-   "surname": "Belfiore",
+   "id": "baby-seb-valeria",
+   "displayName": "Baby",
+   "displayName_de": "Baby",
+   "disambiguator": null,
+   "givenNames": null,
+   "surname": null,
    "sex": "M",
    "generation": 7,
    "nameVariants": [],
@@ -12054,8 +12055,8 @@
    "occupations": [],
    "immigration": null,
    "cardPlace": null,
-   "summary": "Seb and Valeria's son.",
-   "story": "Seb and Valeria's son.[^family-knowledge]",
+   "summary": "A baby.",
+   "story": "A baby.[^family-knowledge]",
    "timeline": [],
    "facts": [],
    "media": [],
@@ -12073,16 +12074,17 @@
    "photo": null,
    "portrait": null,
    "isLiving": true,
-   "summary_de": "Sohn von Seb und Valeria.",
-   "story_de": "Sohn von Seb und Valeria.[^family-knowledge]",
-   "disambiguator_de": "Sohn von Seb und Valeria"
+   "summary_de": "Ein Baby.",
+   "story_de": "Ein Baby.[^family-knowledge]",
+   "disambiguator_de": null
   },
   {
-   "id": "violet-belfiore",
-   "displayName": "Violet Belfiore",
-   "disambiguator": "Alexander & Lauren's daughter",
-   "givenNames": "Violet",
-   "surname": "Belfiore",
+   "id": "baby-alexander-lauren",
+   "displayName": "Baby",
+   "displayName_de": "Baby",
+   "disambiguator": null,
+   "givenNames": null,
+   "surname": null,
    "sex": "F",
    "generation": 7,
    "nameVariants": [],
@@ -12093,8 +12095,8 @@
    "occupations": [],
    "immigration": null,
    "cardPlace": null,
-   "summary": "Alexander and Lauren Belfiore's daughter.",
-   "story": "Alexander and Lauren Belfiore's daughter.[^family-knowledge]",
+   "summary": "A baby.",
+   "story": "A baby.[^family-knowledge]",
    "timeline": [],
    "facts": [],
    "media": [],
@@ -12112,9 +12114,9 @@
    "photo": null,
    "portrait": null,
    "isLiving": true,
-   "summary_de": "Tochter von Alexander und Lauren Belfiore.",
-   "story_de": "Tochter von Alexander und Lauren Belfiore.[^family-knowledge]",
-   "disambiguator_de": "Tochter von Alexander und Lauren"
+   "summary_de": "Ein Baby.",
+   "story_de": "Ein Baby.[^family-knowledge]",
+   "disambiguator_de": null
   },
   {
    "id": "donato-circelli",

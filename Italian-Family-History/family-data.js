@@ -692,7 +692,7 @@ const FAMILY_DATA = {
             primaryLocation: 'Tampa, FL',
             confidence: 'verified',
             generation: 5,
-            notes: "Seb's wife. German. Mother of Enzo.",
+            notes: "Seb's wife. German.",
             source: 'Family knowledge'
         },
         {
@@ -815,29 +815,29 @@ const FAMILY_DATA = {
 
         /* ===== GENERATION 6 ===== */
         {
-            id: 'enzo',
-            firstName: 'Enzo',
-            lastName: 'Belfiore',
-            birthYear: 2026,
-            deathYear: null,
-            isLiving: true,
-            primaryLocation: 'Tampa, FL',
-            confidence: 'verified',
-            generation: 6,
-            notes: "6th generation from the Italian immigrants. Born January 2026 to Seb and Valeria. Triple citizenship: US, UK, German.",
-            source: 'Family knowledge'
-        },
-        {
-            id: 'violet',
-            firstName: 'Violet',
-            lastName: 'Belfiore',
+            id: 'baby-seb-valeria',
+            firstName: 'Baby',
+            lastName: null,
             birthYear: null,
             deathYear: null,
             isLiving: true,
-            primaryLocation: 'USA',
+            primaryLocation: null,
             confidence: 'verified',
             generation: 6,
-            notes: "Daughter of Alexander and Lauren Belfiore. Enzo's cousin.",
+            notes: "A baby.",
+            source: 'Family knowledge'
+        },
+        {
+            id: 'baby-alexander-lauren',
+            firstName: 'Baby',
+            lastName: null,
+            birthYear: null,
+            deathYear: null,
+            isLiving: true,
+            primaryLocation: null,
+            confidence: 'verified',
+            generation: 6,
+            notes: "A baby.",
             source: 'Family knowledge'
         }
     ],
@@ -956,13 +956,13 @@ const FAMILY_DATA = {
         { type: 'parent_child', fromPersonId: 'william', toPersonId: 'aidan' },
         { type: 'parent_child', fromPersonId: 'susan', toPersonId: 'aidan' },
 
-        // Seb & Valeria -> Enzo
-        { type: 'parent_child', fromPersonId: 'seb', toPersonId: 'enzo' },
-        { type: 'parent_child', fromPersonId: 'valeria', toPersonId: 'enzo' },
+        // Seb & Valeria -> a baby
+        { type: 'parent_child', fromPersonId: 'seb', toPersonId: 'baby-seb-valeria' },
+        { type: 'parent_child', fromPersonId: 'valeria', toPersonId: 'baby-seb-valeria' },
 
-        // Alexander & Lauren -> Violet
-        { type: 'parent_child', fromPersonId: 'alexander', toPersonId: 'violet' },
-        { type: 'parent_child', fromPersonId: 'lauren', toPersonId: 'violet' }
+        // Alexander & Lauren -> a baby
+        { type: 'parent_child', fromPersonId: 'alexander', toPersonId: 'baby-alexander-lauren' },
+        { type: 'parent_child', fromPersonId: 'lauren', toPersonId: 'baby-alexander-lauren' }
     ]
 };
 
