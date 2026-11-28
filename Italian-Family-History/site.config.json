@@ -62,7 +62,12 @@
     "styles.css"
    ]
   },
-  "ask": null
+  "ask": {
+   "file": "ask.html",
+   "title": "Ask Stuart | Belfiore & Circelli",
+   "description": "Stuart, the family archivist, answers questions about the Belfiore and Circelli families from the records on this site, with a link to each one.",
+   "stylesheets": ["styles.css"]
+  }
  },
  "nav": [
   {
@@ -99,6 +104,11 @@
    "href": "research.html",
    "label": "Research & Records",
    "label_de": "Forschung und Quellen"
+  },
+  {
+   "href": "ask.html",
+   "label": "Ask Stuart",
+   "label_de": "Stuart fragen"
   }
  ],
  "head": {
@@ -252,8 +262,12 @@
    }
   ]
  },
+ "stuart": {
+  "pages": ["index.html", "immigration.html", "golfing-brothers.html", "research.html"],
+  "generalPages": ["index.html", "research.html"]
+ },
  "widget": {
-  "enabled": false
+  "enabled": true
  },
  "publish": {
   "exclude": []
