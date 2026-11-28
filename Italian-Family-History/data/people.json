@@ -12042,7 +12042,6 @@
    "id": "baby-seb-valeria",
    "displayName": "Baby",
    "displayName_de": "Baby",
-   "disambiguator": null,
    "givenNames": null,
    "surname": null,
    "sex": "M",
@@ -12075,14 +12074,12 @@
    "portrait": null,
    "isLiving": true,
    "summary_de": "Ein Baby.",
-   "story_de": "Ein Baby.[^family-knowledge]",
-   "disambiguator_de": null
+   "story_de": "Ein Baby.[^family-knowledge]"
   },
   {
    "id": "baby-alexander-lauren",
    "displayName": "Baby",
    "displayName_de": "Baby",
-   "disambiguator": null,
    "givenNames": null,
    "surname": null,
    "sex": "F",
@@ -12115,8 +12112,7 @@
    "portrait": null,
    "isLiving": true,
    "summary_de": "Ein Baby.",
-   "story_de": "Ein Baby.[^family-knowledge]",
-   "disambiguator_de": null
+   "story_de": "Ein Baby.[^family-knowledge]"
   },
   {
    "id": "donato-circelli",
