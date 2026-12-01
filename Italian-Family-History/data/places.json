@@ -1,12 +1,12 @@
 {
  "meta": {
   "schemaVersion": 1,
-  "updated": "2026-11-26",
+  "updated": "2026-12-01",
   "homeRegion": "New Rochelle and New York",
   "note": "The places on the family map, one dataset for the whole site. Started as the address directory of 25 November 2026, brought up to date with main after pull requests 19 to 21, and checked place by place on 26 November 2026. Every place has coordinates and a coordinate source. A place whose street or building could not be found today is drawn as a circle over the town the record names, and its coordinateMethod says so.",
   "counts": {
-   "places": 106,
-   "events": 255,
+   "places": 112,
+   "events": 283,
    "people": 69,
    "voyages": 5,
    "published": 101,
@@ -6541,7 +6541,7 @@
    "standsTodaySource": "page-immigration",
    "todayNote": null,
    "status": "published",
-   "significance": "Michael Belfiore was buried here on 19 January 1952. Patricia Drew Hendrie and Francis Hennessy rest here too. The Immigration page gives 95 Kings Highway.",
+   "significance": "A shared burial ground for the Belfiore, Towey and Hennessy families of New Rochelle, and for the D'Onofrios and Drews who married into the Belfiores. The cemetery office, reading its interment books in November 2026, placed them in several family plots at 95 Kings Highway. Michael Belfiore's death certificate already gave his burial here on 19 January 1952.",
    "blurb": null,
    "blurbSourceIds": [
     "death-michael-1952",
@@ -6569,13 +6569,15 @@
      "pages": [],
      "recordCrops": [],
      "sourceIds": [
-      "death-michael-1952"
+      "death-michael-1952",
+      "holy-sepulchre-office-2026-11-27"
      ],
      "confidence": "confirmed",
      "familyStatement": false,
-     "summary": "Buried. Holy Sepulchre Cemetery, New Rochelle, January 19, 1952",
-     "note": null,
-     "summary_de": "Begraben. Holy Sepulchre Cemetery, New Rochelle, 19. Januar 1952"
+     "summary": "Buried at Holy Sepulchre Cemetery, New Rochelle, January 19, 1952, Section E-South, Ranges X and W, Plot 1, grave 3.",
+     "note": "Burial date from his death certificate. The cemetery books confirm the plot and grave but record no interment date for him. Plot owned by Mary D'Onofrio.",
+     "summary_de": "Begraben auf dem Holy Sepulchre Cemetery, New Rochelle, 19. Januar 1952, Section E-South, Ranges X and W, Plot 1, Grab 3.",
+     "note_de": "Begräbnisdatum aus seiner Sterbeurkunde. Die Friedhofsbücher bestätigen das Grabfeld und das Grab, verzeichnen für ihn aber kein Beisetzungsdatum. Grabfeld im Besitz von Mary D'Onofrio."
     },
     {
      "id": "pe-holy-sepulchre-buried-francis-hennessy",
@@ -6583,9 +6585,9 @@
      "personIds": [
       "francis-hennessy"
      ],
-     "date": "2013-12-30",
-     "dateStart": "2013-12-30",
-     "dateEnd": "2013-12-30",
+     "date": "January 3, 2014",
+     "dateStart": "2014-01-03",
+     "dateEnd": "2014-01-03",
      "datePrecision": "day",
      "approximate": false,
      "factRef": "",
@@ -6593,13 +6595,15 @@
      "pages": [],
      "recordCrops": [],
      "sourceIds": [
+      "holy-sepulchre-office-2026-11-27",
       "obit-francis-hennessy-2013"
      ],
      "confidence": "probable",
      "familyStatement": false,
-     "summary": "Buried at Holy Sepulchre Cemetery.",
-     "note": null,
-     "summary_de": "Begraben auf dem Holy Sepulchre Cemetery."
+     "summary": "Very probably interred at Holy Sepulchre Cemetery, 3 January 2014, Section A-Mid, Range Square 6, Plot 12B.",
+     "note": "The cemetery books list Frank J. Hennessy, interred 3 January 2014, in Patrick Hennessy's plot. Francis J. Hennessy of this family died 30 December 2013. Identification is a deduction from the name, the family plot, and the dates. An earlier map date of 30 December 2013 was his date of death, not the interment.",
+     "summary_de": "Sehr wahrscheinlich beigesetzt auf dem Holy Sepulchre Cemetery, 3. Januar 2014, Section A-Mid, Range Square 6, Plot 12B.",
+     "note_de": "Die Friedhofsbücher führen Frank J. Hennessy, beigesetzt am 3. Januar 2014, in Patrick Hennessys Grabfeld. Francis J. Hennessy dieser Familie starb am 30. Dezember 2013. Die Identifizierung ist eine Folgerung aus dem Namen, dem Familiengrabfeld und den Daten. Ein früheres Kartendatum vom 30. Dezember 2013 war sein Todestag, nicht die Beisetzung."
     },
     {
      "id": "pe-holy-sepulchre-buried-patricia-dillon",
@@ -6631,23 +6635,25 @@
      "personIds": [
       "patricia-drew-hendrie"
      ],
-     "date": "Holy Sepulchre Cemetery, New Rochelle",
-     "dateStart": null,
-     "dateEnd": null,
-     "datePrecision": "unknown",
+     "date": "May 6, 2019",
+     "dateStart": "2019-05-06",
+     "dateEnd": "2019-05-06",
+     "datePrecision": "day",
      "approximate": false,
      "factRef": "",
      "alsoFactRefs": [],
      "pages": [],
      "recordCrops": [],
      "sourceIds": [
+      "holy-sepulchre-office-2026-11-27",
       "obit-patricia-hendrie-2019"
      ],
      "confidence": "probable",
      "familyStatement": false,
-     "summary": "Buried. Holy Sepulchre Cemetery, New Rochelle",
-     "note": null,
-     "summary_de": "Begraben. Holy Sepulchre Cemetery, New Rochelle"
+     "summary": "Interred at Holy Sepulchre Cemetery, 6 May 2019, Section B-South, Range Square 19, Plot 2D.",
+     "note": "Cemetery books, five days after her death on 1 May 2019. The plot is owned by Rose and Caroline Belfiore. Identification is a deduction from the name, the family plot, and the dates, and it agrees with her obituary.",
+     "summary_de": "Beigesetzt auf dem Holy Sepulchre Cemetery, 6. Mai 2019, Section B-South, Range Square 19, Plot 2D.",
+     "note_de": "Friedhofsbücher, fünf Tage nach ihrem Tod am 1. Mai 2019. Das Grabfeld gehört Rose und Caroline Belfiore. Die Identifizierung ist eine Folgerung aus dem Namen, dem Familiengrabfeld und den Daten, und sie stimmt mit ihrem Nachruf überein."
     },
     {
      "id": "pe-holy-sepulchre-buried-maria-donata-circelli",
@@ -6655,24 +6661,25 @@
      "personIds": [
       "maria-donata-circelli"
      ],
-     "date": "Holy Sepulchre Cemetery, New Rochelle",
-     "dateStart": null,
-     "dateEnd": null,
-     "datePrecision": "unknown",
+     "date": "September 29, 1937",
+     "dateStart": "1937-09-29",
+     "dateEnd": "1937-09-29",
+     "datePrecision": "day",
      "approximate": false,
      "factRef": "",
      "alsoFactRefs": [],
      "pages": [],
      "recordCrops": [],
      "sourceIds": [
+      "holy-sepulchre-office-2026-11-27",
       "findagrave-marie-d-belfiore"
      ],
      "confidence": "probable",
      "familyStatement": false,
-     "summary": "Buried at Holy Sepulchre Cemetery.",
-     "note": "Find a Grave memorial 328410140 (Marie D. Belfiore). Burial date not given.",
-     "summary_de": "Begraben auf dem Holy Sepulchre Cemetery.",
-     "note_de": "Find a Grave memorial 328410140 (Marie D. Belfiore). Beisetzungsdatum nicht angegeben."
+     "summary": "Interred at Holy Sepulchre Cemetery, 29 September 1937, Section B-South, Range Square 19, Plot 2D, grave 6.",
+     "note": "Cemetery books. The record lists her as Maria, with no middle name. Plot owned by Rose and Caroline Belfiore.",
+     "summary_de": "Beigesetzt auf dem Holy Sepulchre Cemetery, 29. September 1937, Section B-South, Range Square 19, Plot 2D, Grab 6.",
+     "note_de": "Friedhofsbücher. Der Eintrag nennt sie Maria, ohne zweiten Vornamen. Grabfeld im Besitz von Rose und Caroline Belfiore."
     },
     {
      "id": "pe-holy-sepulchre-buried-leonardantonio-belfiore",
@@ -6680,24 +6687,26 @@
      "personIds": [
       "leonardantonio-belfiore"
      ],
-     "date": "Holy Sepulchre Cemetery, New Rochelle",
-     "dateStart": null,
-     "dateEnd": null,
-     "datePrecision": "unknown",
+     "date": "July 14, 1938",
+     "dateStart": "1938-07-14",
+     "dateEnd": "1938-07-14",
+     "datePrecision": "day",
      "approximate": false,
      "factRef": "",
      "alsoFactRefs": [],
      "pages": [],
      "recordCrops": [],
      "sourceIds": [
-      "findagrave-anthony-belfiore"
+      "holy-sepulchre-office-2026-11-27",
+      "findagrave-anthony-belfiore",
+      "ny-death-index-1938"
      ],
      "confidence": "probable",
      "familyStatement": false,
-     "summary": "Buried at Holy Sepulchre Cemetery.",
-     "note": "Find a Grave memorial 328799813 (Anthony Belfiore, died 11 July 1938). Burial date not given.",
-     "summary_de": "Begraben auf dem Holy Sepulchre Cemetery.",
-     "note_de": "Find a Grave memorial 328799813 (Anthony Belfiore, gestorben am 11. Juli 1938). Beisetzungsdatum nicht angegeben."
+     "summary": "An Anthony Belfiore was interred at Holy Sepulchre Cemetery, 14 July 1938, Section B-South, Range Square 19, Plot 2D, grave 4, in the same plot as Maria Belfiore.",
+     "note": "Cemetery books, three days after the 11 July 1938 New Rochelle death in the state index. This supports the working identification of Leonardantonio with this Anthony, which remains probable.",
+     "summary_de": "Ein Anthony Belfiore wurde auf dem Holy Sepulchre Cemetery am 14. Juli 1938 beigesetzt, Section B-South, Range Square 19, Plot 2D, Grab 4, im selben Grabfeld wie Maria Belfiore.",
+     "note_de": "Friedhofsbücher, drei Tage nach dem Tod in New Rochelle am 11. Juli 1938 im Sterbeindex. Das stützt die vorläufige Identifizierung von Leonardantonio mit diesem Anthony, die wahrscheinlich bleibt."
     },
     {
      "id": "pe-holy-sepulchre-buried-frances-towey",
@@ -6705,24 +6714,25 @@
      "personIds": [
       "frances-towey"
      ],
-     "date": "Holy Sepulchre Cemetery, New Rochelle",
-     "dateStart": null,
-     "dateEnd": null,
-     "datePrecision": "unknown",
+     "date": "April 19, 1967",
+     "dateStart": "1967-04-19",
+     "dateEnd": "1967-04-19",
+     "datePrecision": "day",
      "approximate": false,
      "factRef": "",
      "alsoFactRefs": [],
      "pages": [],
      "recordCrops": [],
      "sourceIds": [
+      "holy-sepulchre-office-2026-11-27",
       "findagrave-frances-towey-belfiore"
      ],
      "confidence": "probable",
      "familyStatement": false,
-     "summary": "Buried at Holy Sepulchre Cemetery.",
-     "note": "Find a Grave memorial 281145747. Burial date not given.",
-     "summary_de": "Begraben auf dem Holy Sepulchre Cemetery.",
-     "note_de": "Find a Grave memorial 281145747. Beisetzungsdatum nicht angegeben."
+     "summary": "Interred at Holy Sepulchre Cemetery, 19 April 1967, Section E-South, Ranges X and W, Plot 1, grave 3, with Michael.",
+     "note": "Cemetery books, four days after the 15 April 1967 death in the state index. Not in her parents' plot.",
+     "summary_de": "Beigesetzt auf dem Holy Sepulchre Cemetery, 19. April 1967, Section E-South, Ranges X and W, Plot 1, Grab 3, mit Michael.",
+     "note_de": "Friedhofsbücher, vier Tage nach dem Tod am 15. April 1967 im Sterbeindex. Nicht im Grabfeld ihrer Eltern."
     },
     {
      "id": "pe-holy-sepulchre-buried-james-towey",
@@ -6730,7 +6740,7 @@
      "personIds": [
       "james-towey"
      ],
-     "date": "Holy Sepulchre Cemetery, New Rochelle",
+     "date": "Burial disputed; no 1945 interment in the cemetery books",
      "dateStart": null,
      "dateEnd": null,
      "datePrecision": "unknown",
@@ -6740,14 +6750,15 @@
      "pages": [],
      "recordCrops": [],
      "sourceIds": [
-      "findagrave-james-towey-sr"
+      "findagrave-james-towey-sr",
+      "holy-sepulchre-office-2026-11-27"
      ],
-     "confidence": "probable",
+     "confidence": "unverified",
      "familyStatement": false,
-     "summary": "Buried at Holy Sepulchre Cemetery.",
-     "note": "Find a Grave memorial 281144260.",
-     "summary_de": "Begraben auf dem Holy Sepulchre Cemetery.",
-     "note_de": "Find a Grave memorial 281144260."
+     "summary": "Burial at Holy Sepulchre Cemetery is disputed.",
+     "note": "A Find a Grave memorial places James J. Towey here, but the cemetery office found no James J. Towey with a 1945 date. Margaret Towey's plot holds a James Towey interred 25 July 1935, which does not match 1945, and a Michael Towey interred 30 August 1945, which is five days before the 4 September 1945 death in the state index. The 1935 James is very probably his son James A. The 1945 death itself is unchanged. This event is kept so the earlier claim is not silently removed.",
+     "summary_de": "Die Beisetzung auf dem Holy Sepulchre Cemetery ist umstritten.",
+     "note_de": "Ein Find-a-Grave-Eintrag setzt James J. Towey hierher, aber das Friedhofsbüro fand keinen James J. Towey mit einem Datum von 1945. Margarets Grabfeld hält einen James Towey, beigesetzt am 25. Juli 1935, was nicht zu 1945 passt, und einen Michael Towey, beigesetzt am 30. August 1945, fünf Tage vor dem Tod am 4. September 1945 im Sterbeindex. Der James von 1935 ist sehr wahrscheinlich sein Sohn James A. Der Tod von 1945 selbst bleibt unverändert. Dieses Ereignis bleibt stehen, damit die frühere Angabe nicht still entfernt wird."
     },
     {
      "id": "pe-holy-sepulchre-buried-margaret-towey",
@@ -6755,28 +6766,304 @@
      "personIds": [
       "margaret-towey"
      ],
-     "date": "Holy Sepulchre Cemetery, New Rochelle",
-     "dateStart": null,
-     "dateEnd": null,
-     "datePrecision": "unknown",
+     "date": "January 27, 1938",
+     "dateStart": "1938-01-27",
+     "dateEnd": "1938-01-27",
+     "datePrecision": "day",
      "approximate": false,
      "factRef": "",
      "alsoFactRefs": [],
      "pages": [],
      "recordCrops": [],
      "sourceIds": [
+      "holy-sepulchre-office-2026-11-27",
       "findagrave-margaret-towey"
      ],
      "confidence": "probable",
      "familyStatement": false,
-     "summary": "Buried at Holy Sepulchre Cemetery.",
-     "note": "Find a Grave memorial 281144407.",
-     "summary_de": "Begraben auf dem Holy Sepulchre Cemetery.",
-     "note_de": "Find a Grave memorial 281144407."
+     "summary": "Interred at Holy Sepulchre Cemetery, 27 January 1938, Section A-Mid, Range Square 30, Plot 16, a plot she owned.",
+     "note": "Cemetery books, three days after her death. The plot is not shown as her husband's grave; the office found no James J. Towey with a 1945 date.",
+     "summary_de": "Beigesetzt auf dem Holy Sepulchre Cemetery, 27. Januar 1938, Section A-Mid, Range Square 30, Plot 16, ein Grabfeld in ihrem Besitz.",
+     "note_de": "Friedhofsbücher, drei Tage nach ihrem Tod. Das Grabfeld wird nicht als Grab ihres Mannes dargestellt; das Büro fand keinen James J. Towey mit einem Datum von 1945."
+    },
+    {
+     "id": "pe-holy-sepulchre-buried-frank-belfore",
+     "type": "buried",
+     "personIds": [
+      "frank-belfore"
+     ],
+     "date": "April 25, 1968",
+     "dateStart": "1968-04-25",
+     "dateEnd": "1968-04-25",
+     "datePrecision": "day",
+     "approximate": false,
+     "factRef": "",
+     "alsoFactRefs": [],
+     "pages": [],
+     "recordCrops": [],
+     "sourceIds": [
+      "holy-sepulchre-office-2026-11-27"
+     ],
+     "confidence": "probable",
+     "familyStatement": false,
+     "summary": "Very probably interred at Holy Sepulchre Cemetery, 25 April 1968, Section B-South, Range Square 19, Plot 2D.",
+     "note": "Cemetery books list Frank Belfiore on that date in the plot owned by Rose and Caroline. Frank Belfore of this family died 21 April 1968. Identification is a deduction from the name, the family plot, and the dates.",
+     "summary_de": "Sehr wahrscheinlich beigesetzt auf dem Holy Sepulchre Cemetery, 25. April 1968, Section B-South, Range Square 19, Plot 2D.",
+     "note_de": "Die Friedhofsbücher führen Frank Belfiore an diesem Tag im Grabfeld von Rose und Caroline. Frank Belfore dieser Familie starb am 21. April 1968. Die Identifizierung ist eine Folgerung aus dem Namen, dem Familiengrabfeld und den Daten."
+    },
+    {
+     "id": "pe-holy-sepulchre-buried-anthony-drew",
+     "type": "buried",
+     "personIds": [
+      "anthony-drew"
+     ],
+     "date": "April 3, 1989",
+     "dateStart": "1989-04-03",
+     "dateEnd": "1989-04-03",
+     "datePrecision": "day",
+     "approximate": false,
+     "factRef": "",
+     "alsoFactRefs": [],
+     "pages": [],
+     "recordCrops": [],
+     "sourceIds": [
+      "holy-sepulchre-office-2026-11-27"
+     ],
+     "confidence": "probable",
+     "familyStatement": false,
+     "summary": "Very probably interred at Holy Sepulchre Cemetery, 3 April 1989, Section B-South, Range Square 19, Plot 2D.",
+     "note": "Cemetery books. Identification with Mollie's husband is a deduction from the name and the family plot, which also holds Mollie B. Drew and Patricia M. Hendrie. The interment date is not a date of death.",
+     "summary_de": "Sehr wahrscheinlich beigesetzt auf dem Holy Sepulchre Cemetery, 3. April 1989, Section B-South, Range Square 19, Plot 2D.",
+     "note_de": "Friedhofsbücher. Die Identifizierung mit Mollies Mann ist eine Folgerung aus dem Namen und dem Familiengrabfeld, in dem auch Mollie B. Drew und Patricia M. Hendrie liegen. Das Beisetzungsdatum ist kein Todestag."
+    },
+    {
+     "id": "pe-holy-sepulchre-buried-caroline-belfiore",
+     "type": "buried",
+     "personIds": [
+      "caroline-belfiore"
+     ],
+     "date": "May 23, 1989",
+     "dateStart": "1989-05-23",
+     "dateEnd": "1989-05-23",
+     "datePrecision": "day",
+     "approximate": false,
+     "factRef": "",
+     "alsoFactRefs": [],
+     "pages": [],
+     "recordCrops": [],
+     "sourceIds": [
+      "holy-sepulchre-office-2026-11-27"
+     ],
+     "confidence": "probable",
+     "familyStatement": false,
+     "summary": "Very probably interred at Holy Sepulchre Cemetery, 23 May 1989, Section B-South, Range Square 19, Plot 2D.",
+     "note": "Cemetery books, two days after her death on 21 May 1989. She and Rose are named as the plot owners. Identification is a deduction from the name, the ownership, and the dates.",
+     "summary_de": "Sehr wahrscheinlich beigesetzt auf dem Holy Sepulchre Cemetery, 23. Mai 1989, Section B-South, Range Square 19, Plot 2D.",
+     "note_de": "Friedhofsbücher, zwei Tage nach ihrem Tod am 21. Mai 1989. Sie und Rose sind als Grabfeldeigentümerinnen genannt. Die Identifizierung ist eine Folgerung aus dem Namen, dem Besitz und den Daten."
+    },
+    {
+     "id": "pe-holy-sepulchre-buried-mollie-drew",
+     "type": "buried",
+     "personIds": [
+      "mollie-drew"
+     ],
+     "date": "December 22, 1990",
+     "dateStart": "1990-12-22",
+     "dateEnd": "1990-12-22",
+     "datePrecision": "day",
+     "approximate": false,
+     "factRef": "",
+     "alsoFactRefs": [],
+     "pages": [],
+     "recordCrops": [],
+     "sourceIds": [
+      "holy-sepulchre-office-2026-11-27"
+     ],
+     "confidence": "probable",
+     "familyStatement": false,
+     "summary": "Very probably interred at Holy Sepulchre Cemetery, 22 December 1990, Section B-South, Range Square 19, Plot 2D, as Mollie B. Drew.",
+     "note": "Cemetery books. Identification is a deduction from the name and the family plot. The interment date is not a date of death.",
+     "summary_de": "Sehr wahrscheinlich beigesetzt auf dem Holy Sepulchre Cemetery, 22. Dezember 1990, Section B-South, Range Square 19, Plot 2D, als Mollie B. Drew.",
+     "note_de": "Friedhofsbücher. Die Identifizierung ist eine Folgerung aus dem Namen und dem Familiengrabfeld. Das Beisetzungsdatum ist kein Todestag."
+    },
+    {
+     "id": "pe-holy-sepulchre-buried-rose-belfiore",
+     "type": "buried",
+     "personIds": [
+      "rose-belfiore"
+     ],
+     "date": "March 23, 1994",
+     "dateStart": "1994-03-23",
+     "dateEnd": "1994-03-23",
+     "datePrecision": "day",
+     "approximate": false,
+     "factRef": "",
+     "alsoFactRefs": [],
+     "pages": [],
+     "recordCrops": [],
+     "sourceIds": [
+      "holy-sepulchre-office-2026-11-27"
+     ],
+     "confidence": "probable",
+     "familyStatement": false,
+     "summary": "Very probably interred at Holy Sepulchre Cemetery, 23 March 1994, Section B-South, Range Square 19, Plot 2D.",
+     "note": "Cemetery books. She and Caroline are named as the plot owners. Identification is a deduction from the name, the ownership, and her death in March 1994.",
+     "summary_de": "Sehr wahrscheinlich beigesetzt auf dem Holy Sepulchre Cemetery, 23. März 1994, Section B-South, Range Square 19, Plot 2D.",
+     "note_de": "Friedhofsbücher. Sie und Caroline sind als Grabfeldeigentümerinnen genannt. Die Identifizierung ist eine Folgerung aus dem Namen, dem Besitz und ihrem Tod im März 1994."
+    },
+    {
+     "id": "pe-holy-sepulchre-buried-joseph-donofrio",
+     "type": "buried",
+     "personIds": [
+      "joseph-donofrio"
+     ],
+     "date": "December 22, 1945",
+     "dateStart": "1945-12-22",
+     "dateEnd": "1945-12-22",
+     "datePrecision": "day",
+     "approximate": false,
+     "factRef": "",
+     "alsoFactRefs": [],
+     "pages": [],
+     "recordCrops": [],
+     "sourceIds": [
+      "holy-sepulchre-office-2026-11-27"
+     ],
+     "confidence": "probable",
+     "familyStatement": false,
+     "summary": "Very probably interred at Holy Sepulchre Cemetery, 22 December 1945, Section E-South, Ranges X and W, Plot 1.",
+     "note": "Cemetery books, in the plot owned by Mary D'Onofrio, where Michael and Frances Belfiore also lie. Identification with Mary's husband is a deduction from the name and the plot owner. The interment date is not a date of death.",
+     "summary_de": "Sehr wahrscheinlich beigesetzt auf dem Holy Sepulchre Cemetery, 22. Dezember 1945, Section E-South, Ranges X and W, Plot 1.",
+     "note_de": "Friedhofsbücher, im Grabfeld von Mary D'Onofrio, wo auch Michael und Frances Belfiore liegen. Die Identifizierung mit Marys Mann ist eine Folgerung aus dem Namen und der Grabfeldeigentümerin. Das Beisetzungsdatum ist kein Todestag."
+    },
+    {
+     "id": "pe-holy-sepulchre-buried-mary-donofrio",
+     "type": "buried",
+     "personIds": [
+      "mary-donofrio"
+     ],
+     "date": "June 27, 1972",
+     "dateStart": "1972-06-27",
+     "dateEnd": "1972-06-27",
+     "datePrecision": "day",
+     "approximate": false,
+     "factRef": "",
+     "alsoFactRefs": [],
+     "pages": [],
+     "recordCrops": [],
+     "sourceIds": [
+      "holy-sepulchre-office-2026-11-27"
+     ],
+     "confidence": "probable",
+     "familyStatement": false,
+     "summary": "Very probably interred at Holy Sepulchre Cemetery, 27 June 1972, Section E-South, Ranges X and W, Plot 1, a plot she owned.",
+     "note": "Cemetery books. Identification with Michael's sister Mary is a deduction from the name, the ownership, and the family already on this site. The interment date is not a date of death.",
+     "summary_de": "Sehr wahrscheinlich beigesetzt auf dem Holy Sepulchre Cemetery, 27. Juni 1972, Section E-South, Ranges X and W, Plot 1, ein Grabfeld in ihrem Besitz.",
+     "note_de": "Friedhofsbücher. Die Identifizierung mit Michaels Schwester Mary ist eine Folgerung aus dem Namen, dem Besitz und der Familie, die auf dieser Seite schon steht. Das Beisetzungsdatum ist kein Todestag."
+    },
+    {
+     "id": "pe-holy-sepulchre-buried-patrick-hennessy",
+     "type": "buried",
+     "personIds": [
+      "patrick-hennessy"
+     ],
+     "date": "1947",
+     "dateStart": "1947",
+     "dateEnd": "1947",
+     "datePrecision": "year",
+     "approximate": false,
+     "factRef": "",
+     "alsoFactRefs": [],
+     "pages": [],
+     "recordCrops": [],
+     "sourceIds": [
+      "holy-sepulchre-office-2026-11-27"
+     ],
+     "confidence": "probable",
+     "familyStatement": false,
+     "summary": "Interred at Holy Sepulchre Cemetery in 1947, Section A-Mid, Range Square 6, Plot 12B, a plot he owned.",
+     "note": "The cemetery book records the interment by year only, 1947, which fits his death in New Rochelle on 27 June 1947.",
+     "summary_de": "Beigesetzt auf dem Holy Sepulchre Cemetery im Jahr 1947, Section A-Mid, Range Square 6, Plot 12B, ein Grabfeld in seinem Besitz.",
+     "note_de": "Das Friedhofsbuch verzeichnet die Beisetzung nur mit dem Jahr 1947, was zu seinem Tod in New Rochelle am 27. Juni 1947 passt."
+    },
+    {
+     "id": "pe-holy-sepulchre-buried-henry-hennessy-1902",
+     "type": "buried",
+     "personIds": [
+      "henry-hennessy-1902"
+     ],
+     "date": "November 7, 1945",
+     "dateStart": "1945-11-07",
+     "dateEnd": "1945-11-07",
+     "datePrecision": "day",
+     "approximate": false,
+     "factRef": "",
+     "alsoFactRefs": [],
+     "pages": [],
+     "recordCrops": [],
+     "sourceIds": [
+      "holy-sepulchre-office-2026-11-27"
+     ],
+     "confidence": "probable",
+     "familyStatement": false,
+     "summary": "Possibly interred at Holy Sepulchre Cemetery, 7 November 1945, Section A-Mid, Range Square 6, Plot 12B, as Henry J. Hennessey.",
+     "note": "Cemetery books, in Patrick Hennessy's plot. Identification with Patrick's son Henry, born about 1902, is a deduction from the name, the plot, and his age.",
+     "summary_de": "Möglicherweise beigesetzt auf dem Holy Sepulchre Cemetery, 7. November 1945, Section A-Mid, Range Square 6, Plot 12B, als Henry J. Hennessey.",
+     "note_de": "Friedhofsbücher, in Patrick Hennessys Grabfeld. Die Identifizierung mit Patricks Sohn Henry, geboren um 1902, ist eine Folgerung aus dem Namen, dem Grabfeld und seinem Alter."
+    },
+    {
+     "id": "pe-holy-sepulchre-buried-annie-hussey-hennessy",
+     "type": "buried",
+     "personIds": [
+      "annie-hussey-hennessy"
+     ],
+     "date": "July 3, 1968",
+     "dateStart": "1968-07-03",
+     "dateEnd": "1968-07-03",
+     "datePrecision": "day",
+     "approximate": false,
+     "factRef": "",
+     "alsoFactRefs": [],
+     "pages": [],
+     "recordCrops": [],
+     "sourceIds": [
+      "holy-sepulchre-office-2026-11-27"
+     ],
+     "confidence": "probable",
+     "familyStatement": false,
+     "summary": "Very probably interred at Holy Sepulchre Cemetery, 3 July 1968, Section A-Mid, Range Square 6, Plot 12B, as Annie Hennessey.",
+     "note": "Cemetery books, in Patrick Hennessy's plot. Identification with Patrick's wife Annie is a deduction from the name and the family plot. The interment date is not a date of death.",
+     "summary_de": "Sehr wahrscheinlich beigesetzt auf dem Holy Sepulchre Cemetery, 3. Juli 1968, Section A-Mid, Range Square 6, Plot 12B, als Annie Hennessey.",
+     "note_de": "Friedhofsbücher, in Patrick Hennessys Grabfeld. Die Identifizierung mit Patricks Frau Annie ist eine Folgerung aus dem Namen und dem Familiengrabfeld. Das Beisetzungsdatum ist kein Todestag."
+    },
+    {
+     "id": "pe-holy-sepulchre-buried-barbara-hennessy",
+     "type": "buried",
+     "personIds": [
+      "barbara-hennessy"
+     ],
+     "date": "May 19, 1994",
+     "dateStart": "1994-05-19",
+     "dateEnd": "1994-05-19",
+     "datePrecision": "day",
+     "approximate": false,
+     "factRef": "",
+     "alsoFactRefs": [],
+     "pages": [],
+     "recordCrops": [],
+     "sourceIds": [
+      "holy-sepulchre-office-2026-11-27"
+     ],
+     "confidence": "probable",
+     "familyStatement": false,
+     "summary": "Very probably interred at Holy Sepulchre Cemetery, 19 May 1994, Section A-Mid, Range Square 6, Plot 12B.",
+     "note": "Cemetery books, in Patrick Hennessy's plot, where Frank J. Hennessy was later interred in January 2014. Identification with Frank's wife Barbara is a deduction from the name, the family plot, and the statement that she died before him. The interment date is not a date of death.",
+     "summary_de": "Sehr wahrscheinlich beigesetzt auf dem Holy Sepulchre Cemetery, 19. Mai 1994, Section A-Mid, Range Square 6, Plot 12B.",
+     "note_de": "Friedhofsbücher, in Patrick Hennessys Grabfeld, wo Frank J. Hennessy später im Januar 2014 beigesetzt wurde. Die Identifizierung mit Franks Frau Barbara ist eine Folgerung aus dem Namen, dem Familiengrabfeld und der Angabe, sie sei vor ihm gestorben. Das Beisetzungsdatum ist kein Todestag."
     }
    ],
    "country_de": "Vereinigte Staaten",
-   "significance_de": "Michael Belfiore wurde hier am 19. Januar 1952 begraben. Auch Patricia Drew Hendrie und Francis Hennessy ruhen hier. Die Seite „Die Einwanderung“ nennt 95 Kings Highway."
+   "significance_de": "Ein gemeinsamer Begräbnisort der Familien Belfiore, Towey und Hennessy aus New Rochelle, und der D'Onofrios und Drews, die in die Familie Belfiore eingeheiratet haben. Das Friedhofsbüro hat sie im November 2026 nach seinen Beisetzungsbüchern in mehreren Familiengrabfeldern an der 95 Kings Highway verortet. Michaels Sterbeurkunde nannte bereits seine Beisetzung hier am 19. Januar 1952."
   },
   {
    "id": "kercheval-conner",
