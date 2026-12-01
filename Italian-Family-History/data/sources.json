@@ -2325,6 +2325,16 @@
    "url": "https://en.wikipedia.org/wiki/Cortlandt_Manor,_New_York",
    "note": "Used for a town-level point where OpenStreetMap search returned only a road or a historic house of a similar name.",
    "note_de": "Verwendet für einen Punkt auf Ortsebene, wo die OpenStreetMap-Suche nur eine Straße oder ein historisches Haus ähnlichen Namens fand."
+  },
+  {
+   "id": "holy-sepulchre-office-2026-11-27",
+   "title": "Holy Sepulchre Cemetery Office, New Rochelle: interment records for Belfiore, Towey and Hennessy burials",
+   "type": "cemetery correspondence",
+   "repository": "Holy Sepulchre Cemetery Office, Blessed Sacrament parish, New Rochelle, New York",
+   "date": "2026-11-27",
+   "url": "https://blessedsacramentnr.com/cemetery",
+   "note": "Email from Steven, Holy Sepulchre Cemetery Office, 27 November 2026, 3:22 PM ET, in reply to a written genealogical enquiry. The dates in the books are interment dates, often a few days after the date of death, and many older entries have no grave number. The cemetery waived its usual enquiry fee. The original register pages were not seen.",
+   "note_de": "E-Mail von Steven, Büro des Holy Sepulchre Cemetery, 27. November 2026, 15:22 Uhr ET, als Antwort auf eine schriftliche genealogische Anfrage. Die Daten in den Büchern sind Beisetzungsdaten, oft einige Tage nach dem Todestag, und viele ältere Einträge haben keine Grabnummer. Der Friedhof hat die übliche Gebühr erlassen. Die Originalseiten des Registers wurden nicht gesehen."
   }
  ]
 }

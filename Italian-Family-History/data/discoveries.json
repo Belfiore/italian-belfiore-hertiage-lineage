@@ -287,8 +287,7 @@
     "birth:margaret-towey",
     "parent:frances-towey:james-towey",
     "parent:frances-towey:margaret-towey",
-    "spouse:james-towey:margaret-towey",
-    "placeevent:holy-sepulchre:pe-holy-sepulchre-buried-james-towey"
+    "spouse:james-towey:margaret-towey"
    ],
    "personIds": [
     "james-towey",
@@ -308,7 +307,9 @@
     "text_de": "U.S. Volkszählungen 1900 und 1910, New Rochelle; Find a Grave, Gedenkeinträge 281144260 und 281144407"
    },
    "confidence": "probable",
-   "headline_de": "Die in Ireland geborenen Eltern von Frances Towey, James und Margaret Towey, haben nun eigene Plätze im Stammbaum."
+   "headline_de": "Die in Ireland geborenen Eltern von Frances Towey, James und Margaret Towey, haben nun eigene Plätze im Stammbaum.",
+   "changeNote": "The Holy Sepulchre burial once grouped with this find is now disputed: the cemetery books have no James J. Towey interred in 1945. See the correction of 27 November 2026. The couple's place in the tree is unchanged.",
+   "changeNote_de": "Die Beisetzung auf dem Holy Sepulchre, die früher zu diesem Fund gehörte, ist nun umstritten: die Friedhofsbücher haben keinen James J. Towey, der 1945 beigesetzt wurde. Siehe die Korrektur vom 27. November 2026. Der Platz des Paares im Stammbaum bleibt unverändert."
   },
   {
    "id": "rb-2026-11-26-james-towey-death",
@@ -324,7 +325,7 @@
    ],
    "found": "2026-11-26",
    "findType": "record",
-   "headline": "James Towey, Frances's father, died in New Rochelle on 4 September 1945 and is buried at Holy Sepulchre Cemetery.",
+   "headline": "James Towey, Frances's father, died in New Rochelle on 4 September 1945.",
    "foundBy": "Stuart - Italian",
    "source": {
     "text": "New York State death index 1945, certificate 54299; Find a Grave memorial 281144260",
@@ -332,7 +333,9 @@
     "text_de": "New York State Sterbeindex 1945, Zertifikat 54299; Find a Grave, Gedenkeintrag 281144260"
    },
    "confidence": "probable",
-   "headline_de": "James Towey, der Vater von Frances, starb am 4. September 1945 in New Rochelle und ist auf dem Holy Sepulchre Cemetery begraben."
+   "headline_de": "James Towey, der Vater von Frances, starb am 4. September 1945 in New Rochelle.",
+   "changeNote": "The burial at Holy Sepulchre that earlier accompanied this find is now disputed; see the 27 November 2026 correction. The death itself is unchanged.",
+   "changeNote_de": "Die Beisetzung auf dem Holy Sepulchre, die früher zu diesem Fund gehörte, ist nun umstritten; siehe die Korrektur vom 27. November 2026. Der Tod selbst bleibt unverändert."
   },
   {
    "id": "rb-2026-11-26-margaret-towey-birth",
@@ -348,7 +351,7 @@
    ],
    "found": "2026-11-26",
    "findType": "record",
-   "headline": "Margaret Towey was born in Ireland about 1870, and her grave is at Holy Sepulchre Cemetery in New Rochelle with her husband James.",
+   "headline": "Margaret Towey was born in Ireland about 1870, and the cemetery books place her grave at Holy Sepulchre Cemetery in New Rochelle.",
    "foundBy": "Stuart - Italian",
    "source": {
     "text": "1900 U.S. census, New Rochelle; Find a Grave memorial 281144407",
@@ -356,7 +359,9 @@
     "text_de": "U.S. Volkszählung 1900, New Rochelle; Find a Grave, Gedenkeintrag 281144407"
    },
    "confidence": "probable",
-   "headline_de": "Margaret Towey wurde um 1870 in Ireland geboren, und ihr Grab ist auf dem Holy Sepulchre Cemetery in New Rochelle, zusammen mit ihrem Mann James."
+   "headline_de": "Margaret Towey wurde um 1870 in Ireland geboren, und die Friedhofsbücher setzen ihr Grab auf den Holy Sepulchre Cemetery in New Rochelle.",
+   "changeNote": "The earlier wording that she shares the grave with her husband James is withdrawn; the cemetery books have no James J. Towey interred in 1945.",
+   "changeNote_de": "Die frühere Formulierung, sie teile das Grab mit ihrem Mann James, wird zurückgenommen; die Friedhofsbücher haben keinen James J. Towey, der 1945 beigesetzt wurde."
   },
   {
    "id": "rb-2026-11-26-margaret-towey-death",
@@ -425,9 +430,9 @@
     "text_de": "New York State Sterbeindex 1967, Zertifikat 32075; Find a Grave, Gedenkeintrag 281145747"
    },
    "confidence": "probable",
-   "changeNote": "The Social Security index date of 5 April 1967 is kept as the main date until the certificate is read.",
+   "changeNote": "The cemetery books place her with Michael in Section E-South, Ranges X and W, Plot 1, grave 3, interred 19 April 1967, not in her parents' plot.",
    "headline_de": "Der Sterbeindex des Staates setzt den Tod von Frances Towey Belfiore auf den 15. April 1967, zehn Tage nach dem Datum, das wir hatten, und sie ist auf dem Holy Sepulchre begraben.",
-   "changeNote_de": "Das Datum 5. April 1967 aus dem Index der Social Security bleibt das Hauptdatum, bis die Urkunde gelesen ist."
+   "changeNote_de": "Die Friedhofsbücher setzen sie mit Michael in Section E-South, Ranges X and W, Plot 1, Grab 3, beigesetzt am 19. April 1967, nicht im Grabfeld ihrer Eltern."
   },
   {
    "id": "rb-2026-11-26-maria-donata-burial",
@@ -450,7 +455,9 @@
     "text_de": "Find a Grave, Gedenkeintrag 328410140"
    },
    "confidence": "probable",
-   "headline_de": "Maria Donata Circelli Belfiore, die 1937 starb, ist auf dem Holy Sepulchre Cemetery in New Rochelle begraben."
+   "headline_de": "Maria Donata Circelli Belfiore, die 1937 starb, ist auf dem Holy Sepulchre Cemetery in New Rochelle begraben.",
+   "changeNote": "The cemetery books place her in Section B-South, Range Square 19, Plot 2D, grave 6, interred 29 September 1937, in a plot owned by Rose and Caroline Belfiore, with Anthony Belfiore.",
+   "changeNote_de": "Die Friedhofsbücher setzen sie in Section B-South, Range Square 19, Plot 2D, Grab 6, beigesetzt am 29. September 1937, in einem Grabfeld von Rose und Caroline Belfiore, mit Anthony Belfiore."
   },
   {
    "id": "rb-2026-11-26-leonardantonio-burial",
@@ -473,7 +480,9 @@
     "text_de": "Find a Grave, Gedenkeintrag 328799813"
    },
    "confidence": "probable",
-   "headline_de": "Ein Anthony Belfiore, der am 11. Juli 1938 starb, ist auf dem Holy Sepulchre begraben, dem Friedhof, auf dem Marie D. Belfiore und Michael liegen, was die Annahme stärkt, dass er Leonardantonio ist."
+   "headline_de": "Ein Anthony Belfiore, der am 11. Juli 1938 starb, ist auf dem Holy Sepulchre begraben, dem Friedhof, auf dem Marie D. Belfiore und Michael liegen, was die Annahme stärkt, dass er Leonardantonio ist.",
+   "changeNote": "The cemetery books place Anthony Belfiore in the same plot as Maria, Section B-South, Range Square 19, Plot 2D, grave 4, interred 14 July 1938.",
+   "changeNote_de": "Die Friedhofsbücher setzen Anthony Belfiore in dasselbe Grabfeld wie Maria, Section B-South, Range Square 19, Plot 2D, Grab 4, beigesetzt am 14. Juli 1938."
   },
   {
    "id": "r27-vincenzo-antonio-birth",
@@ -964,6 +973,99 @@
    "changeNote": "The photograph is family-provided. Identifications, left to right, are by the family: Joe Belfore, Sammy Belfore, Babe Ruth, Lou Gehrig and an unidentified man, probably not a Belfore. The date is unknown. No site golf source names the man on the far right.",
    "headline_de": "Ein Familienfoto zeigt Joe und Sammy Belfore mit Babe Ruth und Lou Gehrig.",
    "changeNote_de": "Das Foto stammt von der Familie. Die Zuordnungen, von links nach rechts, stammen von der Familie: Joe Belfore, Sammy Belfore, Babe Ruth, Lou Gehrig und ein nicht identifizierter Mann, wahrscheinlich kein Belfore. Das Datum ist unbekannt. Keine Golfquelle auf dieser Website nennt den Mann ganz rechts."
+  },
+  {
+   "id": "hs-2026-11-27-holy-sepulchre-interments",
+   "covers": [
+    "placeevent:holy-sepulchre:pe-holy-sepulchre-buried-frank-belfore",
+    "placeevent:holy-sepulchre:pe-holy-sepulchre-buried-anthony-drew",
+    "placeevent:holy-sepulchre:pe-holy-sepulchre-buried-caroline-belfiore",
+    "placeevent:holy-sepulchre:pe-holy-sepulchre-buried-mollie-drew",
+    "placeevent:holy-sepulchre:pe-holy-sepulchre-buried-rose-belfiore",
+    "placeevent:holy-sepulchre:pe-holy-sepulchre-buried-patricia-drew-hendrie",
+    "placeevent:holy-sepulchre:pe-holy-sepulchre-buried-joseph-donofrio",
+    "placeevent:holy-sepulchre:pe-holy-sepulchre-buried-mary-donofrio",
+    "placeevent:holy-sepulchre:pe-holy-sepulchre-buried-patrick-hennessy",
+    "placeevent:holy-sepulchre:pe-holy-sepulchre-buried-francis-hennessy",
+    "placeevent:holy-sepulchre:pe-holy-sepulchre-buried-annie-hussey-hennessy",
+    "placeevent:holy-sepulchre:pe-holy-sepulchre-buried-barbara-hennessy",
+    "placeevent:holy-sepulchre:pe-holy-sepulchre-buried-henry-hennessy-1902",
+    "fact:frank-belfore:burial",
+    "fact:rose-belfiore:burial",
+    "fact:caroline-belfiore:burial",
+    "fact:mollie-drew:burial",
+    "fact:anthony-drew:burial",
+    "fact:patricia-drew-hendrie:burial",
+    "fact:joseph-donofrio:burial",
+    "fact:mary-donofrio:burial",
+    "fact:patrick-hennessy:burial",
+    "fact:francis-hennessy:burial",
+    "fact:annie-hussey-hennessy:burial",
+    "fact:barbara-hennessy:burial",
+    "fact:henry-hennessy-1902:burial"
+   ],
+   "personIds": [
+    "maria-donata-circelli",
+    "leonardantonio-belfiore",
+    "michael-belfiore",
+    "frances-towey",
+    "margaret-towey",
+    "frank-belfore",
+    "rose-belfiore",
+    "caroline-belfiore",
+    "mollie-drew",
+    "anthony-drew",
+    "patricia-drew-hendrie",
+    "joseph-donofrio",
+    "mary-donofrio",
+    "patrick-hennessy",
+    "francis-hennessy",
+    "annie-hussey-hennessy",
+    "barbara-hennessy",
+    "henry-hennessy-1902"
+   ],
+   "placeIds": [
+    "holy-sepulchre"
+   ],
+   "found": "2026-11-27",
+   "findType": "record",
+   "headline": "Holy Sepulchre Cemetery in New Rochelle holds the Belfiore, Towey and Hennessy families in several family plots, a shared burial ground the family had not known about.",
+   "foundBy": "Stuart - Italian",
+   "source": {
+    "text": "Holy Sepulchre Cemetery Office, New Rochelle, email from Steven, 27 November 2026, 3:22 PM ET, reading the cemetery's interment books (fee waived). The dates in the books are interment dates, not dates of death. Identifications of plot co-occupants with people already on this site are deductions from the names and dates, except where the books name the person we asked about.",
+    "url": "https://blessedsacramentnr.com/cemetery",
+    "text_de": "Büro des Holy Sepulchre Cemetery, New Rochelle, E-Mail von Steven, 27. November 2026, 15:22 Uhr ET, nach den Beisetzungsbüchern des Friedhofs (Gebühr erlassen). Die Daten in den Büchern sind Beisetzungsdaten, keine Todestage. Identifizierungen von Mitbeerdigten mit Personen, die auf dieser Seite schon stehen, sind Folgerungen aus den Namen und Daten, außer wo die Bücher die Person nennen, nach der wir gefragt haben."
+   },
+   "confidence": "probable",
+   "changeNote": "The cemetery office sent plot, grave and interment dates for Maria and Anthony Belfiore, Michael and Frances Belfiore, Margaret Towey, Patrick Hennessy and Elizabeth C. Hennessey, and named the others in those plots.",
+   "headline_de": "Der Holy Sepulchre Cemetery in New Rochelle birgt die Familien Belfiore, Towey und Hennessy in mehreren Familiengrabfeldern, ein gemeinsamer Begräbnisort, von dem die Familie nichts gewusst hatte.",
+   "changeNote_de": "Das Friedhofsbüro hat Grabfeld, Grab und Beisetzungsdaten für Maria und Anthony Belfiore, Michael und Frances Belfiore, Margaret Towey, Patrick Hennessy und Elizabeth C. Hennessey mitgeteilt und die anderen in diesen Grabfeldern genannt."
+  },
+  {
+   "id": "hs-2026-11-27-james-towey-burial-revised",
+   "covers": [
+    "fact:james-towey:burial"
+   ],
+   "personIds": [
+    "james-towey",
+    "margaret-towey"
+   ],
+   "placeIds": [
+    "holy-sepulchre"
+   ],
+   "found": "2026-11-27",
+   "findType": "correction",
+   "headline": "Holy Sepulchre Cemetery has no James J. Towey interred in 1945; the Towey plot holds a James Towey from 1935 and a Michael Towey from 1945.",
+   "foundBy": "Stuart - Italian",
+   "source": {
+    "text": "Holy Sepulchre Cemetery Office, New Rochelle, email from Steven, 27 November 2026, 3:22 PM ET. The office found no James J. Towey with a 1945 date. A James Towey in Mrs. Margaret Towey's plot was interred 25 July 1935; a Michael Towey there on 30 August 1945. James J. Towey's 4 September 1945 death, from the state index, is unchanged. The 1935 James is very probably his son James A., a deduction from the date.",
+    "url": "https://blessedsacramentnr.com/cemetery",
+    "text_de": "Büro des Holy Sepulchre Cemetery, New Rochelle, E-Mail von Steven, 27. November 2026, 15:22 Uhr ET. Das Büro fand keinen James J. Towey mit einem Datum von 1945. Ein James Towey in Mrs. Margaret Toweys Grabfeld wurde am 25. Juli 1935 beigesetzt; ein Michael Towey dort am 30. August 1945. Der Tod von James J. Towey am 4. September 1945, aus dem Sterbeindex, bleibt unverändert. Der James von 1935 ist sehr wahrscheinlich sein Sohn James A., eine Folgerung aus dem Datum."
+   },
+   "confidence": "probable",
+   "changeNote": "The earlier Find a Grave burial for James J. Towey at Holy Sepulchre is now disputed and is kept on the map as unverified, not removed.",
+   "headline_de": "Der Holy Sepulchre Cemetery hat keinen James J. Towey, der 1945 beigesetzt wurde; das Towey-Grabfeld hält einen James Towey von 1935 und einen Michael Towey von 1945.",
+   "changeNote_de": "Die frühere Find-a-Grave-Beisetzung für James J. Towey auf dem Holy Sepulchre ist nun umstritten und bleibt auf der Karte als ungeprüft stehen, wird nicht entfernt."
   }
  ]
 }
