@@ -1066,6 +1066,251 @@
    "changeNote": "The earlier Find a Grave burial for James J. Towey at Holy Sepulchre is now disputed and is kept on the map as unverified, not removed.",
    "headline_de": "Der Holy Sepulchre Cemetery hat keinen James J. Towey, der 1945 beigesetzt wurde; das Towey-Grabfeld hält einen James Towey von 1935 und einen Michael Towey von 1945.",
    "changeNote_de": "Die frühere Find-a-Grave-Beisetzung für James J. Towey auf dem Holy Sepulchre ist nun umstritten und bleibt auf der Karte als ungeprüft stehen, wird nicht entfernt."
+  },
+  {
+   "id": "mfj-2026-12-02-michael-obituary",
+   "covers": [
+    "document:michael-belfiore:07a6ae9c88",
+    "fact:michael-belfiore:obituary-1952",
+    "fact:michael-belfiore:survivors-in-1952",
+    "occupation:michael-belfiore:painter:",
+    "event:michael-belfiore:jan-17-1952-deduced:1952-01-17",
+    "birth:michael-belfiore",
+    "residence:michael-belfiore:46-mechanic-street:1952"
+   ],
+   "personIds": [
+    "michael-belfiore",
+    "mary-donofrio"
+   ],
+   "placeIds": [
+    "46-mechanic-street",
+    "new-rochelle-hospital"
+   ],
+   "found": "2026-12-02",
+   "findType": "record",
+   "headline": "Found Michael Belfiore's 1952 obituary: a painter of 46 Mechanic Street who died in New Rochelle Hospital aged 68, born in Italy on 15 December 1884 to Anthony and Maria Circelli Belfiore, with every surviving relative named.",
+   "foundBy": "Stuart - Italian",
+   "source": {
+    "text": "Newspaper obituary of Michael Belfiore, probably The Standard-Star (New Rochelle), probably 17 January 1952; the clipping shows no paper name or date. Clipping shared by Sebastian Belfiore.",
+    "text_de": "Zeitungsnachruf auf Michael Belfiore, wahrscheinlich in der Standard-Star (New Rochelle), wahrscheinlich 17. Januar 1952; der Ausschnitt zeigt weder Zeitungsnamen noch Datum. Ausschnitt von Sebastian Belfiore weitergegeben."
+   },
+   "confidence": "probable",
+   "image": "images/michael-belfiore-obituary-1952.jpg",
+   "imageAlt": "Newspaper clipping headed Michael Belfiore, with his obituary boxed in the left column and the top of the right column",
+   "changeNote": "The clipping reads 15 December 1884, which matches the birth act; Sebastian's typed copy had guessed the 18th. The notice gives his age as 68, one year more than the birth act allows.",
+   "headline_de": "Michaels Nachruf von 1952 gefunden: ein Maler aus 46 Mechanic Street, der im New Rochelle Hospital mit 68 Jahren starb, geboren am 15. Dezember 1884 in Italien als Sohn von Anthony und Maria Circelli Belfiore, mit allen Hinterbliebenen namentlich.",
+   "changeNote_de": "Der Ausschnitt liest den 15. Dezember 1884, was zum Geburtsakt passt; Sebastians Abschrift hatte den 18. vermutet. Die Notiz gibt sein Alter mit 68 an, ein Jahr mehr, als der Geburtsakt zulässt.",
+   "imageAlt_de": "Zeitungsausschnitt mit der Überschrift Michael Belfiore; sein Nachruf ist in der linken Spalte und am Anfang der rechten Spalte umrahmt"
+  },
+  {
+   "id": "mfj-2026-12-02-michael-societies-daytona",
+   "covers": [
+    "fact:michael-belfiore:church-and-societies",
+    "fact:michael-belfiore:daytona-beach"
+   ],
+   "personIds": [
+    "michael-belfiore",
+    "sammy-belfore"
+   ],
+   "placeIds": [
+    "daytona-beach"
+   ],
+   "found": "2026-12-02",
+   "findType": "connection",
+   "headline": "Michael Belfiore belonged to Holy Family Church, the Knights of Columbus, the Red Men, the Painters Union and the Elks Lodge in Daytona Beach, which with his brother Sammy living there suggests he spent time in Florida.",
+   "foundBy": "Stuart - Italian",
+   "source": {
+    "text": "Newspaper obituary of Michael Belfiore, probably The Standard-Star (New Rochelle), probably 17 January 1952; the clipping shows no paper name or date. Clipping shared by Sebastian Belfiore.",
+    "text_de": "Zeitungsnachruf auf Michael Belfiore, wahrscheinlich in der Standard-Star (New Rochelle), wahrscheinlich 17. Januar 1952; der Ausschnitt zeigt weder Zeitungsnamen noch Datum. Ausschnitt von Sebastian Belfiore weitergegeben."
+   },
+   "confidence": "unverified",
+   "changeNote": "The Daytona link is a deduction: the Elks Lodge membership and Sammy's home are records, but nothing yet shows Michael lived in Florida.",
+   "headline_de": "Michael Belfiore gehörte der Holy Family Church, den Knights of Columbus, den Red Men, der Painters Union und der Elks Lodge in Daytona Beach an; zusammen damit, dass sein Bruder Sammy dort lebte, deutet das darauf hin, dass er Zeit in Florida verbrachte.",
+   "changeNote_de": "Der Daytona-Bezug ist eine Folgerung: Die Mitgliedschaft bei den Elks und Sammys Wohnort sind belegt, aber nichts zeigt bisher, dass Michael in Florida wohnte."
+  },
+  {
+   "id": "mfj-2026-12-02-michael-58-years",
+   "covers": [
+    "fact:michael-belfiore:length-of-residence-in-new-rochelle"
+   ],
+   "personIds": [
+    "michael-belfiore"
+   ],
+   "found": "2026-12-02",
+   "findType": "record",
+   "headline": "Michael Belfiore's obituary gives him 58 years in New Rochelle, the same figure as his death certificate, which still conflicts with the December 1896 arrival on the Oregon.",
+   "foundBy": "Stuart - Italian",
+   "source": {
+    "text": "Newspaper obituary of Michael Belfiore, probably The Standard-Star (New Rochelle), probably 17 January 1952; the clipping shows no paper name or date. Clipping shared by Sebastian Belfiore.",
+    "text_de": "Zeitungsnachruf auf Michael Belfiore, wahrscheinlich in der Standard-Star (New Rochelle), wahrscheinlich 17. Januar 1952; der Ausschnitt zeigt weder Zeitungsnamen noch Datum. Ausschnitt von Sebastian Belfiore weitergegeben."
+   },
+   "confidence": "unverified",
+   "changeNote": "Logged as a conflict, not resolved. The arrival date on the site is unchanged.",
+   "headline_de": "Michael Belfiores Nachruf gibt ihm 58 Jahre in New Rochelle, dieselbe Zahl wie seine Sterbeurkunde, was weiter der Ankunft im Dezember 1896 auf der Oregon widerspricht.",
+   "changeNote_de": "Als Widerspruch vermerkt, nicht gelöst. Das Ankunftsdatum auf der Website bleibt unverändert."
+  },
+  {
+   "id": "mfj-2026-12-02-frances-obituary",
+   "covers": [
+    "fact:frances-towey:obituary-1967",
+    "fact:frances-towey:survivors-in-1967",
+    "fact:frances-towey:church-and-work",
+    "event:frances-towey:april-1967:1967-04",
+    "occupation:frances-towey:cashier-school-cafeteria:new-rochelle-high-school",
+    "residence:frances-towey:46-mechanic-street:1967",
+    "residence:frances-towey:46-mechanic-street:1952",
+    "death:frances-towey",
+    "fact:frances-towey:parents"
+   ],
+   "personIds": [
+    "frances-towey"
+   ],
+   "placeIds": [
+    "46-mechanic-street",
+    "new-rochelle-high-school",
+    "new-rochelle-hospital"
+   ],
+   "found": "2026-12-02",
+   "findType": "record",
+   "headline": "Found Frances Belfiore's 1967 obituary: she died at New Rochelle Hospital aged 69, a cashier in the high school cafeteria and a communicant of Blessed Sacrament Church, daughter of James and Margaret Towey and widow of Michael.",
+   "foundBy": "Stuart - Italian",
+   "source": {
+    "text": "Newspaper obituary of Frances Belfiore, April 1967; the clipping shows no paper name or date. Clipping shared by Sebastian Belfiore, probably from her Find a Grave memorial 281145747.",
+    "url": "https://www.findagrave.com/memorial/281145747/frances-belfiore",
+    "text_de": "Zeitungsnachruf auf Frances Belfiore, April 1967; der Ausschnitt zeigt weder Zeitungsnamen noch Datum. Ausschnitt von Sebastian Belfiore weitergegeben, wahrscheinlich von ihrem Find-a-Grave-Eintrag 281145747."
+   },
+   "confidence": "probable",
+   "changeNote": "The obituary says she died on a Saturday, which fits 15 April 1967 from the state death index. It also narrows her birthplace from New York to New Rochelle.",
+   "headline_de": "Frances Belfiores Nachruf von 1967 gefunden: Sie starb mit 69 Jahren im New Rochelle Hospital, war Kassiererin in der Kantine der High School und Kommunikantin der Blessed Sacrament Church, Tochter von James und Margaret Towey und Witwe von Michael.",
+   "changeNote_de": "Der Nachruf sagt, sie sei an einem Samstag gestorben, was zum 15. April 1967 aus dem Sterbeindex des Staates passt. Außerdem grenzt er ihren Geburtsort von New York auf New Rochelle ein."
+  },
+  {
+   "id": "mfj-2026-12-02-dorothy-daughter-question",
+   "covers": [
+    "fact:dorothy-belfiore-bridgeport:named-in-her-parents-obituaries",
+    "residence:dorothy-belfiore-bridgeport:yonkers:1952-and-1967"
+   ],
+   "personIds": [
+    "dorothy-belfiore-bridgeport",
+    "frances-towey",
+    "michael-belfiore"
+   ],
+   "placeIds": [
+    "yonkers"
+   ],
+   "found": "2026-12-02",
+   "findType": "connection",
+   "headline": "Michael's and Frances's obituaries both name a daughter, a Mrs. Racine of Yonkers, read as Dorothy, and Frances's calls her Mrs. Racine's mother, which leaves open whether Dorothy was Frances's daughter or stepdaughter.",
+   "foundBy": "Stuart - Italian",
+   "source": {
+    "text": "Obituaries of Michael Belfiore (about 17 January 1952) and Frances Belfiore (April 1967), clippings shared by Sebastian Belfiore",
+    "text_de": "Nachrufe auf Michael Belfiore (etwa 17. Januar 1952) und Frances Belfiore (April 1967), Ausschnitte von Sebastian Belfiore weitergegeben"
+   },
+   "confidence": "probable",
+   "changeNote": "Logged as an open question. The site still treats Dorothy as a child of Michael's earlier marriage.",
+   "headline_de": "Die Nachrufe auf Michael und Frances nennen beide eine Tochter, eine Mrs. Racine aus Yonkers, gelesen als Dorothy, und der von Frances nennt sie Mrs. Racines Mutter; so bleibt offen, ob Dorothy Frances' Tochter oder Stieftochter war.",
+   "changeNote_de": "Als offene Frage vermerkt. Die Website führt Dorothy weiterhin als Kind aus Michaels früherer Ehe."
+  },
+  {
+   "id": "mfj-2026-12-02-joseph-headstone",
+   "covers": [
+    "document:joseph-belfiore:4bf682309e",
+    "fact:joseph-belfiore:headstone",
+    "fact:joseph-belfiore:burial",
+    "fact:joseph-belfiore:military-service"
+   ],
+   "personIds": [
+    "joseph-belfiore"
+   ],
+   "placeIds": [
+    "calverton-national-cemetery"
+   ],
+   "found": "2026-12-02",
+   "findType": "photo",
+   "headline": "Found a photograph of Joseph C. Belfiore's Navy headstone at Calverton National Cemetery: ARM1, US Navy, World War II, 1 December 1922 to 19 October 1994.",
+   "foundBy": "Stuart - Italian",
+   "source": {
+    "text": "Find a Grave memorial 349375, Joseph C Belfiore, Calverton National Cemetery; headstone photograph shared by Sebastian Belfiore",
+    "url": "https://www.findagrave.com/memorial/349375/joseph-c-belfiore",
+    "text_de": "Find-a-Grave-Eintrag 349375, Joseph C Belfiore, Calverton National Cemetery; Foto des Grabsteins von Sebastian Belfiore weitergegeben"
+   },
+   "confidence": "probable",
+   "image": "images/joseph-c-belfiore-headstone.jpg",
+   "imageAlt": "White marble government headstone with a cross, inscribed Joseph C Belfiore, ARM1, US Navy, World War II, Dec 1 1922, Oct 19 1994",
+   "changeNote": "ARM1 read as aviation radioman first class is a deduction from the standard Navy abbreviation; no service record has been seen.",
+   "headline_de": "Ein Foto von Joseph C. Belfiores Navy-Grabstein auf dem Calverton National Cemetery gefunden: ARM1, US Navy, World War II, 1. Dezember 1922 bis 19. Oktober 1994.",
+   "changeNote_de": "ARM1 als Bordfunker erster Klasse zu lesen ist eine Folgerung aus der üblichen Abkürzung der Navy; eine Dienstunterlage wurde nicht gesehen.",
+   "imageAlt_de": "Weißer staatlicher Marmorgrabstein mit Kreuz, beschriftet Joseph C Belfiore, ARM1, US Navy, World War II, Dec 1 1922, Oct 19 1994"
+  },
+  {
+   "id": "mfj-2026-12-02-joseph-a-is-joseph-c",
+   "covers": [
+    "fact:joseph-belfiore:joseph-a-in-his-father-s-obituary",
+    "residence:joseph-belfiore:new-rochelle:1952"
+   ],
+   "personIds": [
+    "joseph-belfiore",
+    "michael-belfiore",
+    "frances-towey"
+   ],
+   "placeIds": [
+    "babylon",
+    "new-rochelle"
+   ],
+   "found": "2026-12-02",
+   "findType": "connection",
+   "headline": "Michael's 1952 obituary names a son Joseph A. of New Rochelle and Frances's 1967 obituary a son Joseph of Babylon, Long Island, read as Joseph C. Belfiore, who wrote Joseph Anthony on his 1938 Social Security application.",
+   "foundBy": "Stuart - Italian",
+   "source": {
+    "text": "Obituaries of Michael Belfiore (about 17 January 1952) and Frances Belfiore (April 1967), with the 1938 Social Security application index entry for Joseph Anthony Belfiore",
+    "text_de": "Nachrufe auf Michael Belfiore (etwa 17. Januar 1952) und Frances Belfiore (April 1967), mit dem Indexeintrag zum Antrag von Joseph Anthony Belfiore bei der Social Security von 1938"
+   },
+   "confidence": "probable",
+   "changeNote": "Read as one man but not proved, so no separate Joseph A. was added. The middle initials A and C match the names on his Social Security record.",
+   "headline_de": "Michaels Nachruf von 1952 nennt einen Sohn Joseph A. aus New Rochelle und der von Frances 1967 einen Sohn Joseph aus Babylon, Long Island, gelesen als Joseph C. Belfiore, der in seinem Antrag bei der Social Security von 1938 Joseph Anthony schrieb.",
+   "changeNote_de": "Als ein Mann gelesen, aber nicht bewiesen; daher wurde kein eigener Joseph A. hinzugefügt. Die Anfangsbuchstaben A und C passen zu den Namen in seinem Social-Security-Eintrag."
+  },
+  {
+   "id": "mfj-2026-12-02-mary-millburn-1952",
+   "covers": [
+    "residence:mary-donofrio:millburn:1952",
+    "event:mary-donofrio:january-1952:1952-01"
+   ],
+   "personIds": [
+    "mary-donofrio"
+   ],
+   "placeIds": [
+    "millburn"
+   ],
+   "found": "2026-12-02",
+   "findType": "record",
+   "headline": "Mary D'Onofrio was living in Millburn, New Jersey, in January 1952, according to her brother Michael's obituary.",
+   "foundBy": "Stuart - Italian",
+   "source": {
+    "text": "Newspaper obituary of Michael Belfiore, probably The Standard-Star (New Rochelle), probably 17 January 1952; the clipping shows no paper name or date. Clipping shared by Sebastian Belfiore.",
+    "text_de": "Zeitungsnachruf auf Michael Belfiore, wahrscheinlich in der Standard-Star (New Rochelle), wahrscheinlich 17. Januar 1952; der Ausschnitt zeigt weder Zeitungsnamen noch Datum. Ausschnitt von Sebastian Belfiore weitergegeben."
+   },
+   "confidence": "probable",
+   "headline_de": "Mary D'Onofrio lebte im Januar 1952 laut dem Nachruf ihres Bruders Michael in Millburn, New Jersey."
+  },
+  {
+   "id": "mfj-2026-12-02-edward-dc-las-vegas",
+   "covers": [
+    "fact:edward-belfiore:where-he-lived-in-1952-and-1967"
+   ],
+   "personIds": [
+    "edward-belfiore"
+   ],
+   "found": "2026-12-02",
+   "findType": "record",
+   "headline": "Edward Belfiore was living in Washington, D.C., in 1952 and in Las Vegas, Nevada, in 1967, as his parents' obituaries show.",
+   "foundBy": "Stuart - Italian",
+   "source": {
+    "text": "Obituaries of Michael Belfiore (about 17 January 1952) and Frances Belfiore (April 1967), clippings shared by Sebastian Belfiore",
+    "text_de": "Nachrufe auf Michael Belfiore (etwa 17. Januar 1952) und Frances Belfiore (April 1967), Ausschnitte von Sebastian Belfiore weitergegeben"
+   },
+   "confidence": "probable",
+   "headline_de": "Edward Belfiore lebte 1952 in Washington, D.C., und 1967 in Las Vegas, Nevada, wie die Nachrufe auf seine Eltern zeigen."
   }
  ]
 }

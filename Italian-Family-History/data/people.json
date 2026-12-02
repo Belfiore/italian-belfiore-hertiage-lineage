@@ -2,7 +2,7 @@
  "meta": {
   "schemaVersion": 1,
   "title": "Belfiore & Circelli family",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "confidenceScale": [
    "confirmed",
    "probable",
@@ -2721,10 +2721,11 @@
     "place": "San Bartolomeo in Galdo, Benevento, Italy",
     "placeId": "vico-passaro-san-bartolomeo",
     "sourceIds": [
-     "birth-michele-1884"
+     "birth-michele-1884",
+     "obit-michael-belfiore-1952"
     ],
     "confidence": "confirmed",
-    "note": "Birth act 440 of 1884, read on the original page: born at 10:15 in the morning in the family house, no. 17 of a lane read as Vico Passaro (reading uncertain).",
+    "note": "Birth act 440 of 1884, read on the original page: born at 10:15 in the morning in the family house, no. 17 of a lane read as Vico Passaro (reading uncertain). His 1952 obituary also gives 15 December 1884 and names his parents as Anthony and Maria Circelli Belfiore.",
     "alternates": [
      {
       "date": "1885-12-15",
@@ -2744,7 +2745,7 @@
       "note": "1942 draft card"
      }
     ],
-    "note_de": "Geburtsakt 440 von 1884, auf der Originalseite gelesen: geboren um 10:15 Uhr morgens im Haus der Familie, Nr. 17 einer Gasse, gelesen als Vico Passaro (Lesung unsicher)."
+    "note_de": "Geburtsakt 440 von 1884, auf der Originalseite gelesen: geboren um 10:15 Uhr morgens im Haus der Familie, Nr. 17 einer Gasse, gelesen als Vico Passaro (Lesung unsicher). Auch sein Nachruf von 1952 nennt den 15. Dezember 1884 und als Eltern Anthony und Maria Circelli Belfiore."
    },
    "death": {
     "date": "1952-01-16",
@@ -2793,7 +2794,8 @@
      "address": "46 Mechanic Street",
      "years": "1952",
      "sourceIds": [
-      "death-michael-1952"
+      "death-michael-1952",
+      "obit-michael-belfiore-1952"
      ],
      "confidence": "confirmed",
      "placeId": "46-mechanic-street"
@@ -2909,6 +2911,18 @@
      "confidence": "probable",
      "placeId": "new-rochelle",
      "title_de": "Anstreicher"
+    },
+    {
+     "title": "Painter",
+     "employer": null,
+     "place": "New Rochelle",
+     "years": "1952",
+     "sourceIds": [
+      "obit-michael-belfiore-1952"
+     ],
+     "confidence": "probable",
+     "placeId": "new-rochelle",
+     "title_de": "Maler"
     }
    ],
    "immigration": {
@@ -2917,11 +2931,12 @@
     "port": null,
     "age": null,
     "sourceIds": [
-     "death-michael-1952"
+     "death-michael-1952",
+     "obit-michael-belfiore-1952"
     ],
     "confidence": "unverified",
-    "note": "Ship and date unknown. 58 years of residence at his death suggests about 1894.",
-    "note_de": "Schiff und Datum unbekannt. 58 Jahre Aufenthalt bei seinem Tod legen etwa 1894 nahe."
+    "note": "Ship and date unknown. 58 years of residence at his death suggests about 1894. His 1952 obituary gives the same 58 years, which is probably the same family account as the death certificate and not a second witness.",
+    "note_de": "Schiff und Datum unbekannt. 58 Jahre Aufenthalt bei seinem Tod legen etwa 1894 nahe. Sein Nachruf von 1952 nennt dieselben 58 Jahre, wahrscheinlich dieselbe Familienauskunft wie die Sterbeurkunde und kein zweiter Zeuge."
    },
    "voyages": [
     {
@@ -2944,7 +2959,7 @@
    ],
    "cardPlace": "New Rochelle, NY",
    "summary": "The eldest son and the only one of the four brothers born in Italy. A house painter in New Rochelle for most of his life, married twice, and Seb's great-grandfather.",
-   "story": "Michael Kirtus Belfiore registered for the draft on September 12, 1918, the day the United States called up every man from 18 to 45.[^ctx-ww1-draft] The registrar described him as of medium height and medium build, with brown eyes and black hair. He was thirty-two, a painter, living at 114 Winyah Avenue in New Rochelle and working for an employer whose name reads as Witmark, at 8 Banks Street.[^ww1-michael]\n\nTwo answers on that card matter more than the rest. For citizenship he wrote \"Father Papers\", in the column for men who became citizens through a father's naturalization before they turned twenty-one. And as his nearest relative he named \"(Child) Dorothy Belfiore\" of 216 Hamilton Street, Bridgeport, Connecticut.[^ww1-michael] He signed the card himself: Michael, then a word he struck out, then Belfiore, with Kirtus written underneath.\n\n## Born in Italy\n\nHe was born on 15 December 1884 at a quarter past ten in the morning, in the family house at no. 17 of a lane whose name reads as Vico Passaro, in San Bartolomeo in Galdo. Two days later his father Leonardantonio, twenty-three, carried him to the town hall to be registered.[^birth-michele-1884] His American papers never quite agreed: the 1918 card and the transcription of his death certificate say 1885, and his 1942 card says 1883.[^ww1-michael][^death-michael-1952][^ww2-michael] The Italian act, written down two days after he was born, settles it.\n\nHe was the only one of the four brothers born in Italy.[^standard-star-obit] When he crossed is unknown. His death certificate gives 58 years of residence, which would mean about 1894.[^death-michael-1952] The 1940 census recorded him as naturalized, which matches the 1918 card: he became a citizen through his father.[^census-1940][^ww1-michael]\n\n## Two marriages\n\nDorothy, the child named on the 1918 card, was living in Bridgeport, apart from her father. Family knowledge holds that she was the daughter of an earlier marriage. The first wife's name is not known.[^family-knowledge]\n\nHis second wife was Frances Towey, an Irish-American born in New York in 1897.[^ssdi-frances][^family-knowledge] In April 1940 the census found them at 488 North Avenue, New Rochelle, with their sons Edward, nineteen, and Joseph, seventeen. Michael had left school after seventh grade. He was out of work and had been looking for thirty-six weeks; in 1939 he had worked sixteen weeks as a building painter and earned $200. Frances worked twenty hours a week in a high school cafeteria and had earned $420. Joseph, still in school, worked as a grocery delivery boy.[^census-1940]\n\n## The non-golfing brother\n\nWhile his three younger brothers became golf professionals at clubs from Daytona Beach to Grosse Pointe, Michael stayed in New Rochelle and painted. Sammy's obituary called him \"their non-golfing brother\".[^standard-star-obit]\n\nIn April 1942 he registered again, in the \"old man's registration\" for men born between 1877 and 1897.[^ctx-ww2-fourth] He lived at 48 Coligni Avenue and had no telephone. His employer was Alfred A. Last of 141 Chauncey Avenue. The person who would always know his address was \"Wife, same address\".[^ww2-michael]\n\nHe died at New Rochelle Hospital on January 16, 1952, of arteriosclerotic heart disease, and was buried at Holy Sepulchre Cemetery three days later. Frances was the informant on his death certificate. His last address was 46 Mechanic Street.[^death-michael-1952] His grandson William, Seb's uncle, was not yet two.[^family-william]\n\nUpdate, November 2026. Michael crossed with his mother on the Oregon in December 1896, a boy of twelve listed as Michele.[^oregon-1896-manifest] In Italy, the 1884 birth index for San Bartolomeo lists \"Belfiore Michele Antonio, son of Leonardantonio\" as act 440, a number beyond the 417 acts of the main register, so the act sits in a supplementary register that is not online.[^index-births-1884] His cards and censuses give 1883 and 1885, so the act itself, once it could be read, would settle his year.\n\nTwo more censuses tell us about the years between his marriages. In January 1920 Michael was a widower of thirty-four, lodging with a family in New Rochelle and managing a bowling alley of his own; the same census also lists a \"Mike\", thirty-six, at his parents' home, very likely the same man counted twice.[^census-1920-michael][^census-1920] By 1930 he was married to Frances, working again as a house painter, with Dorothy, seventeen, and the boys Edward and Joseph at home.[^census-1930-michael] On that census he gave his age at first marriage as thirty-seven, which seems to describe his marriage to Frances about 1920 rather than his first.\n\nUpdate, November 2026: Michael's addresses. In 1900 and 1905 he lived with his parents on Lawton Street and at house 62. In 1920, a widower, he lodged on North Avenue with John and Margaret Stephens; twenty years later his own family lived at 488 North Avenue. In 1930 he, Frances and the children rented 52 Brook Street, a few doors from 41 and 54 Brook, where his parents had lived.[^census-1900][^census-1905][^census-1920-michael][^census-1930-michael][^census-1940] In 1950 the census found him, aged sixty-five, at home with Frances and Edward.[^census-1950-frances]\n\nUpdate, November 2026: Michael's birth act has been found and read. It is act 440 of the 1884 births, and it turned out to be online after all, on the 18th page of the register as Antenati now shows it. On 17 December 1884 his father Leonardantonio, twenty-three and a farm worker, came to the town hall to report that his wife Donata Circelli had given birth to a boy at a quarter past ten in the morning of 15 December, at home, at number 17 of a lane whose name reads like Vico Passaro.[^birth-michele-1884] So Michael was born on 15 December 1884, the date his draft cards remembered, in the year that sits between the two years they gave. One of the two witnesses was Antonia Circelli, daughter of the late Giuseppe: his mother's elder sister, his aunt. Nobody in the room but the officer could write.\n\nUpdate, 27 November 2026. A Fold3 index to the Army's First World War transport lists names Michael K. Belfiore as a passenger on the Princess Matoika, which left Newport News on 20 December 1918. His contact is given as Toney Belfiore of New Rochelle, almost certainly his father Antonio. This is an index line only; the list itself has not been opened, so it is a lead for his wartime service, not a full reading of the record.[^army-transport-princess-matoika-1918]\n\nUpdate, 27 November 2026. The Holy Sepulchre Cemetery office confirms that Michael Belfiore lies in Section E-South, Ranges X and W, Plot 1, grave 3. The plot is owned by Mary D'Onofrio. The books record no interment date for him. His death certificate, already in hand, says he was buried there on 19 January 1952, three days after he died; the missing date in the cemetery book does not contradict that. Frances Belfiore was interred in the same grave on 19 April 1967. Also buried in the plot are Joseph D'Onofrio (22 December 1945) and Mary D'Onofrio (27 June 1972). The names fit Michael's sister Mary and her husband Joseph; that reading is a deduction from the names, the plot owner, and the family already on this site.[^holy-sepulchre-office-2026-11-27][^death-michael-1952]\n",
+   "story": "Michael Kirtus Belfiore registered for the draft on September 12, 1918, the day the United States called up every man from 18 to 45.[^ctx-ww1-draft] The registrar described him as of medium height and medium build, with brown eyes and black hair. He was thirty-two, a painter, living at 114 Winyah Avenue in New Rochelle and working for an employer whose name reads as Witmark, at 8 Banks Street.[^ww1-michael]\n\nTwo answers on that card matter more than the rest. For citizenship he wrote \"Father Papers\", in the column for men who became citizens through a father's naturalization before they turned twenty-one. And as his nearest relative he named \"(Child) Dorothy Belfiore\" of 216 Hamilton Street, Bridgeport, Connecticut.[^ww1-michael] He signed the card himself: Michael, then a word he struck out, then Belfiore, with Kirtus written underneath.\n\n## Born in Italy\n\nHe was born on 15 December 1884 at a quarter past ten in the morning, in the family house at no. 17 of a lane whose name reads as Vico Passaro, in San Bartolomeo in Galdo. Two days later his father Leonardantonio, twenty-three, carried him to the town hall to be registered.[^birth-michele-1884] His American papers never quite agreed: the 1918 card and the transcription of his death certificate say 1885, and his 1942 card says 1883.[^ww1-michael][^death-michael-1952][^ww2-michael] The Italian act, written down two days after he was born, settles it.\n\nHe was the only one of the four brothers born in Italy.[^standard-star-obit] When he crossed is unknown. His death certificate gives 58 years of residence, which would mean about 1894.[^death-michael-1952] The 1940 census recorded him as naturalized, which matches the 1918 card: he became a citizen through his father.[^census-1940][^ww1-michael]\n\n## Two marriages\n\nDorothy, the child named on the 1918 card, was living in Bridgeport, apart from her father. Family knowledge holds that she was the daughter of an earlier marriage. The first wife's name is not known.[^family-knowledge]\n\nHis second wife was Frances Towey, an Irish-American born in New York in 1897.[^ssdi-frances][^family-knowledge] In April 1940 the census found them at 488 North Avenue, New Rochelle, with their sons Edward, nineteen, and Joseph, seventeen. Michael had left school after seventh grade. He was out of work and had been looking for thirty-six weeks; in 1939 he had worked sixteen weeks as a building painter and earned $200. Frances worked twenty hours a week in a high school cafeteria and had earned $420. Joseph, still in school, worked as a grocery delivery boy.[^census-1940]\n\n## The non-golfing brother\n\nWhile his three younger brothers became golf professionals at clubs from Daytona Beach to Grosse Pointe, Michael stayed in New Rochelle and painted. Sammy's obituary called him \"their non-golfing brother\".[^standard-star-obit]\n\nIn April 1942 he registered again, in the \"old man's registration\" for men born between 1877 and 1897.[^ctx-ww2-fourth] He lived at 48 Coligni Avenue and had no telephone. His employer was Alfred A. Last of 141 Chauncey Avenue. The person who would always know his address was \"Wife, same address\".[^ww2-michael]\n\nHe died at New Rochelle Hospital on January 16, 1952, of arteriosclerotic heart disease, and was buried at Holy Sepulchre Cemetery three days later. Frances was the informant on his death certificate. His last address was 46 Mechanic Street.[^death-michael-1952] His grandson William, Seb's uncle, was not yet two.[^family-william]\n\nUpdate, November 2026. Michael crossed with his mother on the Oregon in December 1896, a boy of twelve listed as Michele.[^oregon-1896-manifest] In Italy, the 1884 birth index for San Bartolomeo lists \"Belfiore Michele Antonio, son of Leonardantonio\" as act 440, a number beyond the 417 acts of the main register, so the act sits in a supplementary register that is not online.[^index-births-1884] His cards and censuses give 1883 and 1885, so the act itself, once it could be read, would settle his year.\n\nTwo more censuses tell us about the years between his marriages. In January 1920 Michael was a widower of thirty-four, lodging with a family in New Rochelle and managing a bowling alley of his own; the same census also lists a \"Mike\", thirty-six, at his parents' home, very likely the same man counted twice.[^census-1920-michael][^census-1920] By 1930 he was married to Frances, working again as a house painter, with Dorothy, seventeen, and the boys Edward and Joseph at home.[^census-1930-michael] On that census he gave his age at first marriage as thirty-seven, which seems to describe his marriage to Frances about 1920 rather than his first.\n\nUpdate, November 2026: Michael's addresses. In 1900 and 1905 he lived with his parents on Lawton Street and at house 62. In 1920, a widower, he lodged on North Avenue with John and Margaret Stephens; twenty years later his own family lived at 488 North Avenue. In 1930 he, Frances and the children rented 52 Brook Street, a few doors from 41 and 54 Brook, where his parents had lived.[^census-1900][^census-1905][^census-1920-michael][^census-1930-michael][^census-1940] In 1950 the census found him, aged sixty-five, at home with Frances and Edward.[^census-1950-frances]\n\nUpdate, November 2026: Michael's birth act has been found and read. It is act 440 of the 1884 births, and it turned out to be online after all, on the 18th page of the register as Antenati now shows it. On 17 December 1884 his father Leonardantonio, twenty-three and a farm worker, came to the town hall to report that his wife Donata Circelli had given birth to a boy at a quarter past ten in the morning of 15 December, at home, at number 17 of a lane whose name reads like Vico Passaro.[^birth-michele-1884] So Michael was born on 15 December 1884, the date his draft cards remembered, in the year that sits between the two years they gave. One of the two witnesses was Antonia Circelli, daughter of the late Giuseppe: his mother's elder sister, his aunt. Nobody in the room but the officer could write.\n\nUpdate, 27 November 2026. A Fold3 index to the Army's First World War transport lists names Michael K. Belfiore as a passenger on the Princess Matoika, which left Newport News on 20 December 1918. His contact is given as Toney Belfiore of New Rochelle, almost certainly his father Antonio. This is an index line only; the list itself has not been opened, so it is a lead for his wartime service, not a full reading of the record.[^army-transport-princess-matoika-1918]\n\nUpdate, 27 November 2026. The Holy Sepulchre Cemetery office confirms that Michael Belfiore lies in Section E-South, Ranges X and W, Plot 1, grave 3. The plot is owned by Mary D'Onofrio. The books record no interment date for him. His death certificate, already in hand, says he was buried there on 19 January 1952, three days after he died; the missing date in the cemetery book does not contradict that. Frances Belfiore was interred in the same grave on 19 April 1967. Also buried in the plot are Joseph D'Onofrio (22 December 1945) and Mary D'Onofrio (27 June 1972). The names fit Michael's sister Mary and her husband Joseph; that reading is a deduction from the names, the plot owner, and the family already on this site.[^holy-sepulchre-office-2026-11-27][^death-michael-1952]\n\nUpdate, 2 December 2026. A newspaper obituary for Michael has been added, and its details change little but confirm much. The clipping does not show the paper or the date. It says he died \"yesterday\", and his death certificate gives 16 January 1952, so it was very probably printed on 17 January 1952, most likely in The Standard-Star of New Rochelle (a deduction; the paper is not confirmed). It calls him a painter of 46 Mechanic Street who died in New Rochelle Hospital after a long illness. It says he was born in Italy on 15 December 1884, the son of the late Anthony and Maria Circelli Belfiore, which agrees with his birth act, and that he had been a resident of New Rochelle for 58 years.[^obit-michael-belfiore-1952] That is the same figure as his death certificate. It points to about 1894, while the Oregon manifest puts his arrival in December 1896, so the two readings stay side by side. The notice also gives his age as sixty-eight, one year more than his birth act and his death date allow.\n\nHe was a communicant of Holy Family Church and a member of its Holy Name Society. He belonged to the New Rochelle Lodge of the Knights of Columbus, the Red Men and the Painters Union, and also to the Elks Lodge in Daytona Beach, Florida. His brother Sammy lived in Daytona Beach, so the Elks membership suggests Michael spent time there, perhaps in winter or on visits. That is a deduction: nothing yet shows that he lived in Florida.\n\nThe notice names his survivors: his wife Frances; a daughter, Mrs. Joseph Racine of Yonkers; two sons, Joseph A. of New Rochelle and Edward J. of Washington, D.C.; his brothers Frank and Joseph of Detroit and Sammy of Daytona Beach; and five sisters, Mrs. Philip Paternostro of Hartford, Mrs. Mary D'Onofrio of Millburn, New Jersey, Rose and Carolyn Belfiore and Mrs. Molly Drew, all of New Rochelle. It counts three grandchildren. The type on the clipping is blurred, and it reads Frances's surname as \"Tower\"; her own obituary and every record give Towey.\n",
    "timeline": [
     {
      "date": "1884-12-15",
@@ -3127,6 +3142,19 @@
      "confidence": "confirmed",
      "event_de": "Stirbt im New Rochelle Hospital; begraben auf dem Holy Sepulchre Cemetery am 19. Januar.",
      "label_de": "16. Januar 1952"
+    },
+    {
+     "date": "1952-01-17",
+     "label": "Jan 17, 1952 (deduced)",
+     "event": "His obituary appears, about a day after his death. The clipping shows no date; 'died yesterday' and the 16 January death date make 17 January the likely day.",
+     "sourceIds": [
+      "obit-michael-belfiore-1952",
+      "death-michael-1952"
+     ],
+     "kind": "life",
+     "confidence": "probable",
+     "event_de": "Sein Nachruf erscheint, etwa einen Tag nach seinem Tod. Der Ausschnitt zeigt kein Datum; „died yesterday“ und der Todestag 16. Januar machen den 17. Januar zum wahrscheinlichen Tag.",
+     "label_de": "17. Januar 1952 (erschlossen)"
     }
    ],
    "facts": [
@@ -3229,6 +3257,60 @@
      "confidence": "probable",
      "label_de": "Truppentransport, Dezember 1918",
      "value_de": "Ein Fold3-Index zu den Transportlisten der Armee im Ersten Weltkrieg nennt Michael K. Belfiore auf der Princess Matoika, Abfahrt von Newport News am 20. Dezember 1918, mit Kontakt Toney Belfiore aus New Rochelle, sehr wahrscheinlich sein Vater. Nur auf Indexebene; die Liste selbst ist nicht gelesen worden"
+    },
+    {
+     "label": "Obituary, 1952",
+     "value": "A newspaper notice calls him a painter of 46 Mechanic Street who died the day before, in New Rochelle Hospital, after a long illness, aged 68. It gives his birth as Dec. 15, 1884, in Italy, and his parents as the late Anthony and Maria Circelli Belfiore, which agrees with his birth act. The age of 68 is a year more than the birth act and his death date give (67)",
+     "sourceIds": [
+      "obit-michael-belfiore-1952",
+      "birth-michele-1884"
+     ],
+     "confidence": "probable",
+     "label_de": "Nachruf, 1952",
+     "value_de": "Eine Zeitungsnotiz nennt ihn einen Maler aus 46 Mechanic Street, der am Vortag im New Rochelle Hospital nach langer Krankheit gestorben sei, 68 Jahre alt. Sie gibt seine Geburt als „Dec. 15, 1884“ in Italien an und seine Eltern als die verstorbenen Anthony und Maria Circelli Belfiore, was zu seinem Geburtsakt passt. Das Alter von 68 ist ein Jahr mehr, als Geburtsakt und Sterbedatum ergeben (67)"
+    },
+    {
+     "label": "Length of residence in New Rochelle",
+     "value": "58 years, says the 1952 obituary, the same figure as his death certificate. That points to about 1894, but the Oregon manifest places his arrival in December 1896 (56 years before his death). Both readings stay until a record settles it",
+     "sourceIds": [
+      "obit-michael-belfiore-1952",
+      "death-michael-1952",
+      "oregon-1896-manifest"
+     ],
+     "confidence": "unverified",
+     "label_de": "Dauer des Aufenthalts in New Rochelle",
+     "value_de": "58 Jahre, sagt der Nachruf von 1952, dieselbe Zahl wie seine Sterbeurkunde. Das weist auf etwa 1894, aber die Passagierliste der Oregon setzt seine Ankunft im Dezember 1896 an (56 Jahre vor seinem Tod). Beide Lesarten bleiben, bis eine Unterlage entscheidet"
+    },
+    {
+     "label": "Church and societies",
+     "value": "A communicant of Holy Family Church and a member of its Holy Name Society. He belonged to New Rochelle Lodge of the Knights of Columbus, the Red Men and the Painters Union in New Rochelle, and to the Elks Lodge in Daytona Beach, Florida (as listed in the 1952 obituary)",
+     "sourceIds": [
+      "obit-michael-belfiore-1952"
+     ],
+     "confidence": "probable",
+     "label_de": "Kirche und Vereinigungen",
+     "value_de": "Kommunikant der Holy Family Church und Mitglied ihrer Holy Name Society. Er gehörte der New Rochelle Lodge der Knights of Columbus, den Red Men und der Painters Union in New Rochelle an, außerdem der Elks Lodge in Daytona Beach, Florida (wie im Nachruf von 1952 aufgeführt)"
+    },
+    {
+     "label": "Daytona Beach",
+     "value": "Deduction, not a record: he belonged to the Elks Lodge in Daytona Beach, and his brother Sammy lived there. Together these suggest he spent time in Daytona Beach, perhaps wintering or visiting. Nothing yet shows that he lived in Florida",
+     "sourceIds": [
+      "obit-michael-belfiore-1952",
+      "standard-star-obit"
+     ],
+     "confidence": "unverified",
+     "label_de": "Daytona Beach",
+     "value_de": "Folgerung, keine Unterlage: Er gehörte der Elks Lodge in Daytona Beach an, und sein Bruder Sammy lebte dort. Zusammen deutet das darauf hin, dass er Zeit in Daytona Beach verbrachte, vielleicht im Winter oder bei Besuchen. Nichts zeigt bisher, dass er in Florida wohnte"
+    },
+    {
+     "label": "Survivors in 1952",
+     "value": "His wife Frances; a daughter, Mrs. Joseph Racine of Yonkers; two sons, Joseph A. of New Rochelle and Edward J. of Washington, D.C.; three brothers, Frank and Joseph of Detroit and Sammy of Daytona Beach; five sisters, Mrs. Philip Paternostro of Hartford, Connecticut, Mrs. Mary D'Onofrio of Millburn, New Jersey, Rose and Carolyn Belfiore and Mrs. Molly Drew, all of New Rochelle; and three grandchildren",
+     "sourceIds": [
+      "obit-michael-belfiore-1952"
+     ],
+     "confidence": "probable",
+     "label_de": "Hinterbliebene 1952",
+     "value_de": "Seine Frau Frances; eine Tochter, Mrs. Joseph Racine aus Yonkers; zwei Söhne, Joseph A. aus New Rochelle und Edward J. aus Washington, D.C.; drei Brüder, Frank und Joseph aus Detroit und Sammy aus Daytona Beach; fünf Schwestern, Mrs. Philip Paternostro aus Hartford, Connecticut, Mrs. Mary D'Onofrio aus Millburn, New Jersey, Rose und Carolyn Belfiore und Mrs. Molly Drew, alle aus New Rochelle; und drei Enkelkinder"
     }
    ],
    "media": [
@@ -3402,6 +3484,18 @@
      "alt": "Second page of the 1884 birth act 440 with the witness lines boxed",
      "alt_de": "Zweite Seite des Geburtsakts 440 von 1884 mit eingerahmten Zeugenzeilen",
      "caption_de": "Das Ende von Akt 440 auf der nächsten Seite: die Zeugen Antonia Circelli und Antonio Popolillo."
+    },
+    {
+     "id": "obit-michael-belfiore-1952",
+     "file": "images/michael-belfiore-obituary-1952.jpg",
+     "thumb": "images/thumbs/michael-belfiore-obituary-1952.jpg",
+     "caption": "Michael Belfiore's obituary, newspaper clipping, probably 17 January 1952 (paper and date not shown). His notice is boxed: the left column and the top of the right column. The rest of the right column is another man's notice.",
+     "type": "document",
+     "sourceId": "obit-michael-belfiore-1952",
+     "alt": "Newspaper clipping headed Michael Belfiore, with his obituary boxed in the left column and the top of the right column",
+     "transcription": "MICHAEL BELFIORE\nMichael Belfiore, a painter, of 46 Mechanic Street, died yesterday in New Rochelle Hospital after a long illness. He was sixty-eight.\nBorn in Italy, Dec. 15, 1884, son of the late Anthony and Maria Circelli Belfiore, he had been a resident of New Rochelle for 58 [digits blurred; agrees with the death certificate] years. A communicant of Holy Family Church, he was a member of its Holy Name Society, and belonged to New Rochelle Lodge, Knights of Columbus, the Red Men and the Painters Union here and the Elks Lodge in Daytona Beach, Fla.\nBesides his wife, the former Frances Tower [sic: the blurred clipping reads Tower; her own obituary and the records give Towey], he is survived by a daughter, Mrs. Joseph Racine of Yonkers; two sons, Joseph A. of New Rochelle and Edward J. Belfiore of Washington, D. C.; three brothers, Frank and Joseph of Detroit, and Sammy of Daytona Beach, Fla.; five sisters, Mrs. Philip Paternostro of Hartford, Conn., Mrs. Mary D'Onofrio of Millburn, N. J., Rose and Carolyn Belfiore and Mrs. Molly Drew, all of New Rochelle; and three grandchildren.",
+     "alt_de": "Zeitungsausschnitt mit der Überschrift Michael Belfiore; sein Nachruf ist in der linken Spalte und am Anfang der rechten Spalte umrahmt",
+     "caption_de": "Michael Belfiores Nachruf, Zeitungsausschnitt, wahrscheinlich 17. Januar 1952 (Zeitung und Datum nicht zu sehen). Sein Nachruf ist umrahmt: die linke Spalte und der Anfang der rechten Spalte. Der Rest der rechten Spalte ist der Nachruf auf einen anderen Mann."
     }
    ],
    "openQuestions": [
@@ -3422,6 +3516,12 @@
      "record": "Not in the New York State marriage index for 1919, 1920 or 1921 (read page by page in November 2026), nor in New York City's. Look next at Connecticut town clerks (Bridgeport, Greenwich, Stamford) and New Jersey, 1920.",
      "question_de": "Wann heiratete er Frances Towey?",
      "record_de": "Nicht im Heiratsindex des Staates New York für 1919, 1920 oder 1921 (im November 2026 Seite für Seite gelesen) und auch nicht in dem von New York City. Als Nächstes bei den Standesbeamten der Städte in Connecticut nachsehen (Bridgeport, Greenwich, Stamford) und in New Jersey, 1920."
+    },
+    {
+     "question": "Which newspaper and which day printed his obituary?",
+     "record": "The clipping shows neither. The Standard-Star of New Rochelle for 17 January 1952 (on Newspapers.com) is the likeliest; a search of that page would confirm the paper and the date.",
+     "question_de": "Welche Zeitung druckte seinen Nachruf, und an welchem Tag?",
+     "record_de": "Der Ausschnitt zeigt weder das eine noch das andere. Die Standard-Star aus New Rochelle vom 17. Januar 1952 (auf Newspapers.com) ist am wahrscheinlichsten; ein Blick auf diese Seite würde Zeitung und Datum bestätigen."
     }
    ],
    "relatedPages": [
@@ -3484,7 +3584,7 @@
    "portrait": null,
    "isLiving": false,
    "summary_de": "Der älteste Sohn und der einzige der vier Brüder, der in Italien geboren wurde. Den größten Teil seines Lebens Anstreicher in New Rochelle, zweimal verheiratet, und Urgroßvater von Seb.",
-   "story_de": "Michael Kirtus Belfiore ließ sich am 12. September 1918 zur Musterung eintragen, an dem Tag, an dem die United States jeden Mann von 18 bis 45 einberiefen.[^ctx-ww1-draft] Der Registrator beschrieb ihn als von mittlerer Größe und mittlerem Körperbau, mit braunen Augen und schwarzem Haar. Er war 32, Maler, wohnte in der 114 Winyah Avenue in New Rochelle und arbeitete für einen Arbeitgeber, dessen Name sich als Witmark liest, in der 8 Banks Street.[^ww1-michael]\n\nZwei Antworten auf dieser Karte wiegen mehr als der Rest. Zur Staatsbürgerschaft schrieb er „Father Papers“ (Papiere des Vaters), in der Spalte für Männer, die durch die Einbürgerung eines Vaters Staatsbürger wurden, bevor sie 21 wurden. Und als nächsten Verwandten nannte er „(Child) Dorothy Belfiore“ (Kind Dorothy Belfiore) aus der 216 Hamilton Street, Bridgeport, Connecticut.[^ww1-michael] Er unterschrieb die Karte selbst: Michael, dann ein Wort, das er durchstrich, dann Belfiore, mit Kirtus daruntergeschrieben.\n\n## In Italien geboren\n\nEr wurde am 15. Dezember 1884 um Viertel nach zehn Uhr morgens geboren, im Haus der Familie, Nr. 17 einer Gasse, deren Name sich als Vico Passaro liest, in San Bartolomeo in Galdo. Zwei Tage später brachte sein Vater Leonardantonio, 23, ihn zur Eintragung auf das Rathaus.[^birth-michele-1884] Seine amerikanischen Papiere stimmten nie ganz überein: die Karte von 1918 und die Abschrift seiner Sterbeurkunde sagen 1885, und seine Karte von 1942 sagt 1883.[^ww1-michael][^death-michael-1952][^ww2-michael] Der italienische Akt, zwei Tage nach seiner Geburt niedergeschrieben, entscheidet es.\n\nEr war der einzige der vier Brüder, der in Italien geboren wurde.[^standard-star-obit] Wann er übersetzte, ist unbekannt. Seine Sterbeurkunde gibt 58 Jahre Aufenthalt an, was etwa 1894 bedeuten würde.[^death-michael-1952] Die Volkszählung von 1940 verzeichnete ihn als eingebürgert, was zur Karte von 1918 passt: er wurde durch seinen Vater Staatsbürger.[^census-1940][^ww1-michael]\n\n## Zwei Ehen\n\nDorothy, das auf der Karte von 1918 genannte Kind, lebte in Bridgeport, getrennt von ihrem Vater. Das Familienwissen hält fest, dass sie die Tochter einer früheren Ehe war. Der Name der ersten Frau ist nicht bekannt.[^family-knowledge]\n\nSeine zweite Frau war Frances Towey, eine Irisch-Amerikanerin, 1897 in New York geboren.[^ssdi-frances][^family-knowledge] Im April 1940 fand die Volkszählung sie in der 488 North Avenue, New Rochelle, mit ihren Söhnen Edward, neunzehn, und Joseph, siebzehn. Michael hatte die Schule nach der siebten Klasse verlassen. Er war ohne Arbeit und hatte 36 Wochen gesucht; 1939 hatte er sechzehn Wochen als Maler im Baugewerbe gearbeitet und $200 verdient. Frances arbeitete zwanzig Stunden die Woche in der Cafeteria einer Highschool und hatte $420 verdient. Joseph, noch in der Schule, arbeitete als Austräger für ein Lebensmittelgeschäft.[^census-1940]\n\n## Der Bruder, der nicht Golf spielte\n\nWährend seine drei jüngeren Brüder Golfprofessionals in Clubs von Daytona Beach bis Grosse Pointe wurden, blieb Michael in New Rochelle und malte. Der Nachruf auf Sammy nannte ihn „their non-golfing brother“ (ihr Bruder, der nicht Golf spielte).[^standard-star-obit]\n\nIm April 1942 ließ er sich erneut eintragen, bei der „old man's registration“ (Musterung der älteren Männer) für Männer, die zwischen 1877 und 1897 geboren waren.[^ctx-ww2-fourth] Er wohnte in der 48 Coligni Avenue und hatte kein Telefon. Sein Arbeitgeber war Alfred A. Last aus der 141 Chauncey Avenue. Die Person, die seine Adresse immer wissen würde, war „Wife, same address“ (Ehefrau, dieselbe Adresse).[^ww2-michael]\n\nEr starb am 16. Januar 1952 im New Rochelle Hospital an einer arteriosklerotischen Herzkrankheit und wurde drei Tage später auf dem Holy Sepulchre Cemetery begraben. Frances war die Auskunftsperson auf seiner Sterbeurkunde. Seine letzte Adresse war die 46 Mechanic Street.[^death-michael-1952] Sein Enkel William, Onkel von Seb, war noch nicht zwei.[^family-william]\n\nNachtrag, November 2026. Michael setzte im Dezember 1896 mit seiner Mutter auf der Oregon über, ein Junge von zwölf, aufgeführt als Michele.[^oregon-1896-manifest] In Italien führt der Geburtsindex von 1884 für San Bartolomeo „Belfiore Michele Antonio, son of Leonardantonio“ (Belfiore Michele Antonio, Sohn von Leonardantonio) als Akt 440, eine Nummer jenseits der 417 Akte des Hauptregisters, der Akt liegt also in einem Nachtragsregister, das nicht online ist.[^index-births-1884] Seine Karten und Volkszählungen geben 1883 und 1885 an, sodass der Akt selbst, sobald er gelesen werden konnte, sein Jahr entscheiden würde.\n\nZwei weitere Volkszählungen erzählen von den Jahren zwischen seinen Ehen. Im Januar 1920 war Michael ein 34-jähriger Witwer, zur Untermiete bei einer Familie in New Rochelle, und führte eine eigene Bowlingbahn; dieselbe Volkszählung führt auch einen „Mike“, 36, im Haus seiner Eltern, sehr wahrscheinlich derselbe Mann, zweimal gezählt.[^census-1920-michael][^census-1920] 1930 war er mit Frances verheiratet, arbeitete wieder als Anstreicher, mit Dorothy, siebzehn, und den Jungen Edward und Joseph zu Hause.[^census-1930-michael] Auf dieser Volkszählung gab er sein Alter bei der ersten Ehe als 37 an, was eher seine Ehe mit Frances um 1920 zu beschreiben scheint als seine erste.\n\nNachtrag, November 2026: Michaels Adressen. 1900 und 1905 lebte er bei seinen Eltern in der Lawton Street und im Haus 62. 1920, als Witwer, wohnte er zur Untermiete in der North Avenue bei John und Margaret Stephens; zwanzig Jahre später lebte seine eigene Familie in der 488 North Avenue. 1930 mieteten er, Frances und die Kinder die 52 Brook Street, ein paar Türen von der 41 und der 54 Brook entfernt, wo seine Eltern gelebt hatten.[^census-1900][^census-1905][^census-1920-michael][^census-1930-michael][^census-1940] 1950 fand die Volkszählung ihn, 65 Jahre alt, zu Hause bei Frances und Edward.[^census-1950-frances]\n\nNachtrag, November 2026: Michaels Geburtsakt ist gefunden und gelesen worden. Es ist Akt 440 der Geburten von 1884, und er stellte sich doch als online heraus, auf der 18. Seite des Registers, wie Antenati es jetzt zeigt. Am 17. Dezember 1884 kam sein Vater Leonardantonio, 23 und Landarbeiter, auf das Rathaus, um anzuzeigen, dass seine Frau Donata Circelli am 15. Dezember um Viertel nach zehn Uhr morgens zu Hause einen Jungen geboren hatte, in der Nummer 17 einer Gasse, deren Name sich wie Vico Passaro liest.[^birth-michele-1884] Michael wurde also am 15. Dezember 1884 geboren, dem Datum, an das seine Musterungskarten sich erinnerten, in dem Jahr, das zwischen den beiden Jahren liegt, die sie angaben. Einer der beiden Zeugen war Antonia Circelli, Tochter des verstorbenen Giuseppe: die ältere Schwester seiner Mutter, seine Tante. Niemand im Raum außer dem Beamten konnte schreiben.\n\nNachtrag, 27. November 2026. Ein Fold3-Index zu den Transportlisten der Armee im Ersten Weltkrieg nennt Michael K. Belfiore als Passagier auf der Princess Matoika, die Newport News am 20. Dezember 1918 verließ. Als Kontakt ist Toney Belfiore aus New Rochelle angegeben, fast sicher sein Vater Antonio. Das ist nur eine Indexzeile; die Liste selbst ist nicht geöffnet worden, es ist also ein Hinweis auf seinen Kriegsdienst, keine volle Lesung der Unterlage.[^army-transport-princess-matoika-1918]\n\nAktualisierung, 27. November 2026. Das Büro des Holy Sepulchre Cemetery bestätigt, dass Michael Belfiore in Section E-South, Ranges X and W, Plot 1, Grab 3, liegt. Das Grabfeld gehört Mary D'Onofrio. Die Bücher verzeichnen für ihn kein Beisetzungsdatum. Seine schon vorliegende Sterbeurkunde sagt, er sei dort am 19. Januar 1952 begraben worden, drei Tage nach seinem Tod; das fehlende Datum im Friedhofsbuch widerspricht dem nicht. Frances Belfiore wurde am 19. April 1967 im selben Grab beigesetzt. In dem Grabfeld liegen auch Joseph D'Onofrio (22. Dezember 1945) und Mary D'Onofrio (27. Juni 1972). Die Namen passen zu Michaels Schwester Mary und ihrem Mann Joseph; diese Lesung ist eine Folgerung aus den Namen, der Grabfeldeigentümerin und der Familie, die auf dieser Seite schon steht.[^holy-sepulchre-office-2026-11-27][^death-michael-1952]\n",
+   "story_de": "Michael Kirtus Belfiore ließ sich am 12. September 1918 zur Musterung eintragen, an dem Tag, an dem die United States jeden Mann von 18 bis 45 einberiefen.[^ctx-ww1-draft] Der Registrator beschrieb ihn als von mittlerer Größe und mittlerem Körperbau, mit braunen Augen und schwarzem Haar. Er war 32, Maler, wohnte in der 114 Winyah Avenue in New Rochelle und arbeitete für einen Arbeitgeber, dessen Name sich als Witmark liest, in der 8 Banks Street.[^ww1-michael]\n\nZwei Antworten auf dieser Karte wiegen mehr als der Rest. Zur Staatsbürgerschaft schrieb er „Father Papers“ (Papiere des Vaters), in der Spalte für Männer, die durch die Einbürgerung eines Vaters Staatsbürger wurden, bevor sie 21 wurden. Und als nächsten Verwandten nannte er „(Child) Dorothy Belfiore“ (Kind Dorothy Belfiore) aus der 216 Hamilton Street, Bridgeport, Connecticut.[^ww1-michael] Er unterschrieb die Karte selbst: Michael, dann ein Wort, das er durchstrich, dann Belfiore, mit Kirtus daruntergeschrieben.\n\n## In Italien geboren\n\nEr wurde am 15. Dezember 1884 um Viertel nach zehn Uhr morgens geboren, im Haus der Familie, Nr. 17 einer Gasse, deren Name sich als Vico Passaro liest, in San Bartolomeo in Galdo. Zwei Tage später brachte sein Vater Leonardantonio, 23, ihn zur Eintragung auf das Rathaus.[^birth-michele-1884] Seine amerikanischen Papiere stimmten nie ganz überein: die Karte von 1918 und die Abschrift seiner Sterbeurkunde sagen 1885, und seine Karte von 1942 sagt 1883.[^ww1-michael][^death-michael-1952][^ww2-michael] Der italienische Akt, zwei Tage nach seiner Geburt niedergeschrieben, entscheidet es.\n\nEr war der einzige der vier Brüder, der in Italien geboren wurde.[^standard-star-obit] Wann er übersetzte, ist unbekannt. Seine Sterbeurkunde gibt 58 Jahre Aufenthalt an, was etwa 1894 bedeuten würde.[^death-michael-1952] Die Volkszählung von 1940 verzeichnete ihn als eingebürgert, was zur Karte von 1918 passt: er wurde durch seinen Vater Staatsbürger.[^census-1940][^ww1-michael]\n\n## Zwei Ehen\n\nDorothy, das auf der Karte von 1918 genannte Kind, lebte in Bridgeport, getrennt von ihrem Vater. Das Familienwissen hält fest, dass sie die Tochter einer früheren Ehe war. Der Name der ersten Frau ist nicht bekannt.[^family-knowledge]\n\nSeine zweite Frau war Frances Towey, eine Irisch-Amerikanerin, 1897 in New York geboren.[^ssdi-frances][^family-knowledge] Im April 1940 fand die Volkszählung sie in der 488 North Avenue, New Rochelle, mit ihren Söhnen Edward, neunzehn, und Joseph, siebzehn. Michael hatte die Schule nach der siebten Klasse verlassen. Er war ohne Arbeit und hatte 36 Wochen gesucht; 1939 hatte er sechzehn Wochen als Maler im Baugewerbe gearbeitet und $200 verdient. Frances arbeitete zwanzig Stunden die Woche in der Cafeteria einer Highschool und hatte $420 verdient. Joseph, noch in der Schule, arbeitete als Austräger für ein Lebensmittelgeschäft.[^census-1940]\n\n## Der Bruder, der nicht Golf spielte\n\nWährend seine drei jüngeren Brüder Golfprofessionals in Clubs von Daytona Beach bis Grosse Pointe wurden, blieb Michael in New Rochelle und malte. Der Nachruf auf Sammy nannte ihn „their non-golfing brother“ (ihr Bruder, der nicht Golf spielte).[^standard-star-obit]\n\nIm April 1942 ließ er sich erneut eintragen, bei der „old man's registration“ (Musterung der älteren Männer) für Männer, die zwischen 1877 und 1897 geboren waren.[^ctx-ww2-fourth] Er wohnte in der 48 Coligni Avenue und hatte kein Telefon. Sein Arbeitgeber war Alfred A. Last aus der 141 Chauncey Avenue. Die Person, die seine Adresse immer wissen würde, war „Wife, same address“ (Ehefrau, dieselbe Adresse).[^ww2-michael]\n\nEr starb am 16. Januar 1952 im New Rochelle Hospital an einer arteriosklerotischen Herzkrankheit und wurde drei Tage später auf dem Holy Sepulchre Cemetery begraben. Frances war die Auskunftsperson auf seiner Sterbeurkunde. Seine letzte Adresse war die 46 Mechanic Street.[^death-michael-1952] Sein Enkel William, Onkel von Seb, war noch nicht zwei.[^family-william]\n\nNachtrag, November 2026. Michael setzte im Dezember 1896 mit seiner Mutter auf der Oregon über, ein Junge von zwölf, aufgeführt als Michele.[^oregon-1896-manifest] In Italien führt der Geburtsindex von 1884 für San Bartolomeo „Belfiore Michele Antonio, son of Leonardantonio“ (Belfiore Michele Antonio, Sohn von Leonardantonio) als Akt 440, eine Nummer jenseits der 417 Akte des Hauptregisters, der Akt liegt also in einem Nachtragsregister, das nicht online ist.[^index-births-1884] Seine Karten und Volkszählungen geben 1883 und 1885 an, sodass der Akt selbst, sobald er gelesen werden konnte, sein Jahr entscheiden würde.\n\nZwei weitere Volkszählungen erzählen von den Jahren zwischen seinen Ehen. Im Januar 1920 war Michael ein 34-jähriger Witwer, zur Untermiete bei einer Familie in New Rochelle, und führte eine eigene Bowlingbahn; dieselbe Volkszählung führt auch einen „Mike“, 36, im Haus seiner Eltern, sehr wahrscheinlich derselbe Mann, zweimal gezählt.[^census-1920-michael][^census-1920] 1930 war er mit Frances verheiratet, arbeitete wieder als Anstreicher, mit Dorothy, siebzehn, und den Jungen Edward und Joseph zu Hause.[^census-1930-michael] Auf dieser Volkszählung gab er sein Alter bei der ersten Ehe als 37 an, was eher seine Ehe mit Frances um 1920 zu beschreiben scheint als seine erste.\n\nNachtrag, November 2026: Michaels Adressen. 1900 und 1905 lebte er bei seinen Eltern in der Lawton Street und im Haus 62. 1920, als Witwer, wohnte er zur Untermiete in der North Avenue bei John und Margaret Stephens; zwanzig Jahre später lebte seine eigene Familie in der 488 North Avenue. 1930 mieteten er, Frances und die Kinder die 52 Brook Street, ein paar Türen von der 41 und der 54 Brook entfernt, wo seine Eltern gelebt hatten.[^census-1900][^census-1905][^census-1920-michael][^census-1930-michael][^census-1940] 1950 fand die Volkszählung ihn, 65 Jahre alt, zu Hause bei Frances und Edward.[^census-1950-frances]\n\nNachtrag, November 2026: Michaels Geburtsakt ist gefunden und gelesen worden. Es ist Akt 440 der Geburten von 1884, und er stellte sich doch als online heraus, auf der 18. Seite des Registers, wie Antenati es jetzt zeigt. Am 17. Dezember 1884 kam sein Vater Leonardantonio, 23 und Landarbeiter, auf das Rathaus, um anzuzeigen, dass seine Frau Donata Circelli am 15. Dezember um Viertel nach zehn Uhr morgens zu Hause einen Jungen geboren hatte, in der Nummer 17 einer Gasse, deren Name sich wie Vico Passaro liest.[^birth-michele-1884] Michael wurde also am 15. Dezember 1884 geboren, dem Datum, an das seine Musterungskarten sich erinnerten, in dem Jahr, das zwischen den beiden Jahren liegt, die sie angaben. Einer der beiden Zeugen war Antonia Circelli, Tochter des verstorbenen Giuseppe: die ältere Schwester seiner Mutter, seine Tante. Niemand im Raum außer dem Beamten konnte schreiben.\n\nNachtrag, 27. November 2026. Ein Fold3-Index zu den Transportlisten der Armee im Ersten Weltkrieg nennt Michael K. Belfiore als Passagier auf der Princess Matoika, die Newport News am 20. Dezember 1918 verließ. Als Kontakt ist Toney Belfiore aus New Rochelle angegeben, fast sicher sein Vater Antonio. Das ist nur eine Indexzeile; die Liste selbst ist nicht geöffnet worden, es ist also ein Hinweis auf seinen Kriegsdienst, keine volle Lesung der Unterlage.[^army-transport-princess-matoika-1918]\n\nAktualisierung, 27. November 2026. Das Büro des Holy Sepulchre Cemetery bestätigt, dass Michael Belfiore in Section E-South, Ranges X and W, Plot 1, Grab 3, liegt. Das Grabfeld gehört Mary D'Onofrio. Die Bücher verzeichnen für ihn kein Beisetzungsdatum. Seine schon vorliegende Sterbeurkunde sagt, er sei dort am 19. Januar 1952 begraben worden, drei Tage nach seinem Tod; das fehlende Datum im Friedhofsbuch widerspricht dem nicht. Frances Belfiore wurde am 19. April 1967 im selben Grab beigesetzt. In dem Grabfeld liegen auch Joseph D'Onofrio (22. Dezember 1945) und Mary D'Onofrio (27. Juni 1972). Die Namen passen zu Michaels Schwester Mary und ihrem Mann Joseph; diese Lesung ist eine Folgerung aus den Namen, der Grabfeldeigentümerin und der Familie, die auf dieser Seite schon steht.[^holy-sepulchre-office-2026-11-27][^death-michael-1952]\n\nNachtrag, 2. Dezember 2026. Ein Zeitungsnachruf auf Michael ist hinzugekommen; seine Angaben ändern wenig, bestätigen aber viel. Der Ausschnitt zeigt weder Zeitung noch Datum. Er sagt, Michael sei „yesterday“ gestorben, und seine Sterbeurkunde nennt den 16. Januar 1952; gedruckt wurde er also sehr wahrscheinlich am 17. Januar 1952, am ehesten in der Standard-Star aus New Rochelle (eine Folgerung; die Zeitung ist nicht bestätigt). Er nennt ihn einen Maler aus 46 Mechanic Street, der im New Rochelle Hospital nach langer Krankheit starb. Er sagt, Michael sei am 15. Dezember 1884 in Italien geboren, Sohn der verstorbenen Anthony und Maria Circelli Belfiore, was zu seinem Geburtsakt passt, und er habe 58 Jahre in New Rochelle gelebt.[^obit-michael-belfiore-1952] Das ist dieselbe Zahl wie in seiner Sterbeurkunde. Sie weist auf etwa 1894, während die Passagierliste der Oregon seine Ankunft auf Dezember 1896 setzt; beide Lesarten bleiben nebeneinander stehen. Die Notiz gibt sein Alter außerdem mit achtundsechzig an, ein Jahr mehr, als sein Geburtsakt und sein Todestag zulassen.\n\nEr war Kommunikant der Holy Family Church und Mitglied ihrer Holy Name Society. Er gehörte der New Rochelle Lodge der Knights of Columbus, den Red Men und der Painters Union an, außerdem der Elks Lodge in Daytona Beach, Florida. Sein Bruder Sammy lebte in Daytona Beach; die Mitgliedschaft bei den Elks deutet daher darauf hin, dass Michael dort Zeit verbrachte, vielleicht im Winter oder bei Besuchen. Das ist eine Folgerung: Nichts zeigt bisher, dass er in Florida wohnte.\n\nDie Notiz nennt seine Hinterbliebenen: seine Frau Frances; eine Tochter, Mrs. Joseph Racine aus Yonkers; zwei Söhne, Joseph A. aus New Rochelle und Edward J. aus Washington, D.C.; seine Brüder Frank und Joseph aus Detroit und Sammy aus Daytona Beach; und fünf Schwestern, Mrs. Philip Paternostro aus Hartford, Mrs. Mary D'Onofrio aus Millburn, New Jersey, Rose und Carolyn Belfiore und Mrs. Molly Drew, alle aus New Rochelle. Sie zählt drei Enkelkinder. Der Druck auf dem Ausschnitt ist unscharf und liest Frances' Familiennamen als „Tower“; ihr eigener Nachruf und alle Unterlagen geben Towey.\n",
    "disambiguator_de": "Urgroßvater von Seb; Maler"
   },
   {
@@ -3910,14 +4010,17 @@
     "date": "1897-09-17",
     "dateQualifier": "exact",
     "display": "Sep 17, 1897",
-    "place": "New York",
+    "place": "New Rochelle, New York",
     "sourceIds": [
      "ssdi-frances",
      "census-1940",
-     "ssdi-ancestry-frances-belfiore"
+     "ssdi-ancestry-frances-belfiore",
+     "obit-frances-belfiore-1967"
     ],
     "confidence": "confirmed",
-    "placeId": "new-york-state"
+    "placeId": "new-rochelle",
+    "note": "Her 1967 obituary says she was born in New Rochelle on Sept. 17, 1897, which agrees with the date on the other records and narrows the place from New York to New Rochelle.",
+    "note_de": "Ihr Nachruf von 1967 sagt, sie sei am 17. September 1897 in New Rochelle geboren, was zum Datum der anderen Unterlagen passt und den Ort von New York auf New Rochelle eingrenzt."
    },
    "death": {
     "date": "1967-04-15",
@@ -3927,7 +4030,8 @@
     "sourceIds": [
      "nysdi-1967-frances-belfiore",
      "findagrave-frances-towey-belfiore",
-     "ssdi-ancestry-frances-belfiore"
+     "ssdi-ancestry-frances-belfiore",
+     "obit-frances-belfiore-1967"
     ],
     "confidence": "probable",
     "placeId": "new-rochelle",
@@ -3941,8 +4045,8 @@
       "note": "The date shown earlier on this site and on the Research page; no index found so far gives it"
      }
     ],
-    "note": "The New York State death index (certificate 32075, age 69) and Find a Grave both give 15 April 1967. The Social Security index gives April 1967 with no day. The certificate has not been read.",
-    "note_de": "Der Sterbeindex des Staates New York (Urkunde 32075, Alter 69) und Find a Grave geben beide den 15. April 1967 an. Der Index der Social Security gibt April 1967 ohne Tag an. Die Urkunde ist nicht gelesen worden."
+    "note": "The New York State death index (certificate 32075, age 69) and Find a Grave both give 15 April 1967. The Social Security index gives April 1967 with no day. The certificate has not been read. Her obituary says she died on a Saturday at New Rochelle Hospital, aged 69; 15 April 1967 was a Saturday, so it agrees. The clipping itself shows no date.",
+    "note_de": "Der Sterbeindex des Staates New York (Urkunde 32075, Alter 69) und Find a Grave geben beide den 15. April 1967 an. Der Index der Social Security gibt April 1967 ohne Tag an. Die Urkunde ist nicht gelesen worden. Ihr Nachruf sagt, sie sei an einem Samstag im New Rochelle Hospital gestorben, 69 Jahre alt; der 15. April 1967 war ein Samstag, das passt also. Der Ausschnitt selbst zeigt kein Datum."
    },
    "residences": [
     {
@@ -3960,7 +4064,8 @@
      "address": "46 Mechanic Street",
      "years": "1952",
      "sourceIds": [
-      "death-michael-1952"
+      "death-michael-1952",
+      "obit-michael-belfiore-1952"
      ],
      "confidence": "confirmed",
      "placeId": "46-mechanic-street"
@@ -4004,6 +4109,16 @@
      ],
      "confidence": "probable",
      "placeId": "new-rochelle"
+    },
+    {
+     "place": "New Rochelle, NY",
+     "address": "46 Mechanic Street",
+     "years": "1967",
+     "sourceIds": [
+      "obit-frances-belfiore-1967"
+     ],
+     "confidence": "probable",
+     "placeId": "46-mechanic-street"
     }
    ],
    "occupations": [
@@ -4030,12 +4145,24 @@
      "confidence": "confirmed",
      "placeId": "new-rochelle",
      "title_de": "Kantinenkraft"
+    },
+    {
+     "title": "Cashier, school cafeteria",
+     "employer": "New Rochelle High School",
+     "place": "New Rochelle",
+     "years": "before 1967",
+     "sourceIds": [
+      "obit-frances-belfiore-1967"
+     ],
+     "confidence": "probable",
+     "placeId": "new-rochelle-high-school",
+     "title_de": "Kassiererin, Schulkantine"
     }
    ],
    "immigration": null,
    "cardPlace": "New Rochelle, NY",
    "summary": "An Irish-American born in New York in 1897, Michael's second wife and the mother of Edward and Joseph. She died in New Rochelle in 1967.",
-   "story": "Frances Towey was born on September 17, 1897, in New York.[^ssdi-frances][^census-1940] Towey is an Irish surname, and the family remembers her as Irish-American.[^family-knowledge] Her parents were James and Margaret Towey, both born in Ireland.[^census-1900-towey]\n\nShe married Michael Belfiore, who was about twelve years older and had a daughter from an earlier marriage. The date is not known, but their son Edward was born around 1920.[^census-1940]\n\nIn April 1940 she was forty-two, had finished eighth grade, and was working twenty hours a week in a high school cafeteria. She had earned $420 the year before, more than Michael, who was out of work. The family lived at 488 North Avenue, New Rochelle, with their sons Edward and Joseph.[^census-1940]\n\nWhen Michael died in January 1952, she gave the details for his death certificate as Frances M. Belfiore, of 46 Mechanic Street.[^death-michael-1952] She died in New Rochelle on April 15, 1967, aged sixty-nine.[^nysdi-1967-frances-belfiore][^findagrave-frances-towey-belfiore]\n\nUpdate, November 2026. Her parents have been found. Frances, called Fannie as a girl, was the eldest child of James Towey, an Irish immigrant who came in 1887 and worked in a machine shop, and his Irish-born wife Margaret. The 1900 census gives her birth as September 1897 in New York, and she grew up in New Rochelle with her brothers James and John and her sister Mary.[^census-1900-towey][^census-1910-towey] She married Michael about 1920, when she was about twenty-two, and became stepmother to his daughter Dorothy.[^census-1930-michael]\n\nUpdate, November 2026: the Towey homes, and a brother next door. In 1900 the Toweys lived at 200 Horton Avenue and in 1910 at 47 Oak Street, both in New Rochelle; in 1930 Frances and Michael rented 52 Brook Street.[^census-1900-towey][^census-1910-towey][^census-1930-michael] In April 1950 her son Joseph and his wife Dorothy had a John J. Towey, forty-one, as their next-door neighbour. Frances's youngest brother John was one year old in 1910, which fits a man of forty-one in 1950, so this was very probably her brother: uncle and nephew living side by side.[^census-1910-towey][^census-1950-joseph-c] In 1950 Frances herself was working as a food handler at a public school.[^census-1950-frances]\n\nUpdate, November 2026: the Towey family's last years. Her father James died in New Rochelle in September 1945 and her mother Margaret in January 1938.[^nysdi-1945-james-towey][^nysdi-1938-margaret-towey] Frances outlived two of her siblings by thirty years: her brother James, a detective, died in July 1935, and her sister Mary Helen, by then Mrs Walsh, in April 1937.[^nysdi-1935-james-a-towey][^nysdi-1937-mary-h-walsh][^findagrave-frances-towey-belfiore] The state death index dates Frances's own death to 15 April 1967, not 5 April, and her Find a Grave memorial agrees. She is buried at Holy Sepulchre Cemetery in New Rochelle.[^nysdi-1967-frances-belfiore][^findagrave-frances-towey-belfiore]\n\nUpdate, 27 November 2026. Her death date has been rechecked. The state death index and Find a Grave both say 15 April 1967, and the Social Security index, read again, gives only April 1967. The 5 April date this page used before has no record behind it, so 15 April now leads.[^ssdi-ancestry-frances-belfiore]\n\nUpdate, 27 November 2026. In January 1920 the census taker found Fannie, as the family called her, still single at twenty-two and living at home on Mechanic Street with her parents, her brothers James and John and her sister Mary. She was working as a bookkeeper in a department store. She married Michael Belfiore later that year or soon after.[^census-1920-towey]\n\nUpdate, 27 November 2026. A small piece of news history sits beside her brother's name. On the night of June 10, 1932, the press reported, Ernest Brinkert, the New Jersey cab driver questioned over the Lindbergh kidnapping, was arrested in New Rochelle by 'Detectives Towey and Campbell' at North and Sickles Avenues. The reports give no first name. James A. Towey was the New Rochelle detective in the family, so it is very probably he, though a Michael Towey, no known relation, also served on the New Rochelle police in 1918.[^victoria-daily-times-1932-06-11]\n\nUpdate, 27 November 2026. The Holy Sepulchre Cemetery office places Frances Belfiore with Michael in Section E-South, Ranges X and W, Plot 1, grave 3, interred 19 April 1967, four days after the death date in the state index. Joseph D'Onofrio and Mary D'Onofrio, the plot owner, are buried there too. Her mother Margaret lies in a different plot at the same cemetery (Section A-Mid, Range Square 30, Plot 16), interred 27 January 1938. The books do not have a James J. Towey interred in 1945, so the earlier reading that Frances was buried with both of her parents is withdrawn. A James Towey in Margaret's plot was interred on 25 July 1935, which fits Frances's brother James A., the detective who died that July, and a Michael Towey was interred there on 30 August 1945. Those identifications of the people who share Margaret's plot, except Margaret herself, are deductions. Also in that plot: Teresa Towey (7 April 1956), John Towey (15 April 1987) and Ida Towey (3 February 1998). John and Ida very probably are Frances's brother John J. and his wife Ida; Teresa and Michael are not yet identified.[^holy-sepulchre-office-2026-11-27][^nysdi-1967-frances-belfiore][^nysdi-1935-james-a-towey][^obit-index-john-j-towey-1987]\n",
+   "story": "Frances Towey was born on September 17, 1897, in New York.[^ssdi-frances][^census-1940] Towey is an Irish surname, and the family remembers her as Irish-American.[^family-knowledge] Her parents were James and Margaret Towey, both born in Ireland.[^census-1900-towey]\n\nShe married Michael Belfiore, who was about twelve years older and had a daughter from an earlier marriage. The date is not known, but their son Edward was born around 1920.[^census-1940]\n\nIn April 1940 she was forty-two, had finished eighth grade, and was working twenty hours a week in a high school cafeteria. She had earned $420 the year before, more than Michael, who was out of work. The family lived at 488 North Avenue, New Rochelle, with their sons Edward and Joseph.[^census-1940]\n\nWhen Michael died in January 1952, she gave the details for his death certificate as Frances M. Belfiore, of 46 Mechanic Street.[^death-michael-1952] She died in New Rochelle on April 15, 1967, aged sixty-nine.[^nysdi-1967-frances-belfiore][^findagrave-frances-towey-belfiore]\n\nUpdate, November 2026. Her parents have been found. Frances, called Fannie as a girl, was the eldest child of James Towey, an Irish immigrant who came in 1887 and worked in a machine shop, and his Irish-born wife Margaret. The 1900 census gives her birth as September 1897 in New York, and she grew up in New Rochelle with her brothers James and John and her sister Mary.[^census-1900-towey][^census-1910-towey] She married Michael about 1920, when she was about twenty-two, and became stepmother to his daughter Dorothy.[^census-1930-michael]\n\nUpdate, November 2026: the Towey homes, and a brother next door. In 1900 the Toweys lived at 200 Horton Avenue and in 1910 at 47 Oak Street, both in New Rochelle; in 1930 Frances and Michael rented 52 Brook Street.[^census-1900-towey][^census-1910-towey][^census-1930-michael] In April 1950 her son Joseph and his wife Dorothy had a John J. Towey, forty-one, as their next-door neighbour. Frances's youngest brother John was one year old in 1910, which fits a man of forty-one in 1950, so this was very probably her brother: uncle and nephew living side by side.[^census-1910-towey][^census-1950-joseph-c] In 1950 Frances herself was working as a food handler at a public school.[^census-1950-frances]\n\nUpdate, November 2026: the Towey family's last years. Her father James died in New Rochelle in September 1945 and her mother Margaret in January 1938.[^nysdi-1945-james-towey][^nysdi-1938-margaret-towey] Frances outlived two of her siblings by thirty years: her brother James, a detective, died in July 1935, and her sister Mary Helen, by then Mrs Walsh, in April 1937.[^nysdi-1935-james-a-towey][^nysdi-1937-mary-h-walsh][^findagrave-frances-towey-belfiore] The state death index dates Frances's own death to 15 April 1967, not 5 April, and her Find a Grave memorial agrees. She is buried at Holy Sepulchre Cemetery in New Rochelle.[^nysdi-1967-frances-belfiore][^findagrave-frances-towey-belfiore]\n\nUpdate, 27 November 2026. Her death date has been rechecked. The state death index and Find a Grave both say 15 April 1967, and the Social Security index, read again, gives only April 1967. The 5 April date this page used before has no record behind it, so 15 April now leads.[^ssdi-ancestry-frances-belfiore]\n\nUpdate, 27 November 2026. In January 1920 the census taker found Fannie, as the family called her, still single at twenty-two and living at home on Mechanic Street with her parents, her brothers James and John and her sister Mary. She was working as a bookkeeper in a department store. She married Michael Belfiore later that year or soon after.[^census-1920-towey]\n\nUpdate, 27 November 2026. A small piece of news history sits beside her brother's name. On the night of June 10, 1932, the press reported, Ernest Brinkert, the New Jersey cab driver questioned over the Lindbergh kidnapping, was arrested in New Rochelle by 'Detectives Towey and Campbell' at North and Sickles Avenues. The reports give no first name. James A. Towey was the New Rochelle detective in the family, so it is very probably he, though a Michael Towey, no known relation, also served on the New Rochelle police in 1918.[^victoria-daily-times-1932-06-11]\n\nUpdate, 27 November 2026. The Holy Sepulchre Cemetery office places Frances Belfiore with Michael in Section E-South, Ranges X and W, Plot 1, grave 3, interred 19 April 1967, four days after the death date in the state index. Joseph D'Onofrio and Mary D'Onofrio, the plot owner, are buried there too. Her mother Margaret lies in a different plot at the same cemetery (Section A-Mid, Range Square 30, Plot 16), interred 27 January 1938. The books do not have a James J. Towey interred in 1945, so the earlier reading that Frances was buried with both of her parents is withdrawn. A James Towey in Margaret's plot was interred on 25 July 1935, which fits Frances's brother James A., the detective who died that July, and a Michael Towey was interred there on 30 August 1945. Those identifications of the people who share Margaret's plot, except Margaret herself, are deductions. Also in that plot: Teresa Towey (7 April 1956), John Towey (15 April 1987) and Ida Towey (3 February 1998). John and Ida very probably are Frances's brother John J. and his wife Ida; Teresa and Michael are not yet identified.[^holy-sepulchre-office-2026-11-27][^nysdi-1967-frances-belfiore][^nysdi-1935-james-a-towey][^obit-index-john-j-towey-1987]\n\nUpdate, 2 December 2026. Her obituary from April 1967 has been added. The clipping shows no paper name or date. It says she died on a Saturday at New Rochelle Hospital, aged 69, which fits Saturday 15 April 1967, the date in the state death index. It names her parents as the late James and Margaret Towey and gives her birthplace as New Rochelle, narrower than the \"New York\" on the other records, and her birth date as 17 September 1897.[^obit-frances-belfiore-1967] It says she was the widow of Michael Belfiore, who died on 16 January 1952, which agrees with his death certificate.\n\nThe notice says she had worked as a cashier in the New Rochelle High School cafeteria and was a communicant of Blessed Sacrament Church. It lists her survivors as her daughter, Mrs. Joseph A. Racine of Yonkers; two sons, Joseph of Babylon, Long Island, and Edward of Las Vegas, Nevada; her brother John Towey of New Rochelle; five grandchildren and four great-grandchildren.\n\nOne line raises a question. The notice calls Mrs. Racine her daughter. Mrs. Racine is read as Dorothy, whom this site has as Michael's child from before his marriage to Frances, born about 1913, when Frances was about sixteen. The notice may be using \"mother\" for a stepmother, or Dorothy's parentage may need another look. It stays an open question, and the site's earlier reading is unchanged.\n",
    "timeline": [
     {
      "date": "1897-09-17",
@@ -4145,6 +4272,18 @@
      "confidence": "probable",
      "event_de": "Stirbt in New Rochelle.",
      "label_de": "15. April 1967"
+    },
+    {
+     "date": "1967-04",
+     "label": "April 1967",
+     "event": "Her obituary lists her daughter, her two sons, her brother John, five grandchildren and four great-grandchildren.",
+     "sourceIds": [
+      "obit-frances-belfiore-1967"
+     ],
+     "kind": "life",
+     "confidence": "probable",
+     "event_de": "Ihr Nachruf nennt ihre Tochter, ihre beiden Söhne, ihren Bruder John, fünf Enkelkinder und vier Urenkel.",
+     "label_de": "April 1967"
     }
    ],
    "facts": [
@@ -4171,7 +4310,8 @@
      "value": "James Towey, born about 1866 in Ireland, came 1887, a machine-shop laborer; and Margaret, born in Ireland",
      "sourceIds": [
       "census-1900-towey",
-      "census-1910-towey"
+      "census-1910-towey",
+      "obit-frances-belfiore-1967"
      ],
      "confidence": "probable",
      "label_de": "Eltern",
@@ -4243,6 +4383,37 @@
      "confidence": "probable",
      "label_de": "Begräbnis",
      "value_de": "Holy Sepulchre Cemetery, New Rochelle, Section E-South, Ranges X and W, Plot 1, Grab 3, beigesetzt am 19. April 1967, im selben Grab wie Michael. Nicht im Grabfeld ihrer Eltern."
+    },
+    {
+     "label": "Obituary, 1967",
+     "value": "A newspaper notice says Mrs. Frances Belfiore of 46 Mechanic St., New Rochelle, died on a Saturday at New Rochelle Hospital, aged 69. Born in New Rochelle on Sept. 17, 1897, daughter of the late James and Margaret Towey, she was the widow of Michael Belfiore, who died on Jan. 16, 1952",
+     "sourceIds": [
+      "obit-frances-belfiore-1967"
+     ],
+     "confidence": "probable",
+     "label_de": "Nachruf, 1967",
+     "value_de": "Eine Zeitungsnotiz sagt, Mrs. Frances Belfiore aus 46 Mechanic St., New Rochelle, sei an einem Samstag im New Rochelle Hospital gestorben, 69 Jahre alt. Geboren am 17. September 1897 in New Rochelle als Tochter der verstorbenen James und Margaret Towey, war sie die Witwe von Michael Belfiore, der am 16. Januar 1952 starb"
+    },
+    {
+     "label": "Church and work",
+     "value": "A communicant of Blessed Sacrament Church. She had been a cashier in the New Rochelle High School cafeteria (as the 1967 obituary puts it), which fits the cafeteria work the 1940 census records",
+     "sourceIds": [
+      "obit-frances-belfiore-1967",
+      "census-1940"
+     ],
+     "confidence": "probable",
+     "label_de": "Kirche und Arbeit",
+     "value_de": "Kommunikantin der Blessed Sacrament Church. Sie war Kassiererin in der Kantine der New Rochelle High School (so der Nachruf von 1967), was zur Kantinenarbeit passt, die die Volkszählung von 1940 festhält"
+    },
+    {
+     "label": "Survivors in 1967",
+     "value": "Her daughter, Mrs. Joseph A. Racine of Yonkers; two sons, Joseph of Babylon, Long Island, and Edward of Las Vegas, Nevada; a brother, John Towey of New Rochelle; five grandchildren and four great-grandchildren",
+     "sourceIds": [
+      "obit-frances-belfiore-1967"
+     ],
+     "confidence": "probable",
+     "label_de": "Hinterbliebene 1967",
+     "value_de": "Ihre Tochter, Mrs. Joseph A. Racine aus Yonkers; zwei Söhne, Joseph aus Babylon, Long Island, und Edward aus Las Vegas, Nevada; ein Bruder, John Towey aus New Rochelle; fünf Enkelkinder und vier Urenkel"
     }
    ],
    "media": [
@@ -4326,6 +4497,12 @@
      "record": "Not in the New York State marriage index for 1919, 1920 or 1921 (read page by page in November 2026), nor in New York City's. Look next at Connecticut town clerks (Bridgeport, Greenwich, Stamford) and New Jersey, 1920. Parish registers in New Rochelle are still worth asking.",
      "question_de": "Wann und wo heiratete sie Michael?",
      "record_de": "Nicht im Heiratsindex des Staates New York für 1919, 1920 oder 1921 (im November 2026 Seite für Seite gelesen) und auch nicht in dem von New York City. Als Nächstes bei den Standesbeamten der Städte in Connecticut nachsehen (Bridgeport, Greenwich, Stamford) und in New Jersey, 1920. Die Kirchenbücher in New Rochelle sind immer noch eine Nachfrage wert."
+    },
+    {
+     "question": "Was Dorothy her daughter or her stepdaughter?",
+     "record": "Her 1967 obituary calls her the mother of Mrs. Joseph A. Racine, and Michael's 1952 notice names Mrs. Joseph Racine as his daughter. This site has Dorothy (born about 1913) as a child of Michael's earlier marriage, which would make Frances about 16 at the birth. The word 'mother' may cover a stepmother, or Dorothy's parentage may need another look. Dorothy's birth record, Michael's first marriage or the Racine marriage record would settle it.",
+     "question_de": "War Dorothy ihre Tochter oder ihre Stieftochter?",
+     "record_de": "Ihr Nachruf von 1967 nennt sie die Mutter von Mrs. Joseph A. Racine, und Michaels Notiz von 1952 nennt Mrs. Joseph Racine als seine Tochter. Diese Website führt Dorothy (geboren um 1913) als Kind aus Michaels früherer Ehe, was Frances bei der Geburt auf etwa 16 Jahre brächte. „Mutter“ kann eine Stiefmutter einschließen, oder Dorothys Abstammung braucht einen neuen Blick. Dorothys Geburtsurkunde, Michaels erste Heirat oder die Heiratsurkunde der Racines würden es klären."
     }
    ],
    "relatedPages": [
@@ -4363,7 +4540,7 @@
    "portrait": null,
    "isLiving": false,
    "summary_de": "Eine Irisch-Amerikanerin, 1897 in New York geboren, Michaels zweite Frau und die Mutter von Edward und Joseph. Sie starb 1967 in New Rochelle.",
-   "story_de": "Frances Towey wurde am 17. September 1897 in New York geboren.[^ssdi-frances][^census-1940] Towey ist ein irischer Familienname, und die Familie erinnert sich an sie als Irisch-Amerikanerin.[^family-knowledge] Ihre Eltern waren James und Margaret Towey, beide in Irland geboren.[^census-1900-towey]\n\nSie heiratete Michael Belfiore, der etwa zwölf Jahre älter war und eine Tochter aus einer früheren Ehe hatte. Das Datum ist nicht bekannt, aber ihr Sohn Edward wurde um 1920 geboren.[^census-1940]\n\nIm April 1940 war sie 42, hatte die achte Klasse abgeschlossen und arbeitete zwanzig Stunden die Woche in der Cafeteria einer Highschool. Sie hatte im Jahr davor $420 verdient, mehr als Michael, der ohne Arbeit war. Die Familie wohnte in der 488 North Avenue, New Rochelle, mit ihren Söhnen Edward und Joseph.[^census-1940]\n\nAls Michael im Januar 1952 starb, gab sie die Angaben für seine Sterbeurkunde als Frances M. Belfiore aus der 46 Mechanic Street.[^death-michael-1952] Sie starb am 15. April 1967 in New Rochelle, im Alter von 69 Jahren.[^nysdi-1967-frances-belfiore][^findagrave-frances-towey-belfiore]\n\nNachtrag, November 2026. Ihre Eltern sind gefunden worden. Frances, als Mädchen Fannie genannt, war das älteste Kind von James Towey, einem irischen Einwanderer, der 1887 kam und in einer Maschinenwerkstatt arbeitete, und seiner in Irland geborenen Frau Margaret. Die Volkszählung von 1900 gibt ihre Geburt als September 1897 in New York an, und sie wuchs in New Rochelle mit ihren Brüdern James und John und ihrer Schwester Mary auf.[^census-1900-towey][^census-1910-towey] Sie heiratete Michael etwa 1920, als sie etwa 22 war, und wurde Stiefmutter seiner Tochter Dorothy.[^census-1930-michael]\n\nNachtrag, November 2026: die Wohnungen der Toweys, und ein Bruder nebenan. 1900 wohnten die Toweys in der 200 Horton Avenue und 1910 in der 47 Oak Street, beide in New Rochelle; 1930 mieteten Frances und Michael die 52 Brook Street.[^census-1900-towey][^census-1910-towey][^census-1930-michael] Im April 1950 hatten ihr Sohn Joseph und seine Frau Dorothy einen John J. Towey, 41, als Nachbarn von nebenan. Der jüngste Bruder von Frances, John, war 1910 ein Jahr alt, was zu einem Mann von 41 im Jahr 1950 passt, es war also sehr wahrscheinlich ihr Bruder: Onkel und Neffe wohnten Tür an Tür.[^census-1910-towey][^census-1950-joseph-c] 1950 arbeitete Frances selbst als Essensausgabe an einer öffentlichen Schule.[^census-1950-frances]\n\nNachtrag, November 2026: die letzten Jahre der Familie Towey. Ihr Vater James starb im September 1945 in New Rochelle und ihre Mutter Margaret im Januar 1938.[^nysdi-1945-james-towey][^nysdi-1938-margaret-towey] Frances überlebte zwei ihrer Geschwister um dreißig Jahre: ihr Bruder James, ein Detektiv, starb im Juli 1935, und ihre Schwester Mary Helen, inzwischen Mrs Walsh, im April 1937.[^nysdi-1935-james-a-towey][^nysdi-1937-mary-h-walsh][^findagrave-frances-towey-belfiore] Der Sterbeindex des Staates datiert Frances' eigenen Tod auf den 15. April 1967, nicht auf den 5. April, und ihr Gedenkeintrag auf Find a Grave stimmt zu. Sie ist auf dem Holy Sepulchre Cemetery in New Rochelle begraben.[^nysdi-1967-frances-belfiore][^findagrave-frances-towey-belfiore]\n\nNachtrag, 27. November 2026. Ihr Sterbedatum ist erneut geprüft worden. Der Sterbeindex des Staates und Find a Grave sagen beide den 15. April 1967, und der Index der Social Security, noch einmal gelesen, gibt nur April 1967 an. Hinter dem Datum 5. April, das diese Seite früher verwendete, steht keine Unterlage, sodass nun der 15. April führt.[^ssdi-ancestry-frances-belfiore]\n\nNachtrag, 27. November 2026. Im Januar 1920 fand der Zähler Fannie, wie die Familie sie nannte, mit 22 noch ledig und zu Hause in der Mechanic Street bei ihren Eltern, ihren Brüdern James und John und ihrer Schwester Mary. Sie arbeitete als Buchhalterin in einem Kaufhaus. Sie heiratete Michael Belfiore später in diesem Jahr oder bald danach.[^census-1920-towey]\n\nNachtrag, 27. November 2026. Ein kleines Stück Zeitungsgeschichte steht neben dem Namen ihres Bruders. In der Nacht des 10. Juni 1932, so berichtete die Presse, wurde Ernest Brinkert, der Taxifahrer aus New Jersey, der zur Entführung von Lindbergh befragt wurde, in New Rochelle von „Detectives Towey and Campbell“ (den Detektiven Towey und Campbell) an den North and Sickles Avenues festgenommen. Die Berichte nennen keinen Vornamen. James A. Towey war der Detektiv der Familie bei der Polizei von New Rochelle, es ist also sehr wahrscheinlich er, obwohl auch ein Michael Towey, ohne bekannte Verwandtschaft, 1918 bei der Polizei von New Rochelle diente.[^victoria-daily-times-1932-06-11]\n\nAktualisierung, 27. November 2026. Das Büro des Holy Sepulchre Cemetery setzt Frances Belfiore mit Michael in Section E-South, Ranges X and W, Plot 1, Grab 3, beigesetzt am 19. April 1967, vier Tage nach dem Todesdatum im Sterbeindex des Staates. Joseph D'Onofrio und Mary D'Onofrio, die Grabfeldeigentümerin, liegen dort ebenfalls. Ihre Mutter Margaret liegt in einem anderen Grabfeld desselben Friedhofs (Section A-Mid, Range Square 30, Plot 16), beigesetzt am 27. Januar 1938. Die Bücher haben keinen James J. Towey, der 1945 beigesetzt wurde, daher wird die frühere Lesung, Frances sei mit beiden Eltern begraben, zurückgenommen. Ein James Towey in Margarets Grabfeld wurde am 25. Juli 1935 beigesetzt, was zu Frances' Bruder James A., dem Detektiv, der in jenem Juli starb, passt, und ein Michael Towey wurde dort am 30. August 1945 beigesetzt. Diese Identifizierungen der Personen in Margarets Grabfeld, außer Margaret selbst, sind Folgerungen. Ebenfalls in diesem Grabfeld: Teresa Towey (7. April 1956), John Towey (15. April 1987) und Ida Towey (3. Februar 1998). John und Ida sind sehr wahrscheinlich Frances' Bruder John J. und seine Frau Ida; Teresa und Michael sind noch nicht identifiziert.[^holy-sepulchre-office-2026-11-27][^nysdi-1967-frances-belfiore][^nysdi-1935-james-a-towey][^obit-index-john-j-towey-1987]\n",
+   "story_de": "Frances Towey wurde am 17. September 1897 in New York geboren.[^ssdi-frances][^census-1940] Towey ist ein irischer Familienname, und die Familie erinnert sich an sie als Irisch-Amerikanerin.[^family-knowledge] Ihre Eltern waren James und Margaret Towey, beide in Irland geboren.[^census-1900-towey]\n\nSie heiratete Michael Belfiore, der etwa zwölf Jahre älter war und eine Tochter aus einer früheren Ehe hatte. Das Datum ist nicht bekannt, aber ihr Sohn Edward wurde um 1920 geboren.[^census-1940]\n\nIm April 1940 war sie 42, hatte die achte Klasse abgeschlossen und arbeitete zwanzig Stunden die Woche in der Cafeteria einer Highschool. Sie hatte im Jahr davor $420 verdient, mehr als Michael, der ohne Arbeit war. Die Familie wohnte in der 488 North Avenue, New Rochelle, mit ihren Söhnen Edward und Joseph.[^census-1940]\n\nAls Michael im Januar 1952 starb, gab sie die Angaben für seine Sterbeurkunde als Frances M. Belfiore aus der 46 Mechanic Street.[^death-michael-1952] Sie starb am 15. April 1967 in New Rochelle, im Alter von 69 Jahren.[^nysdi-1967-frances-belfiore][^findagrave-frances-towey-belfiore]\n\nNachtrag, November 2026. Ihre Eltern sind gefunden worden. Frances, als Mädchen Fannie genannt, war das älteste Kind von James Towey, einem irischen Einwanderer, der 1887 kam und in einer Maschinenwerkstatt arbeitete, und seiner in Irland geborenen Frau Margaret. Die Volkszählung von 1900 gibt ihre Geburt als September 1897 in New York an, und sie wuchs in New Rochelle mit ihren Brüdern James und John und ihrer Schwester Mary auf.[^census-1900-towey][^census-1910-towey] Sie heiratete Michael etwa 1920, als sie etwa 22 war, und wurde Stiefmutter seiner Tochter Dorothy.[^census-1930-michael]\n\nNachtrag, November 2026: die Wohnungen der Toweys, und ein Bruder nebenan. 1900 wohnten die Toweys in der 200 Horton Avenue und 1910 in der 47 Oak Street, beide in New Rochelle; 1930 mieteten Frances und Michael die 52 Brook Street.[^census-1900-towey][^census-1910-towey][^census-1930-michael] Im April 1950 hatten ihr Sohn Joseph und seine Frau Dorothy einen John J. Towey, 41, als Nachbarn von nebenan. Der jüngste Bruder von Frances, John, war 1910 ein Jahr alt, was zu einem Mann von 41 im Jahr 1950 passt, es war also sehr wahrscheinlich ihr Bruder: Onkel und Neffe wohnten Tür an Tür.[^census-1910-towey][^census-1950-joseph-c] 1950 arbeitete Frances selbst als Essensausgabe an einer öffentlichen Schule.[^census-1950-frances]\n\nNachtrag, November 2026: die letzten Jahre der Familie Towey. Ihr Vater James starb im September 1945 in New Rochelle und ihre Mutter Margaret im Januar 1938.[^nysdi-1945-james-towey][^nysdi-1938-margaret-towey] Frances überlebte zwei ihrer Geschwister um dreißig Jahre: ihr Bruder James, ein Detektiv, starb im Juli 1935, und ihre Schwester Mary Helen, inzwischen Mrs Walsh, im April 1937.[^nysdi-1935-james-a-towey][^nysdi-1937-mary-h-walsh][^findagrave-frances-towey-belfiore] Der Sterbeindex des Staates datiert Frances' eigenen Tod auf den 15. April 1967, nicht auf den 5. April, und ihr Gedenkeintrag auf Find a Grave stimmt zu. Sie ist auf dem Holy Sepulchre Cemetery in New Rochelle begraben.[^nysdi-1967-frances-belfiore][^findagrave-frances-towey-belfiore]\n\nNachtrag, 27. November 2026. Ihr Sterbedatum ist erneut geprüft worden. Der Sterbeindex des Staates und Find a Grave sagen beide den 15. April 1967, und der Index der Social Security, noch einmal gelesen, gibt nur April 1967 an. Hinter dem Datum 5. April, das diese Seite früher verwendete, steht keine Unterlage, sodass nun der 15. April führt.[^ssdi-ancestry-frances-belfiore]\n\nNachtrag, 27. November 2026. Im Januar 1920 fand der Zähler Fannie, wie die Familie sie nannte, mit 22 noch ledig und zu Hause in der Mechanic Street bei ihren Eltern, ihren Brüdern James und John und ihrer Schwester Mary. Sie arbeitete als Buchhalterin in einem Kaufhaus. Sie heiratete Michael Belfiore später in diesem Jahr oder bald danach.[^census-1920-towey]\n\nNachtrag, 27. November 2026. Ein kleines Stück Zeitungsgeschichte steht neben dem Namen ihres Bruders. In der Nacht des 10. Juni 1932, so berichtete die Presse, wurde Ernest Brinkert, der Taxifahrer aus New Jersey, der zur Entführung von Lindbergh befragt wurde, in New Rochelle von „Detectives Towey and Campbell“ (den Detektiven Towey und Campbell) an den North and Sickles Avenues festgenommen. Die Berichte nennen keinen Vornamen. James A. Towey war der Detektiv der Familie bei der Polizei von New Rochelle, es ist also sehr wahrscheinlich er, obwohl auch ein Michael Towey, ohne bekannte Verwandtschaft, 1918 bei der Polizei von New Rochelle diente.[^victoria-daily-times-1932-06-11]\n\nAktualisierung, 27. November 2026. Das Büro des Holy Sepulchre Cemetery setzt Frances Belfiore mit Michael in Section E-South, Ranges X and W, Plot 1, Grab 3, beigesetzt am 19. April 1967, vier Tage nach dem Todesdatum im Sterbeindex des Staates. Joseph D'Onofrio und Mary D'Onofrio, die Grabfeldeigentümerin, liegen dort ebenfalls. Ihre Mutter Margaret liegt in einem anderen Grabfeld desselben Friedhofs (Section A-Mid, Range Square 30, Plot 16), beigesetzt am 27. Januar 1938. Die Bücher haben keinen James J. Towey, der 1945 beigesetzt wurde, daher wird die frühere Lesung, Frances sei mit beiden Eltern begraben, zurückgenommen. Ein James Towey in Margarets Grabfeld wurde am 25. Juli 1935 beigesetzt, was zu Frances' Bruder James A., dem Detektiv, der in jenem Juli starb, passt, und ein Michael Towey wurde dort am 30. August 1945 beigesetzt. Diese Identifizierungen der Personen in Margarets Grabfeld, außer Margaret selbst, sind Folgerungen. Ebenfalls in diesem Grabfeld: Teresa Towey (7. April 1956), John Towey (15. April 1987) und Ida Towey (3. Februar 1998). John und Ida sind sehr wahrscheinlich Frances' Bruder John J. und seine Frau Ida; Teresa und Michael sind noch nicht identifiziert.[^holy-sepulchre-office-2026-11-27][^nysdi-1967-frances-belfiore][^nysdi-1935-james-a-towey][^obit-index-john-j-towey-1987]\n\nNachtrag, 2. Dezember 2026. Ihr Nachruf vom April 1967 ist hinzugekommen. Der Ausschnitt zeigt weder Zeitungsnamen noch Datum. Er sagt, sie sei an einem Samstag im New Rochelle Hospital gestorben, 69 Jahre alt, was zu Samstag, dem 15. April 1967, dem Datum im Sterbeindex des Staates, passt. Er nennt ihre Eltern als die verstorbenen James und Margaret Towey, als Geburtsort New Rochelle, genauer als das „New York“ der anderen Unterlagen, und als Geburtsdatum den 17. September 1897.[^obit-frances-belfiore-1967] Er sagt, sie sei die Witwe von Michael Belfiore, der am 16. Januar 1952 starb, was zu seiner Sterbeurkunde passt.\n\nDie Notiz sagt, sie habe als Kassiererin in der Kantine der New Rochelle High School gearbeitet und sei Kommunikantin der Blessed Sacrament Church gewesen. Als Hinterbliebene nennt sie ihre Tochter, Mrs. Joseph A. Racine aus Yonkers; zwei Söhne, Joseph aus Babylon, Long Island, und Edward aus Las Vegas, Nevada; ihren Bruder John Towey aus New Rochelle; fünf Enkelkinder und vier Urenkel.\n\nEine Zeile wirft eine Frage auf. Die Notiz nennt Mrs. Racine ihre Tochter. Mrs. Racine wird als Dorothy gelesen, die diese Website als Michaels Kind aus der Zeit vor seiner Ehe mit Frances führt, geboren um 1913, als Frances etwa sechzehn war. Die Notiz könnte „Mutter“ für eine Stiefmutter verwenden, oder Dorothys Abstammung braucht einen neuen Blick. Es bleibt eine offene Frage, und die frühere Lesart der Website bleibt unverändert.\n",
    "disambiguator_de": "Urgroßmutter von Seb; zweite Frau von Michael"
   },
   {
@@ -4439,6 +4616,17 @@
      ],
      "confidence": "probable",
      "placeId": "52-brook-street"
+    },
+    {
+     "place": "Yonkers, New York",
+     "address": null,
+     "years": "1952 and 1967",
+     "sourceIds": [
+      "obit-michael-belfiore-1952",
+      "obit-frances-belfiore-1967"
+     ],
+     "confidence": "probable",
+     "placeId": "yonkers"
     }
    ],
    "occupations": [
@@ -4507,6 +4695,18 @@
      "confidence": "family tradition",
      "label_de": "Nicht dieselbe Person wie",
      "value_de": "Dorothy Hennessey Belfiore (Großmutter von Seb)"
+    },
+    {
+     "label": "Named in her parents' obituaries",
+     "value": "Michael's 1952 obituary lists a daughter, Mrs. Joseph Racine of Yonkers, and Frances's 1967 obituary calls her the mother of Mrs. Joseph A. Racine of Yonkers. Reading Mrs. Racine as Dorothy is probable: her husband was Joseph A. Racine. Frances's wording raises the question whether Dorothy was her daughter or stepdaughter, which is left open",
+     "sourceIds": [
+      "obit-michael-belfiore-1952",
+      "obit-frances-belfiore-1967",
+      "obit-index-dorothy-racine-2004"
+     ],
+     "confidence": "probable",
+     "label_de": "In den Nachrufen ihrer Eltern genannt",
+     "value_de": "Michaels Nachruf von 1952 nennt eine Tochter, Mrs. Joseph Racine aus Yonkers, und der Nachruf auf Frances von 1967 nennt sie die Mutter von Mrs. Joseph A. Racine aus Yonkers. Mrs. Racine als Dorothy zu lesen ist wahrscheinlich: Ihr Mann war Joseph A. Racine. Frances' Wortlaut wirft die Frage auf, ob Dorothy ihre Tochter oder Stieftochter war; sie bleibt offen"
     }
    ],
    "media": [
@@ -4747,6 +4947,18 @@
      ],
      "confidence": "probable",
      "label_de": "Begräbnis"
+    },
+    {
+     "label": "Where he lived in 1952 and 1967",
+     "value": "Washington, D.C., in January 1952 (his father's obituary names Edward J. Belfiore of Washington, D.C.) and Las Vegas, Nevada, in April 1967 (his mother's obituary names Edward of Las Vegas). He is buried in Boulder City, Nevada",
+     "sourceIds": [
+      "obit-michael-belfiore-1952",
+      "obit-frances-belfiore-1967",
+      "edward-va-burial"
+     ],
+     "confidence": "probable",
+     "label_de": "Wo er 1952 und 1967 lebte",
+     "value_de": "Washington, D.C., im Januar 1952 (der Nachruf auf seinen Vater nennt Edward J. Belfiore aus Washington, D.C.) und Las Vegas, Nevada, im April 1967 (der Nachruf auf seine Mutter nennt Edward aus Las Vegas). Er ist in Boulder City, Nevada, begraben"
     }
    ],
    "media": [
@@ -4850,6 +5062,15 @@
      ],
      "confidence": "probable",
      "note_de": "zweiter Vorname, wie auf seiner Musterungskarte aus dem Zweiten Weltkrieg geschrieben; er unterschrieb ebenso"
+    },
+    {
+     "name": "Joseph A. Belfiore",
+     "note": "as named in his father's 1952 obituary; read as Joseph Anthony, the name on his 1938 Social Security application",
+     "sourceIds": [
+      "obit-michael-belfiore-1952"
+     ],
+     "confidence": "probable",
+     "note_de": "wie im Nachruf seines Vaters von 1952 genannt; gelesen als Joseph Anthony, der Name in seinem Antrag bei der Social Security von 1938"
     }
    ],
    "confidence": "confirmed",
@@ -4941,6 +5162,26 @@
      ],
      "confidence": "probable",
      "placeId": "48-coligni-avenue"
+    },
+    {
+     "place": "New Rochelle, New York",
+     "address": null,
+     "years": "1952",
+     "sourceIds": [
+      "obit-michael-belfiore-1952"
+     ],
+     "confidence": "probable",
+     "placeId": "new-rochelle"
+    },
+    {
+     "place": "Babylon, Long Island, New York",
+     "address": null,
+     "years": "1967",
+     "sourceIds": [
+      "obit-frances-belfiore-1967"
+     ],
+     "confidence": "probable",
+     "placeId": "babylon"
     }
    ],
    "occupations": [
@@ -4972,7 +5213,7 @@
    "immigration": null,
    "cardPlace": "New Rochelle · Florida",
    "summary": "Michael and Frances's younger son and Seb's grandfather, born in New York around 1922. He married Dorothy Hennessey and raised four children. Not Joe Belfore the golfer, his uncle.",
-   "story": "In April 1940 Joseph Belfiore was seventeen, in his second year of high school, and working fourteen hours a week as a delivery boy for a grocery store. He lived with his parents, Michael and Frances, and his brother Edward at 488 North Avenue in New Rochelle.[^census-1940]\n\nThat census age places his birth between April 1922 and April 1923, in New York. Earlier versions of this site gave about 1928, without a source. The census is better evidence, and the dates shown here follow it.\n\n## Two Josephs\n\nThe family has two men named Joseph in consecutive generations, and they are easy to mix up. Joe Belfore the golfer, head professional at the Country Club of Detroit, was Michael's brother. This Joseph was Michael's son. Earlier versions of this site said he was named after this uncle, following the Italian custom of naming sons after relatives. That is likely, but no record states it. The golfer used the spelling Belfore; this Joseph kept Belfiore.\n\n## Family\n\nHe married Dorothy Hennessey, who is remembered as Irish-American. They had four children: Robert, Seb's father; William; Karen; and Beth.[^family-knowledge]\n\nHe died in 1986. The family places his death in Valrico, Florida. A Social Security Death Index entry for a Joseph Belfiore who died in April 1986 gives a last residence in West Babylon, New York, and a number issued in Maryland. That entry has not been confirmed as his, and the two places need reconciling.[^family-knowledge][^ssdi-joseph]\n\nUpdate, November 2026. Joseph was born on 1 December 1922 in New Rochelle. His first Social Security application, made at fifteen, gives his name as Joseph Anthony and his parents as Michael Belfiore and Frances Towey; later forms show him as Joseph C.[^ssaci-joseph-1922] The New Jersey death index records a Joseph C. Belfiore, born that same day, who died in Princeton on 19 October 1994, the year his wife Dorothy moved there.[^nj-death-1994-joseph][^obit-dorothy-2008] The family's memory of Valrico, Florida stays with his story as family tradition.\n\nUpdate, November 2026. In 1930, aged seven, Joseph lived with his parents at 52 Brook Street.[^census-1930-michael] In April 1950 he was twenty-seven, a field mechanic for a lighting company, married to Dorothy and living in New Rochelle; next door lived John J. Towey, a lineman for a lighting company, who was very probably his uncle, his mother's youngest brother. Perhaps the uncle helped the nephew into the trade.[^census-1950-joseph-c][^census-1910-towey]\n\nUpdate, 27 November 2026. The Veterans Affairs gravesite locator lists a Joseph C. Belfiore, born 12/01/1922 and died 10/19/1994, who served in the U.S. Navy in the Second World War as an ARM1 and is buried at Calverton National Cemetery on Long Island, in Section 66.[^va-gravesite-joseph-c-belfiore] The birth and death dates match the New Jersey death index exactly, so this is very probably him. It answers the old question about his war service, and it fits the family's years on Long Island.\n\nUpdate, 27 November 2026. His World War II draft card, filled out at nineteen, writes his middle name as Curties and gives the family home as 48 Coligni Avenue, the same address as his father's 1942 card. He named his mother Frances as the person who would always know his address, and he was working for J. M. Joyce on Overlook Road, at 35 Winthrop Avenue.[^ww2-joseph-curties]",
+   "story": "In April 1940 Joseph Belfiore was seventeen, in his second year of high school, and working fourteen hours a week as a delivery boy for a grocery store. He lived with his parents, Michael and Frances, and his brother Edward at 488 North Avenue in New Rochelle.[^census-1940]\n\nThat census age places his birth between April 1922 and April 1923, in New York. Earlier versions of this site gave about 1928, without a source. The census is better evidence, and the dates shown here follow it.\n\n## Two Josephs\n\nThe family has two men named Joseph in consecutive generations, and they are easy to mix up. Joe Belfore the golfer, head professional at the Country Club of Detroit, was Michael's brother. This Joseph was Michael's son. Earlier versions of this site said he was named after this uncle, following the Italian custom of naming sons after relatives. That is likely, but no record states it. The golfer used the spelling Belfore; this Joseph kept Belfiore.\n\n## Family\n\nHe married Dorothy Hennessey, who is remembered as Irish-American. They had four children: Robert, Seb's father; William; Karen; and Beth.[^family-knowledge]\n\nHe died in 1986. The family places his death in Valrico, Florida. A Social Security Death Index entry for a Joseph Belfiore who died in April 1986 gives a last residence in West Babylon, New York, and a number issued in Maryland. That entry has not been confirmed as his, and the two places need reconciling.[^family-knowledge][^ssdi-joseph]\n\nUpdate, November 2026. Joseph was born on 1 December 1922 in New Rochelle. His first Social Security application, made at fifteen, gives his name as Joseph Anthony and his parents as Michael Belfiore and Frances Towey; later forms show him as Joseph C.[^ssaci-joseph-1922] The New Jersey death index records a Joseph C. Belfiore, born that same day, who died in Princeton on 19 October 1994, the year his wife Dorothy moved there.[^nj-death-1994-joseph][^obit-dorothy-2008] The family's memory of Valrico, Florida stays with his story as family tradition.\n\nUpdate, November 2026. In 1930, aged seven, Joseph lived with his parents at 52 Brook Street.[^census-1930-michael] In April 1950 he was twenty-seven, a field mechanic for a lighting company, married to Dorothy and living in New Rochelle; next door lived John J. Towey, a lineman for a lighting company, who was very probably his uncle, his mother's youngest brother. Perhaps the uncle helped the nephew into the trade.[^census-1950-joseph-c][^census-1910-towey]\n\nUpdate, 27 November 2026. The Veterans Affairs gravesite locator lists a Joseph C. Belfiore, born 12/01/1922 and died 10/19/1994, who served in the U.S. Navy in the Second World War as an ARM1 and is buried at Calverton National Cemetery on Long Island, in Section 66.[^va-gravesite-joseph-c-belfiore] The birth and death dates match the New Jersey death index exactly, so this is very probably him. It answers the old question about his war service, and it fits the family's years on Long Island.\n\nUpdate, 27 November 2026. His World War II draft card, filled out at nineteen, writes his middle name as Curties and gives the family home as 48 Coligni Avenue, the same address as his father's 1942 card. He named his mother Frances as the person who would always know his address, and he was working for J. M. Joyce on Overlook Road, at 35 Winthrop Avenue.[^ww2-joseph-curties]\n\nUpdate, 2 December 2026. A photograph of Joseph's headstone at Calverton National Cemetery has been added. It reads JOSEPH C BELFIORE, ARM1, US NAVY, WORLD WAR II, DEC 1 1922, OCT 19 1994, with a cross above the name.[^findagrave-joseph-c-belfiore] The dates match the New Jersey death index and his Social Security application, and the Find a Grave page gives the plot as 66, 0, 3739, the same as the Veterans Affairs record. ARM1 is the Navy's abbreviation for an aviation radioman first class; that reading is a deduction from the abbreviation, and no Navy service record has been seen.\n\nHis parents' obituaries add to the picture. Michael's notice in 1952 names two sons, Joseph A. of New Rochelle and Edward J. Frances's in 1967 names Joseph of Babylon, Long Island, and Edward of Las Vegas.[^obit-michael-belfiore-1952][^obit-frances-belfiore-1967] The \"A\" and the \"C\" look like a puzzle, but they fit what is already known: his 1938 Social Security application gives Joseph Anthony, and he wrote Joseph Curties in 1964 and Joseph C. in 1984. His wife Dorothy's 2008 obituary says she lived most of her life in Babylon. So Joseph A. of 1952, Joseph of Babylon in 1967 and Joseph C. on the stone are read as one man. No record says so in as many words, so this stays probable, and no separate Joseph A. has been added to the tree.\n",
    "timeline": [
     {
      "date": "1922",
@@ -5059,6 +5300,18 @@
      "confidence": "probable",
      "event_de": "Stirbt in Princeton, New Jersey (Sterbeindex des Staates).",
      "label_de": "19. Oktober 1994"
+    },
+    {
+     "date": "1967-04",
+     "label": "April 1967",
+     "event": "His mother's obituary places him in Babylon, Long Island.",
+     "sourceIds": [
+      "obit-frances-belfiore-1967"
+     ],
+     "kind": "life",
+     "confidence": "probable",
+     "event_de": "Der Nachruf auf seine Mutter nennt ihn in Babylon, Long Island.",
+     "label_de": "April 1967"
     }
    ],
    "facts": [
@@ -5083,22 +5336,50 @@
     },
     {
      "label": "Military service",
-     "value": "U.S. Navy in the Second World War, listed as ARM1 (an aviation radioman first class) by the Veterans Affairs gravesite locator",
+     "value": "U.S. Navy in the Second World War. His headstone and the Veterans Affairs gravesite locator both read ARM1, US NAVY, WORLD WAR II. ARM1 is the Navy rating abbreviation for an aviation radioman first class (a deduction from the standard abbreviation; no service record has been seen)",
      "sourceIds": [
-      "va-gravesite-joseph-c-belfiore"
+      "va-gravesite-joseph-c-belfiore",
+      "findagrave-joseph-c-belfiore"
      ],
      "confidence": "probable",
      "label_de": "Militärdienst",
-     "value_de": "U.S. Navy im Zweiten Weltkrieg, vom Gräber-Suchdienst der Veterans Affairs als ARM1 geführt (ein Bordfunker erster Klasse)"
+     "value_de": "U.S. Navy im Zweiten Weltkrieg. Sein Grabstein und der Gräber-Suchdienst der Veterans Affairs lesen beide ARM1, US NAVY, WORLD WAR II. ARM1 ist die Abkürzung der Navy für einen Bordfunker erster Klasse (eine Folgerung aus der üblichen Abkürzung; eine Dienstunterlage wurde nicht gesehen)"
     },
     {
      "label": "Burial",
-     "value": "Calverton National Cemetery, Long Island, Section 66, Site 3739",
+     "value": "Calverton National Cemetery, Long Island, Section 66, Site 3739 (Find a Grave gives plot 66, 0, 3739)",
      "sourceIds": [
-      "va-gravesite-joseph-c-belfiore"
+      "va-gravesite-joseph-c-belfiore",
+      "findagrave-joseph-c-belfiore"
      ],
      "confidence": "probable",
-     "label_de": "Begräbnis"
+     "label_de": "Begräbnis",
+     "value_de": "Calverton National Cemetery, Long Island, Section 66, Site 3739 (Find a Grave nennt die Grabstelle 66, 0, 3739)"
+    },
+    {
+     "label": "Headstone",
+     "value": "A government headstone in white marble with a cross at the top, inscribed JOSEPH C BELFIORE, ARM1, US NAVY, WORLD WAR II, DEC 1 1922, OCT 19 1994. The dates match the New Jersey death index and his Social Security application. The photograph comes from Find a Grave; the cemetery is shown by the VA record and the Find a Grave page, not by the picture",
+     "sourceIds": [
+      "findagrave-joseph-c-belfiore",
+      "nj-death-1994-joseph",
+      "ssaci-joseph-1922"
+     ],
+     "confidence": "probable",
+     "label_de": "Grabstein",
+     "value_de": "Ein staatlicher Grabstein aus weißem Marmor mit einem Kreuz oben, beschriftet JOSEPH C BELFIORE, ARM1, US NAVY, WORLD WAR II, DEC 1 1922, OCT 19 1994. Die Daten passen zum Sterbeindex von New Jersey und zu seinem Antrag bei der Social Security. Das Foto stammt von Find a Grave; der Friedhof ergibt sich aus der VA-Unterlage und der Find-a-Grave-Seite, nicht aus dem Bild"
+    },
+    {
+     "label": "Joseph A. in his father's obituary",
+     "value": "Michael's 1952 obituary names two sons, Joseph A. of New Rochelle and Edward J. Frances's 1967 obituary names Joseph of Babylon, Long Island, and Edward of Las Vegas. Joseph A. is read as this Joseph, who wrote Joseph Anthony on his 1938 Social Security application and later Joseph Curties and Joseph C. The reading fits his birth in New Rochelle, his parents and his later years on Long Island, but no record states that Joseph A. and Joseph C. are one man, so it stays probable",
+     "sourceIds": [
+      "obit-michael-belfiore-1952",
+      "obit-frances-belfiore-1967",
+      "ssaci-joseph-1922",
+      "obit-dorothy-2008"
+     ],
+     "confidence": "probable",
+     "label_de": "Joseph A. im Nachruf seines Vaters",
+     "value_de": "Michaels Nachruf von 1952 nennt zwei Söhne, Joseph A. aus New Rochelle und Edward J. Der Nachruf auf Frances von 1967 nennt Joseph aus Babylon, Long Island, und Edward aus Las Vegas. Joseph A. wird als dieser Joseph gelesen, der in seinem Antrag bei der Social Security von 1938 Joseph Anthony schrieb und später Joseph Curties und Joseph C. Die Lesart passt zu seiner Geburt in New Rochelle, seinen Eltern und seinen späteren Jahren auf Long Island, aber keine Unterlage sagt, dass Joseph A. und Joseph C. ein Mann sind; sie bleibt daher wahrscheinlich"
     }
    ],
    "media": [
@@ -5168,6 +5449,18 @@
      "alt": "Wooden entrance sign for Calverton National Cemetery, a Department of Veterans Affairs photograph",
      "alt_de": "Hölzernes Eingangsschild des Calverton National Cemetery, eine Fotografie des Department of Veterans Affairs",
      "caption_de": "Das Eingangsschild am Calverton National Cemetery, Long Island, wo Joseph C. Belfiore begraben ist (Section 66, Site 3739). Department of Veterans Affairs, 2008, gemeinfrei."
+    },
+    {
+     "id": "findagrave-joseph-c-belfiore",
+     "file": "images/joseph-c-belfiore-headstone.jpg",
+     "thumb": "images/thumbs/joseph-c-belfiore-headstone.jpg",
+     "caption": "Joseph C. Belfiore's government headstone at Calverton National Cemetery: JOSEPH C BELFIORE, ARM1, US NAVY, WORLD WAR II, DEC 1 1922, OCT 19 1994. Find a Grave photograph shared by Sebastian Belfiore; the photographer is not confirmed.",
+     "type": "document",
+     "sourceId": "findagrave-joseph-c-belfiore",
+     "alt": "White marble government headstone with a cross, inscribed Joseph C Belfiore, ARM1, US Navy, World War II, Dec 1 1922, Oct 19 1994",
+     "transcription": "JOSEPH C BELFIORE\nARM1\nUS NAVY\nWORLD WAR II\nDEC 1 1922\nOCT 19 1994\n[a cross above the name]",
+     "alt_de": "Weißer staatlicher Marmorgrabstein mit Kreuz, beschriftet Joseph C Belfiore, ARM1, US Navy, World War II, Dec 1 1922, Oct 19 1994",
+     "caption_de": "Joseph C. Belfiores staatlicher Grabstein auf dem Calverton National Cemetery: JOSEPH C BELFIORE, ARM1, US NAVY, WORLD WAR II, DEC 1 1922, OCT 19 1994. Foto von Find a Grave, von Sebastian Belfiore weitergegeben; wer fotografiert hat, ist nicht bestätigt."
     }
    ],
    "openQuestions": [
@@ -5230,7 +5523,7 @@
    "portrait": null,
    "isLiving": false,
    "summary_de": "Jüngerer Sohn von Michael und Frances und Großvater von Seb, geboren um 1922 in New York. Er heiratete Dorothy Hennessey und zog vier Kinder auf. Nicht Joe Belfore, der Golfer, sein Onkel.",
-   "story_de": "Im April 1940 war Joseph Belfiore siebzehn, im zweiten Jahr der Highschool, und arbeitete vierzehn Stunden die Woche als Austräger für ein Lebensmittelgeschäft. Er wohnte bei seinen Eltern, Michael und Frances, und seinem Bruder Edward in der 488 North Avenue in New Rochelle.[^census-1940]\n\nDieses Alter in der Volkszählung legt seine Geburt zwischen April 1922 und April 1923, in New York. Frühere Fassungen dieser Website gaben etwa 1928 an, ohne Quelle. Die Volkszählung ist der bessere Beleg, und die hier gezeigten Daten folgen ihr.\n\n## Zwei Josephs\n\nDie Familie hat zwei Männer namens Joseph in aufeinanderfolgenden Generationen, und sie sind leicht zu verwechseln. Joe Belfore, der Golfer, leitender Professional im Country Club of Detroit, war Michaels Bruder. Dieser Joseph war Michaels Sohn. Frühere Fassungen dieser Website sagten, er sei nach diesem Onkel benannt worden, nach der italienischen Sitte, Söhne nach Verwandten zu benennen. Das ist wahrscheinlich, aber keine Unterlage sagt es. Der Golfer verwendete die Schreibweise Belfore; dieser Joseph behielt Belfiore.\n\n## Familie\n\nEr heiratete Dorothy Hennessey, an die man sich als Irisch-Amerikanerin erinnert. Sie hatten vier Kinder: Robert, Vater von Seb; William; Karen; und Beth.[^family-knowledge]\n\nEr starb 1986. Die Familie legt seinen Tod nach Valrico, Florida. Ein Eintrag im Social Security Death Index für einen Joseph Belfiore, der im April 1986 starb, gibt einen letzten Wohnsitz in West Babylon, New York, an und eine in Maryland ausgestellte Nummer. Dieser Eintrag ist nicht als seiner bestätigt, und die beiden Orte müssen miteinander in Einklang gebracht werden.[^family-knowledge][^ssdi-joseph]\n\nNachtrag, November 2026. Joseph wurde am 1. Dezember 1922 in New Rochelle geboren. Sein erster Antrag bei der Social Security, gestellt mit fünfzehn, gibt seinen Namen als Joseph Anthony und seine Eltern als Michael Belfiore und Frances Towey an; spätere Formulare zeigen ihn als Joseph C.[^ssaci-joseph-1922] Der Sterbeindex von New Jersey verzeichnet einen Joseph C. Belfiore, geboren an demselben Tag, der am 19. Oktober 1994 in Princeton starb, in dem Jahr, in dem seine Frau Dorothy dorthin zog.[^nj-death-1994-joseph][^obit-dorothy-2008] Die Erinnerung der Familie an Valrico, Florida, bleibt als Familientradition bei seiner Geschichte.\n\nNachtrag, November 2026. 1930, im Alter von sieben, lebte Joseph bei seinen Eltern in der 52 Brook Street.[^census-1930-michael] Im April 1950 war er 27, Außendienstmechaniker bei einer Beleuchtungsfirma, verheiratet mit Dorothy und wohnhaft in New Rochelle; nebenan lebte John J. Towey, Leitungsmonteur bei einer Beleuchtungsfirma, der sehr wahrscheinlich sein Onkel war, der jüngste Bruder seiner Mutter. Vielleicht half der Onkel dem Neffen in den Beruf.[^census-1950-joseph-c][^census-1910-towey]\n\nNachtrag, 27. November 2026. Der Gräber-Suchdienst der Veterans Affairs führt einen Joseph C. Belfiore, geboren am 12/01/1922 und gestorben am 10/19/1994, der im Zweiten Weltkrieg in der U.S. Navy als ARM1 diente und auf dem Calverton National Cemetery auf Long Island begraben ist, in Section 66.[^va-gravesite-joseph-c-belfiore] Geburts- und Sterbedatum stimmen genau mit dem Sterbeindex von New Jersey überein, es ist also sehr wahrscheinlich er. Das beantwortet die alte Frage nach seinem Kriegsdienst, und es passt zu den Jahren der Familie auf Long Island.\n\nNachtrag, 27. November 2026. Seine Musterungskarte aus dem Zweiten Weltkrieg, ausgefüllt mit neunzehn, schreibt seinen zweiten Vornamen als Curties und gibt das Haus der Familie als 48 Coligni Avenue an, dieselbe Adresse wie die Karte seines Vaters von 1942. Er nannte seine Mutter Frances als die Person, die seine Adresse immer wissen würde, und er arbeitete für J. M. Joyce an der Overlook Road, in der 35 Winthrop Avenue.[^ww2-joseph-curties]",
+   "story_de": "Im April 1940 war Joseph Belfiore siebzehn, im zweiten Jahr der Highschool, und arbeitete vierzehn Stunden die Woche als Austräger für ein Lebensmittelgeschäft. Er wohnte bei seinen Eltern, Michael und Frances, und seinem Bruder Edward in der 488 North Avenue in New Rochelle.[^census-1940]\n\nDieses Alter in der Volkszählung legt seine Geburt zwischen April 1922 und April 1923, in New York. Frühere Fassungen dieser Website gaben etwa 1928 an, ohne Quelle. Die Volkszählung ist der bessere Beleg, und die hier gezeigten Daten folgen ihr.\n\n## Zwei Josephs\n\nDie Familie hat zwei Männer namens Joseph in aufeinanderfolgenden Generationen, und sie sind leicht zu verwechseln. Joe Belfore, der Golfer, leitender Professional im Country Club of Detroit, war Michaels Bruder. Dieser Joseph war Michaels Sohn. Frühere Fassungen dieser Website sagten, er sei nach diesem Onkel benannt worden, nach der italienischen Sitte, Söhne nach Verwandten zu benennen. Das ist wahrscheinlich, aber keine Unterlage sagt es. Der Golfer verwendete die Schreibweise Belfore; dieser Joseph behielt Belfiore.\n\n## Familie\n\nEr heiratete Dorothy Hennessey, an die man sich als Irisch-Amerikanerin erinnert. Sie hatten vier Kinder: Robert, Vater von Seb; William; Karen; und Beth.[^family-knowledge]\n\nEr starb 1986. Die Familie legt seinen Tod nach Valrico, Florida. Ein Eintrag im Social Security Death Index für einen Joseph Belfiore, der im April 1986 starb, gibt einen letzten Wohnsitz in West Babylon, New York, an und eine in Maryland ausgestellte Nummer. Dieser Eintrag ist nicht als seiner bestätigt, und die beiden Orte müssen miteinander in Einklang gebracht werden.[^family-knowledge][^ssdi-joseph]\n\nNachtrag, November 2026. Joseph wurde am 1. Dezember 1922 in New Rochelle geboren. Sein erster Antrag bei der Social Security, gestellt mit fünfzehn, gibt seinen Namen als Joseph Anthony und seine Eltern als Michael Belfiore und Frances Towey an; spätere Formulare zeigen ihn als Joseph C.[^ssaci-joseph-1922] Der Sterbeindex von New Jersey verzeichnet einen Joseph C. Belfiore, geboren an demselben Tag, der am 19. Oktober 1994 in Princeton starb, in dem Jahr, in dem seine Frau Dorothy dorthin zog.[^nj-death-1994-joseph][^obit-dorothy-2008] Die Erinnerung der Familie an Valrico, Florida, bleibt als Familientradition bei seiner Geschichte.\n\nNachtrag, November 2026. 1930, im Alter von sieben, lebte Joseph bei seinen Eltern in der 52 Brook Street.[^census-1930-michael] Im April 1950 war er 27, Außendienstmechaniker bei einer Beleuchtungsfirma, verheiratet mit Dorothy und wohnhaft in New Rochelle; nebenan lebte John J. Towey, Leitungsmonteur bei einer Beleuchtungsfirma, der sehr wahrscheinlich sein Onkel war, der jüngste Bruder seiner Mutter. Vielleicht half der Onkel dem Neffen in den Beruf.[^census-1950-joseph-c][^census-1910-towey]\n\nNachtrag, 27. November 2026. Der Gräber-Suchdienst der Veterans Affairs führt einen Joseph C. Belfiore, geboren am 12/01/1922 und gestorben am 10/19/1994, der im Zweiten Weltkrieg in der U.S. Navy als ARM1 diente und auf dem Calverton National Cemetery auf Long Island begraben ist, in Section 66.[^va-gravesite-joseph-c-belfiore] Geburts- und Sterbedatum stimmen genau mit dem Sterbeindex von New Jersey überein, es ist also sehr wahrscheinlich er. Das beantwortet die alte Frage nach seinem Kriegsdienst, und es passt zu den Jahren der Familie auf Long Island.\n\nNachtrag, 27. November 2026. Seine Musterungskarte aus dem Zweiten Weltkrieg, ausgefüllt mit neunzehn, schreibt seinen zweiten Vornamen als Curties und gibt das Haus der Familie als 48 Coligni Avenue an, dieselbe Adresse wie die Karte seines Vaters von 1942. Er nannte seine Mutter Frances als die Person, die seine Adresse immer wissen würde, und er arbeitete für J. M. Joyce an der Overlook Road, in der 35 Winthrop Avenue.[^ww2-joseph-curties]\n\nNachtrag, 2. Dezember 2026. Ein Foto von Josephs Grabstein auf dem Calverton National Cemetery ist hinzugekommen. Er trägt die Inschrift JOSEPH C BELFIORE, ARM1, US NAVY, WORLD WAR II, DEC 1 1922, OCT 19 1994, darüber ein Kreuz.[^findagrave-joseph-c-belfiore] Die Daten passen zum Sterbeindex von New Jersey und zu seinem Antrag bei der Social Security, und die Find-a-Grave-Seite nennt die Grabstelle 66, 0, 3739, dieselbe wie die Unterlage der Veterans Affairs. ARM1 ist die Abkürzung der Navy für einen Bordfunker erster Klasse; diese Lesart ist eine Folgerung aus der Abkürzung, und eine Dienstunterlage der Navy wurde nicht gesehen.\n\nDie Nachrufe auf seine Eltern ergänzen das Bild. Michaels Notiz von 1952 nennt zwei Söhne, Joseph A. aus New Rochelle und Edward J. Die von Frances 1967 nennt Joseph aus Babylon, Long Island, und Edward aus Las Vegas.[^obit-michael-belfiore-1952][^obit-frances-belfiore-1967] Das „A“ und das „C“ wirken wie ein Rätsel, passen aber zu dem, was schon bekannt ist: Sein Antrag bei der Social Security von 1938 nennt Joseph Anthony, und er schrieb 1964 Joseph Curties und 1984 Joseph C. Der Nachruf auf seine Frau Dorothy von 2008 sagt, sie habe die meiste Zeit ihres Lebens in Babylon gewohnt. Joseph A. von 1952, Joseph aus Babylon 1967 und Joseph C. auf dem Stein werden daher als ein Mann gelesen. Keine Unterlage sagt es mit so vielen Worten, es bleibt also wahrscheinlich, und es wurde kein eigener Joseph A. zum Stammbaum hinzugefügt.\n",
    "disambiguator_de": "Großvater von Seb, geb. ca. 1922"
   },
   {
@@ -9752,6 +10045,16 @@
      ],
      "confidence": "probable",
      "placeId": "beech-street-yonkers"
+    },
+    {
+     "place": "Millburn, New Jersey",
+     "address": null,
+     "years": "1952",
+     "sourceIds": [
+      "obit-michael-belfiore-1952"
+     ],
+     "confidence": "probable",
+     "placeId": "millburn"
     }
    ],
    "occupations": [],
@@ -9788,7 +10091,7 @@
    ],
    "cardPlace": "Hollywood, FL",
    "summary": "One of the five Belfiore sisters. She married Joseph D'Onofrio and in 1972 lived in Hollywood, Florida.",
-   "story": "Mary is listed in her brother Sammy's obituaries as \"Mrs. Joseph (Mary) D'Onofrio of Hollywood, Fla.\" and \"Mrs. Mary D'Onofrio\".[^standard-star-obit][^dben-1972-02-17] Nothing else about her is documented here yet.\n\nUpdate, November 2026. Mary was born in San Bartolomeo in October 1889 and crossed on the Oregon at six, listed as Anna.[^census-1900][^oregon-1896-manifest] On 10 December 1911 she married Joseph (Giuseppe) D'Onofrio in New Rochelle.[^marriage-index-1911] The D'Onofrio family remembers that the couple settled in Millburn, New Jersey, and raised six children: Leonard, Angelina, Frank, Donald, Raymond and Dolores.[^donofrio-post-2010] Two of their sons' Social Security records name their mother as Mary Belfore or Belfiore.[^ssdi-numident-family]\n\nThe censuses fill in the family's homes. Their two eldest, Leonard and Angelina, were born in New Jersey, which fits the D'Onofrio family's memory of New Jersey; by 1920 the family was in Yonkers, where they stayed through 1940, owning their home by 1930.[^census-1920-donofrio][^census-1930-donofrio][^census-1940-donofrio] The family's memory of Millburn is kept here too: the censuses have not yet found them there, but it may belong to the New Jersey years or to later life.[^donofrio-post-2010] In 1910, just before her marriage, Mary seems to appear at home as \"Mattie, daughter, eighteen, born in Italy, came in 1896\"; with Michael and Phyl living elsewhere, that makes exactly the nine children her mother reported.[^census-1910]\n\nUpdate, November 2026: Mary's homes. In 1920 Mary and Joseph rented at 23 Lockwood Avenue, Yonkers; by 1930 they owned 91 Buckingham Road; and in 1940 they rented on Beech Street.[^census-1920-donofrio][^census-1930-donofrio][^census-1940-donofrio]\n\nUpdate, November 2026: the Westchester County Archives index also lists her wedding, as Maria Belfiore and Giuseppe D'Onofrio, under one certificate number in 1911.[^westchester-marriage-index] And it lists a naturalization petition of 1943 by Mary D'Onofrio, with her maiden name Belfiore beside it.[^westchester-naturalization-index] That is a telling detail. As a child she had most likely become an American through her father's naturalization in 1899, but under the law of 1907 an American woman who married a foreign citizen lost her own citizenship. Joseph did not file his first papers until 1922, so Mary, who had lived in America since the age of six, had to apply in her own name. The petition itself, not yet seen, should give her birth date and place and her arrival in 1896.\n\nUpdate, 27 November 2026. The Holy Sepulchre Cemetery office names Mary D'Onofrio as the owner of Section E-South, Ranges X and W, Plot 1, where Michael and Frances Belfiore were interred. A Mary D'Onofrio was interred in that plot on 27 June 1972, and a Joseph D'Onofrio on 22 December 1945. Those names and the ownership fit this Mary, Michael's sister, and her husband Joseph. The identifications are deductions from the names, the plot ownership, and the family already on this site.[^holy-sepulchre-office-2026-11-27]\n",
+   "story": "Mary is listed in her brother Sammy's obituaries as \"Mrs. Joseph (Mary) D'Onofrio of Hollywood, Fla.\" and \"Mrs. Mary D'Onofrio\".[^standard-star-obit][^dben-1972-02-17] Nothing else about her is documented here yet.\n\nUpdate, November 2026. Mary was born in San Bartolomeo in October 1889 and crossed on the Oregon at six, listed as Anna.[^census-1900][^oregon-1896-manifest] On 10 December 1911 she married Joseph (Giuseppe) D'Onofrio in New Rochelle.[^marriage-index-1911] The D'Onofrio family remembers that the couple settled in Millburn, New Jersey, and raised six children: Leonard, Angelina, Frank, Donald, Raymond and Dolores.[^donofrio-post-2010] Two of their sons' Social Security records name their mother as Mary Belfore or Belfiore.[^ssdi-numident-family]\n\nThe censuses fill in the family's homes. Their two eldest, Leonard and Angelina, were born in New Jersey, which fits the D'Onofrio family's memory of New Jersey; by 1920 the family was in Yonkers, where they stayed through 1940, owning their home by 1930.[^census-1920-donofrio][^census-1930-donofrio][^census-1940-donofrio] The family's memory of Millburn is kept here too: the censuses have not yet found them there, but it may belong to the New Jersey years or to later life.[^donofrio-post-2010] In 1910, just before her marriage, Mary seems to appear at home as \"Mattie, daughter, eighteen, born in Italy, came in 1896\"; with Michael and Phyl living elsewhere, that makes exactly the nine children her mother reported.[^census-1910]\n\nUpdate, November 2026: Mary's homes. In 1920 Mary and Joseph rented at 23 Lockwood Avenue, Yonkers; by 1930 they owned 91 Buckingham Road; and in 1940 they rented on Beech Street.[^census-1920-donofrio][^census-1930-donofrio][^census-1940-donofrio]\n\nUpdate, November 2026: the Westchester County Archives index also lists her wedding, as Maria Belfiore and Giuseppe D'Onofrio, under one certificate number in 1911.[^westchester-marriage-index] And it lists a naturalization petition of 1943 by Mary D'Onofrio, with her maiden name Belfiore beside it.[^westchester-naturalization-index] That is a telling detail. As a child she had most likely become an American through her father's naturalization in 1899, but under the law of 1907 an American woman who married a foreign citizen lost her own citizenship. Joseph did not file his first papers until 1922, so Mary, who had lived in America since the age of six, had to apply in her own name. The petition itself, not yet seen, should give her birth date and place and her arrival in 1896.\n\nUpdate, 27 November 2026. The Holy Sepulchre Cemetery office names Mary D'Onofrio as the owner of Section E-South, Ranges X and W, Plot 1, where Michael and Frances Belfiore were interred. A Mary D'Onofrio was interred in that plot on 27 June 1972, and a Joseph D'Onofrio on 22 December 1945. Those names and the ownership fit this Mary, Michael's sister, and her husband Joseph. The identifications are deductions from the names, the plot ownership, and the family already on this site.[^holy-sepulchre-office-2026-11-27]\n\nUpdate, 2 December 2026. Her brother Michael's obituary, printed about 17 January 1952, names her among his five sisters as Mrs. Mary D'Onofrio of Millburn, New Jersey.[^obit-michael-belfiore-1952] That is the first record that puts her in Millburn. Until now Millburn rested on a family account of her later years, and this places her there in 1952, twenty years before her death in Hollywood, Florida. She was a widow by then, since Joseph D'Onofrio was interred at Holy Sepulchre in December 1945.\n",
    "timeline": [
     {
      "date": "1972-02",
@@ -9849,6 +10152,18 @@
      "confidence": "probable",
      "event_de": "Reicht ihr eigenes Einbürgerungsgesuch in Westchester County als Mary (Belfiore) D'Onofrio ein.",
      "label_de": "1943"
+    },
+    {
+     "date": "1952-01",
+     "label": "January 1952",
+     "event": "Named as Mrs. Mary D'Onofrio of Millburn, New Jersey, among the survivors in her brother Michael's obituary.",
+     "sourceIds": [
+      "obit-michael-belfiore-1952"
+     ],
+     "kind": "life",
+     "confidence": "probable",
+     "event_de": "Im Nachruf ihres Bruders Michael als Mrs. Mary D'Onofrio aus Millburn, New Jersey, unter den Hinterbliebenen genannt.",
+     "label_de": "Januar 1952"
     }
    ],
    "facts": [
@@ -9987,7 +10302,7 @@
    "portrait": null,
    "isLiving": false,
    "summary_de": "Eine der fünf Schwestern Belfiore. Sie heiratete Joseph D'Onofrio und lebte 1972 in Hollywood, Florida.",
-   "story_de": "Mary ist in den Nachrufen auf ihren Bruder Sammy als „Mrs. Joseph (Mary) D'Onofrio of Hollywood, Fla.“ und „Mrs. Mary D'Onofrio“ geführt.[^standard-star-obit][^dben-1972-02-17] Sonst ist hier noch nichts über sie belegt.\n\nNachtrag, November 2026. Mary wurde im Oktober 1889 in San Bartolomeo geboren und setzte mit sechs auf der Oregon über, aufgeführt als Anna.[^census-1900][^oregon-1896-manifest] Am 10. Dezember 1911 heiratete sie Joseph (Giuseppe) D'Onofrio in New Rochelle.[^marriage-index-1911] Die Familie D'Onofrio erinnert sich, dass das Paar sich in Millburn, New Jersey, niederließ und sechs Kinder aufzog: Leonard, Angelina, Frank, Donald, Raymond und Dolores.[^donofrio-post-2010] Die Unterlagen der Social Security von zwei ihrer Söhne nennen ihre Mutter Mary Belfore oder Belfiore.[^ssdi-numident-family]\n\nDie Volkszählungen füllen die Wohnungen der Familie. Ihre beiden Ältesten, Leonard und Angelina, wurden in New Jersey geboren, was zur Erinnerung der Familie D'Onofrio an New Jersey passt; 1920 war die Familie in Yonkers, wo sie bis 1940 blieb, und 1930 besaß sie ihr Haus.[^census-1920-donofrio][^census-1930-donofrio][^census-1940-donofrio] Die Erinnerung der Familie an Millburn wird hier ebenfalls bewahrt: die Volkszählungen haben sie dort noch nicht gefunden, aber sie kann zu den Jahren in New Jersey oder zum späteren Leben gehören.[^donofrio-post-2010] 1910, kurz vor ihrer Heirat, scheint Mary zu Hause als „Mattie, daughter, eighteen, born in Italy, came in 1896“ (Mattie, Tochter, achtzehn, geboren in Italien, kam 1896) zu erscheinen; mit Michael und Phyl, die anderswo lebten, macht das genau die neun Kinder, die ihre Mutter angab.[^census-1910]\n\nNachtrag, November 2026: Marys Wohnungen. 1920 mieteten Mary und Joseph in der 23 Lockwood Avenue, Yonkers; 1930 besaßen sie die 91 Buckingham Road; und 1940 mieteten sie in der Beech Street.[^census-1920-donofrio][^census-1930-donofrio][^census-1940-donofrio]\n\nNachtrag, November 2026: der Index der Westchester County Archives führt auch ihre Hochzeit, als Maria Belfiore und Giuseppe D'Onofrio, unter einer Urkundennummer im Jahr 1911.[^westchester-marriage-index] Und er führt ein Einbürgerungsgesuch von 1943 von Mary D'Onofrio, mit ihrem Mädchennamen Belfiore daneben.[^westchester-naturalization-index] Das ist ein aufschlussreiches Detail. Als Kind war sie sehr wahrscheinlich durch die Einbürgerung ihres Vaters 1899 Amerikanerin geworden, aber nach dem Gesetz von 1907 verlor eine amerikanische Frau, die einen ausländischen Staatsbürger heiratete, ihre eigene Staatsbürgerschaft. Joseph reichte seine ersten Papiere erst 1922 ein, sodass Mary, die seit dem sechsten Lebensjahr in America lebte, in ihrem eigenen Namen beantragen musste. Das Gesuch selbst, noch nicht gesehen, sollte ihr Geburtsdatum und den Geburtsort und ihre Ankunft 1896 angeben.\n\nAktualisierung, 27. November 2026. Das Büro des Holy Sepulchre Cemetery nennt Mary D'Onofrio als Eigentümerin von Section E-South, Ranges X and W, Plot 1, wo Michael und Frances Belfiore beigesetzt wurden. Eine Mary D'Onofrio wurde in diesem Grabfeld am 27. Juni 1972 beigesetzt, und ein Joseph D'Onofrio am 22. Dezember 1945. Diese Namen und der Besitz passen zu dieser Mary, Michaels Schwester, und ihrem Mann Joseph. Die Identifizierungen sind Folgerungen aus den Namen, dem Grabfeldbesitz und der Familie, die auf dieser Seite schon steht.[^holy-sepulchre-office-2026-11-27]\n",
+   "story_de": "Mary ist in den Nachrufen auf ihren Bruder Sammy als „Mrs. Joseph (Mary) D'Onofrio of Hollywood, Fla.“ und „Mrs. Mary D'Onofrio“ geführt.[^standard-star-obit][^dben-1972-02-17] Sonst ist hier noch nichts über sie belegt.\n\nNachtrag, November 2026. Mary wurde im Oktober 1889 in San Bartolomeo geboren und setzte mit sechs auf der Oregon über, aufgeführt als Anna.[^census-1900][^oregon-1896-manifest] Am 10. Dezember 1911 heiratete sie Joseph (Giuseppe) D'Onofrio in New Rochelle.[^marriage-index-1911] Die Familie D'Onofrio erinnert sich, dass das Paar sich in Millburn, New Jersey, niederließ und sechs Kinder aufzog: Leonard, Angelina, Frank, Donald, Raymond und Dolores.[^donofrio-post-2010] Die Unterlagen der Social Security von zwei ihrer Söhne nennen ihre Mutter Mary Belfore oder Belfiore.[^ssdi-numident-family]\n\nDie Volkszählungen füllen die Wohnungen der Familie. Ihre beiden Ältesten, Leonard und Angelina, wurden in New Jersey geboren, was zur Erinnerung der Familie D'Onofrio an New Jersey passt; 1920 war die Familie in Yonkers, wo sie bis 1940 blieb, und 1930 besaß sie ihr Haus.[^census-1920-donofrio][^census-1930-donofrio][^census-1940-donofrio] Die Erinnerung der Familie an Millburn wird hier ebenfalls bewahrt: die Volkszählungen haben sie dort noch nicht gefunden, aber sie kann zu den Jahren in New Jersey oder zum späteren Leben gehören.[^donofrio-post-2010] 1910, kurz vor ihrer Heirat, scheint Mary zu Hause als „Mattie, daughter, eighteen, born in Italy, came in 1896“ (Mattie, Tochter, achtzehn, geboren in Italien, kam 1896) zu erscheinen; mit Michael und Phyl, die anderswo lebten, macht das genau die neun Kinder, die ihre Mutter angab.[^census-1910]\n\nNachtrag, November 2026: Marys Wohnungen. 1920 mieteten Mary und Joseph in der 23 Lockwood Avenue, Yonkers; 1930 besaßen sie die 91 Buckingham Road; und 1940 mieteten sie in der Beech Street.[^census-1920-donofrio][^census-1930-donofrio][^census-1940-donofrio]\n\nNachtrag, November 2026: der Index der Westchester County Archives führt auch ihre Hochzeit, als Maria Belfiore und Giuseppe D'Onofrio, unter einer Urkundennummer im Jahr 1911.[^westchester-marriage-index] Und er führt ein Einbürgerungsgesuch von 1943 von Mary D'Onofrio, mit ihrem Mädchennamen Belfiore daneben.[^westchester-naturalization-index] Das ist ein aufschlussreiches Detail. Als Kind war sie sehr wahrscheinlich durch die Einbürgerung ihres Vaters 1899 Amerikanerin geworden, aber nach dem Gesetz von 1907 verlor eine amerikanische Frau, die einen ausländischen Staatsbürger heiratete, ihre eigene Staatsbürgerschaft. Joseph reichte seine ersten Papiere erst 1922 ein, sodass Mary, die seit dem sechsten Lebensjahr in America lebte, in ihrem eigenen Namen beantragen musste. Das Gesuch selbst, noch nicht gesehen, sollte ihr Geburtsdatum und den Geburtsort und ihre Ankunft 1896 angeben.\n\nAktualisierung, 27. November 2026. Das Büro des Holy Sepulchre Cemetery nennt Mary D'Onofrio als Eigentümerin von Section E-South, Ranges X and W, Plot 1, wo Michael und Frances Belfiore beigesetzt wurden. Eine Mary D'Onofrio wurde in diesem Grabfeld am 27. Juni 1972 beigesetzt, und ein Joseph D'Onofrio am 22. Dezember 1945. Diese Namen und der Besitz passen zu dieser Mary, Michaels Schwester, und ihrem Mann Joseph. Die Identifizierungen sind Folgerungen aus den Namen, dem Grabfeldbesitz und der Familie, die auf dieser Seite schon steht.[^holy-sepulchre-office-2026-11-27]\n\nNachtrag, 2. Dezember 2026. Der Nachruf auf ihren Bruder Michael, gedruckt etwa am 17. Januar 1952, nennt sie unter seinen fünf Schwestern als Mrs. Mary D'Onofrio aus Millburn, New Jersey.[^obit-michael-belfiore-1952] Das ist die erste Unterlage, die sie in Millburn verortet. Bisher beruhte Millburn auf einer Familienauskunft über ihre späteren Jahre; dies setzt sie 1952 dorthin, zwanzig Jahre vor ihrem Tod in Hollywood, Florida. Sie war damals bereits Witwe, denn Joseph D'Onofrio wurde im Dezember 1945 in Holy Sepulchre beigesetzt.\n",
    "disambiguator_de": "Schwester; Hollywood, Florida"
   },
   {
