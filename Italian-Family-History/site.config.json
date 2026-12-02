@@ -40,12 +40,12 @@
   "home": "index.html",
   "tree": {
    "file": "tree-canvas.html",
-   "title": "Interactive Family Tree: Belfiore & Circelli",
-   "title_de": "Interaktiver Stammbaum: Belfiore & Circelli",
+   "title": "Family Tree Canvas: Belfiore & Circelli",
+   "title_de": "Stammbaum-Leinwand: Belfiore & Circelli",
    "description": "An interactive family tree of the Belfiore and Circelli families, from San Bartolomeo in Galdo to New Rochelle and beyond, with sourced profiles for every person.",
    "description_de": "Ein interaktiver Stammbaum der Familien Belfiore und Circelli, von San Bartolomeo in Galdo nach New Rochelle und weiter, mit belegten Lebensläufen für jede Person.",
-   "heading": "The Family Canvas",
-   "heading_de": "Die Familientafel",
+   "heading": "Family Tree Canvas",
+   "heading_de": "Stammbaum-Leinwand",
    "stylesheets": [
     "styles.css"
    ]
@@ -76,14 +76,12 @@
    "label_de": "Startseite"
   },
   {
-   "href": "family-tree.html",
-   "label": "Family Tree",
-   "label_de": "Stammbaum"
+   "comment": "Family Tree (family-tree.html) is hidden for now. The file stays in the repository; the engine does not publish it. Set tree.showClassic to true and restore this link to bring it back: <a href=\"family-tree.html\">Family Tree</a>"
   },
   {
    "href": "tree-canvas.html",
-   "label": "Interactive Canvas",
-   "label_de": "Interaktive Tafel"
+   "label": "Family Tree Canvas",
+   "label_de": "Stammbaum-Leinwand"
   },
   {
    "href": "map.html",
@@ -195,8 +193,8 @@
   },
   "cardPhotos": "best",
   "coupleBlocks": "auto",
-  "noscript": "The <a href=\"family-tree.html\">list view of the family tree</a> works without it.",
-  "noscript_de": "Die <a href=\"family-tree.html\">Listenansicht des Stammbaums</a> funktioniert auch ohne.",
+  "noscript": "The <a href=\"research.html\">research page</a> works without it.",
+  "noscript_de": "Die <a href=\"research.html\">Forschungsseite</a> funktioniert auch ohne.",
   "rootPersonId": "seb-belfiore",
   "generations": [
    {
