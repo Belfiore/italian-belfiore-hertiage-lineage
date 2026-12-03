@@ -91,12 +91,32 @@
   {
    "href": "immigration.html",
    "label": "The Immigration",
-   "label_de": "Die Einwanderung"
+   "label_de": "Die Einwanderung",
+   "section": "stories",
+   "story": {
+    "from": "1890",
+    "to": "1930",
+    "places": [
+     "San Bartolomeo in Galdo",
+     "New Rochelle"
+    ],
+    "summary": "San Bartolomeo in Galdo lost more than half its people, most of them to America. Leonardo Belfiore crossed in 1890 on the Hindoustan, Maria Circelli followed in 1896 with three children, and the family made its home in New Rochelle."
+   }
   },
   {
    "href": "golfing-brothers.html",
    "label": "The Golfing Brothers",
-   "label_de": "Die Golfbrüder"
+   "label_de": "Die Golfbrüder",
+   "section": "stories",
+   "story": {
+    "from": "1918",
+    "to": "1972",
+    "places": [
+     "New Rochelle",
+     "Grosse Pointe Farms"
+    ],
+    "summary": "Three of the four sons of Leonardantonio and Maria Belfiore became professional golfers. A family photograph puts Joe and Sammy beside Babe Ruth and Lou Gehrig, and the records follow them from Wykagyl to the Country Club of Detroit."
+   }
   },
   {
    "href": "research.html",
@@ -537,5 +557,8 @@
   ],
   "noscript": "The same places are told in <a href=\"immigration.html\">The Immigration</a>, <a href=\"golfing-brothers.html\">The Golfing Brothers</a> and <a href=\"research.html\">Research &amp; Records</a>.",
   "noscript_de": "Dieselben Orte werden erzählt in <a href=\"immigration.html\">Die Einwanderung</a>, <a href=\"golfing-brothers.html\">Die Golfbrüder</a> und <a href=\"research.html\">Forschung und Quellen</a>."
+ },
+ "media": {
+  "viewer": true
  }
 }
