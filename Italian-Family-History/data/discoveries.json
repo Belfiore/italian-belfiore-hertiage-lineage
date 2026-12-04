@@ -1311,6 +1311,270 @@
    },
    "confidence": "probable",
    "headline_de": "Edward Belfiore lebte 1952 in Washington, D.C., und 1967 in Las Vegas, Nevada, wie die Nachrufe auf seine Eltern zeigen."
+  },
+  {
+   "id": "b1204-antonio-1938-obituaries",
+   "covers": [
+    "death:leonardantonio-belfiore",
+    "fact:leonardantonio-belfiore:obituary-1938"
+   ],
+   "personIds": [
+    "leonardantonio-belfiore"
+   ],
+   "placeIds": [
+    "new-rochelle",
+    "55-potter-avenue"
+   ],
+   "found": "2026-12-04",
+   "findType": "record",
+   "headline": "The Standard-Star of 12 July 1938 printed Antonio's obituary: he died in New Rochelle Hospital on 11 July, aged 76, and his wife was \"the former Marie Circelli\", which confirms that the 1938 death is Leonardantonio's.",
+   "headline_de": "Die Standard-Star vom 12. Juli 1938 druckte Antonios Nachruf: Er starb am 11. Juli im New Rochelle Hospital, 76 Jahre alt, und seine Frau war „the former Marie Circelli“, was bestätigt, dass der Tod von 1938 Leonardantonios ist.",
+   "foundBy": "Stuart - Italian",
+   "source": {
+    "text": "The Standard-Star (New Rochelle), 11 and 12 July 1938, page 2, and The Hartford Daily Courant, 13 July 1938, page 4",
+    "text_de": "The Standard-Star (New Rochelle), 11. und 12. Juli 1938, Seite 2, und The Hartford Daily Courant, 13. Juli 1938, Seite 4"
+   },
+   "confidence": "confirmed",
+   "image": "images/standard-star-1938-07-12-anthony-belfiore-obit.jpg",
+   "changeNote": "His death on the site changes from \"1938?\" to 11 July 1938. The Hartford Courant says the burial was on Thursday 14 July, the interment date in the Holy Sepulchre books.",
+   "changeNote_de": "Sein Tod auf der Website ändert sich von „1938?“ auf den 11. Juli 1938. Die Hartford Courant sagt, die Bestattung sei am Donnerstag, dem 14. Juli, gewesen, dem Beisetzungsdatum in den Büchern von Holy Sepulchre.",
+   "imageAlt": "Newspaper column: obituary of Anthony Belfiore, The Standard-Star, 12 July 1938",
+   "imageAlt_de": "Zeitungsspalte: Nachruf auf Anthony Belfiore, The Standard-Star, 12. Juli 1938"
+  },
+  {
+   "id": "b1204-antonio-parents-birth-1938",
+   "covers": [
+    "fact:leonardantonio-belfiore:parents-named-in-1938"
+   ],
+   "personIds": [
+    "leonardantonio-belfiore"
+   ],
+   "placeIds": [],
+   "found": "2026-12-04",
+   "findType": "record",
+   "headline": "Antonio's 1938 obituary calls him \"the son of the late Anthony and Caroline Belfiore\", born 23 July 1862 in San Bartolomeo in Galdo, while his 1884 marriage act says his parents were unknown.",
+   "headline_de": "Antonios Nachruf von 1938 nennt ihn „the son of the late Anthony and Caroline Belfiore“, geboren am 23. Juli 1862 in San Bartolomeo in Galdo, während sein Heiratsakt von 1884 sagt, seine Eltern seien unbekannt.",
+   "foundBy": "Stuart - Italian",
+   "source": {
+    "text": "Obituary of Anthony Belfiore, The Standard-Star (New Rochelle), 12 July 1938, page 2",
+    "text_de": "Nachruf auf Anthony Belfiore, The Standard-Star (New Rochelle), 12. Juli 1938, Seite 2"
+   },
+   "confidence": "unverified",
+   "changeNote": "Both readings are kept. The obituary is a family account written 76 years later.",
+   "changeNote_de": "Beide Lesarten bleiben stehen. Der Nachruf ist ein Familienbericht, 76 Jahre später geschrieben."
+  },
+  {
+   "id": "b1204-maria-1937-obituary",
+   "covers": [
+    "fact:maria-donata-circelli:obituary-1937"
+   ],
+   "personIds": [
+    "maria-donata-circelli"
+   ],
+   "placeIds": [
+    "55-potter-avenue"
+   ],
+   "found": "2026-12-04",
+   "findType": "record",
+   "headline": "Maria's obituary in The Standard-Star of 27 September 1937 confirms that she died on 26 September 1937 and was born on 25 September 1863.",
+   "headline_de": "Marias Nachruf in der Standard-Star vom 27. September 1937 bestätigt, dass sie am 26. September 1937 starb und am 25. September 1863 geboren wurde.",
+   "foundBy": "Stuart - Italian",
+   "source": {
+    "text": "The Standard-Star (New Rochelle), 27 and 29 September 1937, page 2",
+    "text_de": "The Standard-Star (New Rochelle), 27. und 29. September 1937, Seite 2"
+   },
+   "confidence": "confirmed",
+   "image": "images/standard-star-1937-09-27-marie-d-belfiore-obit.jpg",
+   "imageAlt": "Newspaper column: obituary of Mrs. Marie D. Belfiore, The Standard-Star, 27 September 1937",
+   "imageAlt_de": "Zeitungsspalte: Nachruf auf Mrs. Marie D. Belfiore, The Standard-Star, 27. September 1937"
+  },
+  {
+   "id": "b1204-michael-death-notice-1952",
+   "covers": [
+    "fact:michael-belfiore:death-notice-january-1952"
+   ],
+   "personIds": [
+    "michael-belfiore"
+   ],
+   "placeIds": [],
+   "found": "2026-12-04",
+   "findType": "record",
+   "headline": "The Deaths column of The Standard-Star, on 17 and 18 January 1952, gave Michael's funeral: reposing at the Geo. T. Davis Memorial, Requiem Mass at Holy Family Church, 10 A. M. Saturday.",
+   "headline_de": "Die Spalte Deaths der Standard-Star nannte am 17. und 18. Januar 1952 Michaels Begräbnis: aufgebahrt im Geo. T. Davis Memorial, Requiem in der Holy Family Church, 10 Uhr am Samstag.",
+   "foundBy": "Stuart - Italian",
+   "source": {
+    "text": "The Standard-Star (New Rochelle), 17 and 18 January 1952, page 2",
+    "text_de": "The Standard-Star (New Rochelle), 17. und 18. Januar 1952, Seite 2"
+   },
+   "confidence": "probable"
+  },
+  {
+   "id": "b1204-census-1905-garden-street",
+   "covers": [
+    "residence:leonardantonio-belfiore:new-rochelle:1905",
+    "residence:maria-donata-circelli:new-rochelle:1905",
+    "residence:michael-belfiore:new-rochelle:1905",
+    "residence:frank-belfore:new-rochelle:1905",
+    "residence:sammy-belfore:new-rochelle:1905",
+    "residence:rose-belfiore:new-rochelle:1905",
+    "residence:phyl-paternostro:new-rochelle:1905",
+    "residence:mary-donofrio:new-rochelle:1905"
+   ],
+   "personIds": [
+    "leonardantonio-belfiore",
+    "maria-donata-circelli"
+   ],
+   "placeIds": [],
+   "found": "2026-12-04",
+   "findType": "correction",
+   "headline": "The 1905 census puts the family at house 62 on Garden Street, not Cottage Place, and the two youngest children, Lena and Joseph, are on the page itself.",
+   "headline_de": "Die Volkszählung von 1905 setzt die Familie in Haus 62 in der Garden Street, nicht Cottage Place, und die beiden jüngsten Kinder, Lena und Joseph, stehen auf der Seite selbst.",
+   "foundBy": "Stuart - Italian",
+   "source": {
+    "text": "1905 New York State census, New Rochelle Ward 3, ED 1, pages 2 and 3",
+    "text_de": "Volkszählung des Staates New York 1905, New Rochelle Ward 3, ED 1, Seiten 2 und 3"
+   },
+   "confidence": "confirmed"
+  },
+  {
+   "id": "b1204-joe-1963-obituaries",
+   "covers": [
+    "fact:joe-belfore:death-and-funeral-1963",
+    "death:joe-belfore"
+   ],
+   "personIds": [
+    "joe-belfore"
+   ],
+   "placeIds": [
+    "grosse-pointe"
+   ],
+   "found": "2026-12-04",
+   "findType": "record",
+   "headline": "Two obituaries show that Joe Belfore died on Monday 21 October 1963 at his home in Grosse Pointe; the Detroit Free Press gives his age as 59, which fits his birth in 1904.",
+   "headline_de": "Zwei Nachrufe zeigen, dass Joe Belfore am Montag, dem 21. Oktober 1963, in seinem Haus in Grosse Pointe starb; die Detroit Free Press gibt sein Alter mit 59 an, was zu seiner Geburt 1904 passt.",
+   "foundBy": "Stuart - Italian",
+   "source": {
+    "text": "Detroit Free Press and The Standard-Star (New Rochelle), 23 October 1963",
+    "text_de": "Detroit Free Press und The Standard-Star (New Rochelle), 23. Oktober 1963"
+   },
+   "confidence": "probable",
+   "changeNote": "His death on the site changes from \"Oct 1963\" to 21 October 1963. Neither page is shown, because both name living family members.",
+   "changeNote_de": "Sein Tod auf der Website ändert sich von „Oct 1963“ auf den 21. Oktober 1963. Keine der beiden Seiten wird gezeigt, weil beide lebende Familienmitglieder nennen."
+  },
+  {
+   "id": "b1204-joe-1934-michigan-open",
+   "covers": [
+    "fact:joe-belfore:michigan-open-1934"
+   ],
+   "personIds": [
+    "joe-belfore"
+   ],
+   "placeIds": [
+    "saginaw-country-club"
+   ],
+   "found": "2026-12-04",
+   "findType": "record",
+   "headline": "The Detroit Free Press of 11 July 1934 gives the scores of the Michigan Open: Jake Fassezke 283, Joe Belfore second with 284, and says it was the second time Joe missed the title by a stroke.",
+   "headline_de": "Die Detroit Free Press vom 11. Juli 1934 nennt die Ergebnisse der Michigan Open: Jake Fassezke 283, Joe Belfore Zweiter mit 284, und sagt, es sei das zweite Mal gewesen, dass Joe den Titel um einen Schlag verfehlte.",
+   "foundBy": "Stuart - Italian",
+   "source": {
+    "text": "\"Jake Fassezke Beats Belfore by Stroke to Win State Open\", Detroit Free Press, 11 July 1934, page 15",
+    "text_de": "„Jake Fassezke Beats Belfore by Stroke to Win State Open“, Detroit Free Press, 11. Juli 1934, Seite 15"
+   },
+   "confidence": "probable"
+  },
+  {
+   "id": "b1204-dorothy-h-death-indexes",
+   "covers": [
+    "fact:dorothy-hennessey-belfiore:death-records-2008"
+   ],
+   "personIds": [
+    "dorothy-hennessey-belfiore"
+   ],
+   "placeIds": [
+    "princeton"
+   ],
+   "found": "2026-12-04",
+   "findType": "record",
+   "headline": "The New Jersey death index and the Social Security Death Index both list a Dorothy H. Belfiore born 20 February 1922 and died 5 January 2008, which fits Dorothy Hennessey Belfiore, Seb's grandmother.",
+   "headline_de": "Der Sterbeindex von New Jersey und der Sterbeindex der Social Security führen beide eine Dorothy H. Belfiore, geboren am 20. Februar 1922 und gestorben am 5. Januar 2008, was zu Dorothy Hennessey Belfiore, Sebs Großmutter, passt.",
+   "foundBy": "Stuart - Italian",
+   "source": {
+    "text": "New Jersey Death Index (Ancestry collection 61260) and U.S. Social Security Death Index (Ancestry collection 3693)",
+    "text_de": "Sterbeindex von New Jersey (Ancestry-Sammlung 61260) und Sterbeindex der Social Security (Ancestry-Sammlung 3693)"
+   },
+   "confidence": "probable",
+   "changeNote": "The New Jersey index gives her birthplace as New Rochelle, while the New York City birth index gives Manhattan. Both readings are kept.",
+   "changeNote_de": "Der Index von New Jersey nennt als Geburtsort New Rochelle, der Geburtsindex von New York City dagegen Manhattan. Beide Lesarten bleiben stehen."
+  },
+  {
+   "id": "b1204-michael-clipping-identified",
+   "covers": [],
+   "personIds": [
+    "michael-belfiore"
+   ],
+   "placeIds": [],
+   "found": "2026-12-04",
+   "findType": "record",
+   "headline": "The clipping of Michael's 1952 obituary is from The Standard-Star of New Rochelle, Thursday 17 January 1952, page 2: the full page prints the same notice in the same layout.",
+   "headline_de": "Der Ausschnitt von Michaels Nachruf von 1952 stammt aus der Standard-Star aus New Rochelle, Donnerstag, 17. Januar 1952, Seite 2: Die ganze Seite druckt denselben Nachruf im selben Satz.",
+   "foundBy": "Stuart - Italian",
+   "source": {
+    "text": "The Standard-Star (New Rochelle), 17 January 1952, page 2, Obituary News and Notes, compared with the clipping shared by Sebastian",
+    "text_de": "The Standard-Star (New Rochelle), 17. Januar 1952, Seite 2, Obituary News and Notes, verglichen mit dem von Sebastian weitergegebenen Ausschnitt"
+   },
+   "confidence": "confirmed",
+   "changeNote": "Paper and date, which the clipping does not show, are now known.",
+   "changeNote_de": "Zeitung und Datum, die der Ausschnitt nicht zeigt, sind nun bekannt."
+  },
+  {
+   "id": "b1204-transport-st-nazaire",
+   "covers": [
+    "fact:michael-belfiore:troop-transport-december-1918",
+    "event:michael-belfiore:dec-1918:1918-12-20"
+   ],
+   "personIds": [
+    "michael-belfiore"
+   ],
+   "placeIds": [],
+   "found": "2026-12-04",
+   "findType": "correction",
+   "headline": "The Army transport list itself shows that the Princess Matoika sailed from St Nazaire in France on 20 December 1918, with Michael K. Belfiore aboard and his father Toney of 42 Brook Street as his nearest relative, so the earlier \"Newport News\" was wrong.",
+   "headline_de": "Die Transportliste der Armee selbst zeigt, dass die Princess Matoika am 20. Dezember 1918 aus St. Nazaire in Frankreich auslief, mit Michael K. Belfiore an Bord und seinem Vater Toney aus der 42 Brook Street als nächstem Angehörigen; das frühere „Newport News“ war also falsch.",
+   "foundBy": "Stuart - Italian",
+   "source": {
+    "text": "U.S. Army Transport Service passenger list, Princess Matoika, 20 December 1918 (National Archives, RG 92)",
+    "text_de": "Passagierliste des U.S. Army Transport Service, Princess Matoika, 20. Dezember 1918 (National Archives, RG 92)"
+   },
+   "confidence": "confirmed",
+   "image": "images/army-transport-princess-matoika-1918.jpg",
+   "imageAlt": "Army transport passenger list of the Princess Matoika, December 1918, with the line for Michael K. Belfiore",
+   "imageAlt_de": "Passagierliste des Armeetransporters Princess Matoika, Dezember 1918, mit der Zeile für Michael K. Belfiore"
+  },
+  {
+   "id": "b1204-frances-1920-46-mechanic",
+   "covers": [
+    "fact:frances-towey:home-in-1920"
+   ],
+   "personIds": [
+    "frances-towey"
+   ],
+   "placeIds": [
+    "46-mechanic-street"
+   ],
+   "found": "2026-12-04",
+   "findType": "record",
+   "headline": "In January 1920 the Towey family lived at 46 Mechanic Street, New Rochelle, with Frances, 22, as a bookkeeper, the same address she and Michael had in 1952.",
+   "headline_de": "Im Januar 1920 lebte die Familie Towey in der 46 Mechanic Street, New Rochelle, mit Frances, 22, als Buchhalterin, dieselbe Adresse, die sie und Michael 1952 hatten.",
+   "foundBy": "Stuart - Italian",
+   "source": {
+    "text": "1920 U.S. census, New Rochelle Ward 2, ED 115, sheet 1A",
+    "text_de": "Volkszählung der USA 1920, New Rochelle Ward 2, ED 115, Blatt 1A"
+   },
+   "confidence": "probable",
+   "image": "images/census-1920-towey-mechanic-street.jpg",
+   "imageAlt": "1920 census page with the Towey household at 46 Mechanic Street, New Rochelle",
+   "imageAlt_de": "Volkszählungsseite von 1920 mit dem Haushalt Towey in der 46 Mechanic Street, New Rochelle"
   }
  ]
 }

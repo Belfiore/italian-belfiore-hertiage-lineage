@@ -684,13 +684,23 @@
   },
   {
    "id": "census-1905",
-   "title": "1905 New York State census, Westchester County, New Rochelle Ward 3, AD 1, ED 1, page 2, lines 43 to 50",
+   "title": "1905 New York State census, Westchester County, New Rochelle Ward 3, AD 1, ED 1, page 2, lines 43 to 50, and page 3, lines 1 to 4 (house 62)",
    "type": "census",
    "repository": "New York State census 1905, county clerk copies; Ancestry.com collection 7364, record 3992024, image 004296242_00127",
    "date": "1905-06-01",
-   "note": "Tony 40, Mary 39, Michele 20 (house painter), Philmenia 18, Mary 14, Frank 7, Samuel 6, Rose 5. Lena 4 and Joseph 1 are in the index only. Address: house 62; the street in the margin reads like Cottage Place (reading uncertain).",
+   "note": "Tony 43 (not 40), Mary 39, Michael 20 (house painter), Philomena 18, Mary 14, Frank 7, Samuel 6, Rosa 5, on page 2. Lena 4 and Joseph 1, with boarders Jacob Rome 16 and Patsy Baron 39, continue the household on page 3, lines 1 to 4, under house 62. Address: house 62, Garden Street (street column on page 3 beside lines 1 to 4). Re-read on the page image, December 2026.",
    "file": "images/census-1905-belfiore.jpg",
-   "note_de": "Tony 40, Mary 39, Michele 20 (Hausanstreicher), Philmenia 18, Mary 14, Frank 7, Samuel 6, Rose 5. Lena, 4, und Joseph, 1, stehen nur im Index. Adresse: Haus 62; die Straße am Rand liest sich wie Cottage Place (Lesung unsicher)."
+   "note_de": "Tony 43 (nicht 40), Mary 39, Michael 20 (Hausanstreicher), Philomena 18, Mary 14, Frank 7, Samuel 6, Rosa 5, auf Seite 2. Lena 4 und Joseph 1, mit den Untermietern Jacob Rome 16 und Patsy Baron 39, setzen den Haushalt auf Seite 3, Zeilen 1 bis 4, unter Haus 62 fort. Adresse: Haus 62, Garden Street (Straßenspalte auf Seite 3 neben den Zeilen 1 bis 4). Auf dem Seitenbild neu gelesen, Dezember 2026.",
+   "earlierNote": "Tony 40, Mary 39, Michele 20 (house painter), Philmenia 18, Mary 14, Frank 7, Samuel 6, Rose 5. Lena 4 and Joseph 1 are in the index only. Address: house 62; the street in the margin reads like Cottage Place (reading uncertain)."
+  },
+  {
+   "id": "census-1905-page-3",
+   "title": "1905 New York State census, Westchester County, New Rochelle Ward 3, AD 1, ED 1, page 3, lines 1 to 4 (house 62, Garden Street, continued)",
+   "type": "census",
+   "repository": "New York State census 1905, county clerk copies; Ancestry.com collection 7364, image 004296242_00128 (the page after the Belfiore entry)",
+   "date": "1905-06-01",
+   "note": "The household of house 62 continues at the top of page 3: Lena 4 and Joseph 1, then two boarders, Jacob Rome 16 and Patsy Baron 39. The street column beside these lines reads Garden St. Cottage Place, the earlier reading, is written beside later dwellings lower on this page. Read on the page image, December 2026.",
+   "note_de": "Der Haushalt von Haus 62 setzt sich oben auf Seite 3 fort: Lena 4 und Joseph 1, dann zwei Untermieter, Jacob Rome 16 und Patsy Baron 39. Die Straßenspalte neben diesen Zeilen lautet Garden St. Cottage Place, die frühere Lesung, steht weiter unten auf dieser Seite neben späteren Haushalten. Auf dem Seitenbild gelesen, Dezember 2026."
   },
   {
    "id": "census-1915",
@@ -1779,8 +1789,8 @@
    "repository": "Newspapers.com clipping 12822765",
    "date": "1934-07-11",
    "url": "https://www.newspapers.com/article/detroit-free-press-jake-fassezke-beats-b/12822765/",
-   "note": "Headline seen; the article text has not been read.",
-   "note_de": "Schlagzeile gesehen; der Artikeltext wurde nicht gelesen."
+   "note": "Read on the page image, December 2026. Headline: \"Jake Fassezke Beats Belfore by Stroke to Win State Open\", by E. L. Warner Jr., Saginaw, July 10. Fassezke won the Michigan Open with 283; \"Joe Belfore, of Detroit Country Club, finished a stroke behind with 284\"; Leo Frazer third with 285. \"It was the second time he has missed the title by a stroke as he lost by that margin to Clarence Gamber in 1932.\"",
+   "note_de": "Auf dem Seitenbild gelesen, Dezember 2026. Überschrift: „Jake Fassezke Beats Belfore by Stroke to Win State Open“, von E. L. Warner Jr., Saginaw, 10. Juli. Fassezke gewann die Michigan Open mit 283; „Joe Belfore, of Detroit Country Club, finished a stroke behind with 284“; Leo Frazer Dritter mit 285. „It was the second time he has missed the title by a stroke as he lost by that margin to Clarence Gamber in 1932.“"
   },
   {
    "id": "paternostro-index-glastonbury",
@@ -2168,8 +2178,9 @@
    "repository": "Ancestry, 1920 United States Federal Census (collection 6061), record 58786446",
    "date": "1920-01",
    "url": "https://www.ancestry.com/search/collections/6061/",
-   "note": "Seen 27 November 2026. James, 50, head, born Ireland; Margaret M., 50, born Ireland; Frances (Fannie) A., 22, single, born New York, bookkeeper in a department store; James, 20; Mary H., 18; John J., 11. House number not captured.",
-   "note_de": "Gesehen am 27. November 2026. James, 50, Haushaltsvorstand, geboren in Irland; Margaret M., 50, geboren in Irland; Frances (Fannie) A., 22, ledig, geboren in New York, Buchhalterin in einem Kaufhaus; James, 20; Mary H., 18; John J., 11. Die Hausnummer wurde nicht erfasst."
+   "note": "James, 50, head, born Ireland imm. 1887; Margaret M., 50, born Ireland; Frances (Fannie) A., 22, single, born New York, bookkeeper in a department store; James, 20; Mary H., 18; John J., 11. House number 46; the street is written in the left margin: Mechanic Street (read on the page image, December 2026). Record 58786444.",
+   "note_de": "James, 50, Haushaltsvorstand, geboren in Irland, eingewandert 1887; Margaret M., 50, geboren in Irland; Frances (Fannie) A., 22, ledig, geboren in New York, Buchhalterin in einem Kaufhaus; James, 20; Mary H., 18; John J., 11. Hausnummer 46; die Straße steht am linken Rand: Mechanic Street (auf dem Seitenbild gelesen, Dezember 2026). Eintrag 58786444.",
+   "file": "images/census-1920-towey-mechanic-street.jpg"
   },
   {
    "id": "obit-index-john-j-towey-1987",
@@ -2288,12 +2299,14 @@
   },
   {
    "id": "army-transport-princess-matoika-1918",
-   "title": "U.S. Army WWI Transport Service passenger list (index): Michael K. Belfiore, Princess Matoika, 20 December 1918",
-   "type": "passenger list index",
-   "repository": "Fold3 index of NARA Army WWI Transport Service passenger lists",
+   "title": "U.S. Army Transport Service passenger list: Princess Matoika, port of embarkation St Nazaire, sailed 20 December 1918: Belfiore, Michael K.",
+   "type": "passenger list",
+   "repository": "National Archives (RG 92), Army Transport Service passenger lists, image 46920_162028006074_0142-00226, via Ancestry",
    "date": "1918-12-20",
-   "note": "Index-level only; the list image was not opened. The index names Belfiore, Michael K, on the Princess Matoika, departed 20 December 1918 from Newport News, with contact Belfiore, Toney, New Rochelle. Toney is very probably his father Antonio (Anthony). This is a lead for WWI service, not a read of the original list.",
-   "note_de": "Nur der Indexeintrag; das Bild der Liste wurde nicht geöffnet. Der Index nennt Belfiore, Michael K, auf der Princess Matoika, Abfahrt am 20. Dezember 1918 von Newport News, Kontakt Belfiore, Toney, New Rochelle. Toney ist sehr wahrscheinlich sein Vater Antonio (Anthony). Dies ist ein Hinweis auf den Dienst im Ersten Weltkrieg, keine Lesung der Originalliste."
+   "note": "List image read December 2026. Heading: \"Name of Ship Princess Matoika, Port of Embarkation St Nazaire, Date of Sailing 12/20/1918\". The line reads \"Belfiore, Michael K. 1111\", nearest relative \"Toney Belfiore\", address \"42 Brook St New Rochelle, N.Y.\", relationship \"Father\". The ship sailed from France, so this is a homeward voyage. An earlier Fold3 index line gave Newport News as the departure port, which the list contradicts. The list prints no arrival port.",
+   "note_de": "Bild der Liste gelesen im Dezember 2026. Kopfzeile: „Name of Ship Princess Matoika, Port of Embarkation St Nazaire, Date of Sailing 12/20/1918“. Die Zeile lautet „Belfiore, Michael K. 1111“, nächster Angehöriger „Toney Belfiore“, Adresse „42 Brook St New Rochelle, N.Y.“, Verwandtschaft „Father“. Das Schiff lief aus Frankreich aus; es ist also eine Heimreise. Eine frühere Fold3-Indexzeile nannte Newport News als Abfahrtshafen, was die Liste widerlegt. Die Liste nennt keinen Ankunftshafen.",
+   "file": "images/army-transport-princess-matoika-1918.jpg",
+   "earlierNote": "Index-level only; the list image was not opened. The index names Belfiore, Michael K, on the Princess Matoika, departed 20 December 1918 from Newport News, with contact Belfiore, Toney, New Rochelle."
   },
   {
    "id": "photo-calverton-sign",
@@ -2338,13 +2351,13 @@
   },
   {
    "id": "obit-michael-belfiore-1952",
-   "title": "Obituary: 'Michael Belfiore', newspaper clipping, January 1952 (paper and date not shown)",
+   "title": "Obituary: 'Michael Belfiore', newspaper clipping, The Standard-Star (New Rochelle), 17 January 1952, page 2",
    "type": "newspaper",
-   "repository": "Clipping shared by Sebastian Belfiore. The newspaper is not named on the clipping; probably The Standard-Star of New Rochelle, but that is not confirmed",
-   "date": "1952-01",
+   "repository": "Clipping shared by Sebastian Belfiore. Identified in December 2026 as The Standard-Star of New Rochelle, Thursday 17 January 1952, page 2, from the full page on Newspapers.com (image 926241470)",
+   "date": "1952-01-17",
    "file": "images/michael-belfiore-obituary-1952.jpg",
-   "note": "The clipping prints no paper name or date. It says Michael died 'yesterday'; his death certificate gives 16 January 1952, so the notice was very probably printed on 17 January 1952 (a deduction). Read from the clipping image; the type is blurred, so some words are uncertain. Michael's notice is boxed on the image: the left column and the top of the right column. The rest of the right column is a different man's notice. Sebastian's own typed copy of the notice differs from the clipping in places (it guessed the birth day as 18, where the clipping reads 15, and it left some names unclear).",
-   "note_de": "Auf dem Ausschnitt stehen weder Zeitungsname noch Datum. Er sagt, Michael sei „yesterday“ (gestern) gestorben; seine Sterbeurkunde nennt den 16. Januar 1952, der Nachruf wurde also sehr wahrscheinlich am 17. Januar 1952 gedruckt (eine Folgerung). Vom Bild des Ausschnitts gelesen; der Druck ist unscharf, einzelne Wörter sind unsicher. Michaels Nachruf ist auf dem Bild umrahmt: die linke Spalte und der Anfang der rechten Spalte. Der Rest der rechten Spalte ist der Nachruf auf einen anderen Mann. Sebastians eigene Abschrift weicht an einigen Stellen vom Ausschnitt ab (sie vermutete als Geburtstag den 18., wo der Ausschnitt den 15. liest, und ließ einige Namen offen)."
+   "note": "The clipping itself prints no paper name or date. The full page of The Standard-Star for Thursday 17 January 1952, page 2, prints the same notice in the same layout, with the same continuation and the same notice below it, so the clipping is from that page. It says Michael died 'yesterday'; his death certificate gives 16 January 1952. Read from the clipping image; the type is blurred, so some words are uncertain. Michael's notice is boxed on the image: the left column and the top of the right column. The rest of the right column is a different man's notice.",
+   "note_de": "Der Ausschnitt selbst nennt weder Zeitung noch Datum. Die ganze Seite der Standard-Star vom Donnerstag, dem 17. Januar 1952, Seite 2, druckt denselben Nachruf im selben Satz, mit derselben Fortsetzung und derselben Notiz darunter; der Ausschnitt stammt also von dieser Seite. Er sagt, Michael sei „yesterday“ gestorben; seine Sterbeurkunde nennt den 16. Januar 1952. Vom Bild des Ausschnitts gelesen; der Druck ist unscharf, einzelne Wörter sind unsicher. Michaels Nachruf ist auf dem Bild umrahmt: die linke Spalte und der Anfang der rechten Spalte. Der Rest der rechten Spalte ist der Nachruf auf einen anderen Mann."
   },
   {
    "id": "obit-frances-belfiore-1967",
@@ -2366,6 +2379,120 @@
    "url": "https://www.findagrave.com/memorial/349375/joseph-c-belfiore",
    "note": "Read on 2 December 2026. The memorial was created by the US Veterans Affairs Office on 25 February 2000. It gives birth 1 December 1922, New Rochelle, and death 19 October 1994 (aged 71), Princeton, New Jersey; plot 66, 0, 3739; inscription ARM1, US NAVY, WORLD WAR II; parents Michael Belfiore and Frances Towey Belfiore; spouse Dorothy Eleanore Hennessy Belfiore (married 1946). The family links are added by Find a Grave contributors, so they are a lead, not a record. The headstone reads: JOSEPH C BELFIORE, ARM1, US NAVY, WORLD WAR II, DEC 1 1922, OCT 19 1994, with a cross at the top.",
    "note_de": "Gelesen am 2. Dezember 2026. Der Gedenkeintrag wurde am 25. Februar 2000 vom US Veterans Affairs Office angelegt. Er nennt die Geburt am 1. Dezember 1922 in New Rochelle und den Tod am 19. Oktober 1994 (71 Jahre alt) in Princeton, New Jersey; Grabstelle 66, 0, 3739; Inschrift ARM1, US NAVY, WORLD WAR II; Eltern Michael Belfiore und Frances Towey Belfiore; Ehefrau Dorothy Eleanore Hennessy Belfiore (verheiratet 1946). Die Familienverknüpfungen stammen von Mitwirkenden bei Find a Grave und sind daher ein Hinweis, keine Unterlage. Der Grabstein trägt: JOSEPH C BELFIORE, ARM1, US NAVY, WORLD WAR II, DEC 1 1922, OCT 19 1994, oben ein Kreuz."
+  },
+  {
+   "id": "standard-star-1937-09-27-marie-obit",
+   "title": "\"Marie D. Belfiore, Ill Year, Dies at 74\", The Standard-Star (New Rochelle), Monday 27 September 1937, page 2",
+   "type": "newspaper",
+   "repository": "Newspapers.com, The Standard-Star (New Rochelle, N.Y.), image 926628373",
+   "date": "1937-09-27",
+   "url": "https://www.newspapers.com/image/926628373/",
+   "file": "images/standard-star-1937-09-27-marie-d-belfiore-obit.jpg",
+   "note": "Read on the page image, December 2026. Of 55 Potter Avenue, a resident of New Rochelle for 45 years, died last night at her home after a year's illness, aged 74; born in Italy on Sept. 25, 1863; married Antonio Belfiore in that country at the age of 19; the couple became members of the Holy Name Church. Survivors: her husband; four sons and five daughters; 25 grandchildren and five great grandchildren. Requiem Mass Wednesday at 10 o'clock, Holy Name Church; interment in the family plot, Holy Sepulchre Cemetery. \"Last night\" in Monday's paper is Sunday 26 September 1937.",
+   "note_de": "Auf dem Seitenbild gelesen, Dezember 2026. Wohnhaft 55 Potter Avenue, seit 45 Jahren in New Rochelle, starb in der Nacht zuvor in ihrem Haus nach einjähriger Krankheit, 74 Jahre alt; geboren in Italien am 25. September 1863; heiratete Antonio Belfiore in jenem Land mit 19 Jahren; das Paar wurde Mitglied der Holy Name Church. Hinterbliebene: ihr Mann, vier Söhne und fünf Töchter, 25 Enkel und fünf Urenkel. Requiem am Mittwoch um 10 Uhr, Holy Name Church; Beisetzung im Familiengrabfeld auf dem Holy Sepulchre Cemetery. „Last night“ in der Montagszeitung ist Sonntag, der 26. September 1937."
+  },
+  {
+   "id": "standard-star-1937-09-29-funeral-notes",
+   "title": "\"Funeral Notes: Mary D. Belfiore\", The Standard-Star (New Rochelle), Wednesday 29 September 1937, page 2",
+   "type": "newspaper",
+   "repository": "Newspapers.com, The Standard-Star (New Rochelle, N.Y.), image 926628563",
+   "date": "1937-09-29",
+   "url": "https://www.newspapers.com/image/926628563/",
+   "file": "images/standard-star-1937-09-29-mary-d-belfiore-funeral-notes.jpg",
+   "note": "Read on the page image, December 2026. Requiem Mass at 10 o'clock this morning, Holy Name Church, for Mary D. Belfiore of 55 Potter Avenue, a resident 45 years, who died at her home Sunday night. Joseph Belfiore, her son, served as altar boy; six grandsons were pallbearers: Leonard, Donald and Anthony D'Onofrio of Yonkers, Dominic and Anthony Paternostro of Hartford, and Edward Belfiore of New Rochelle. Survivors: her husband Antonio; sons Michael and Frank (New Rochelle) and Samuel (Minnesota); daughters Rose, Carolyn and Mollie, Mrs. Angelo Paternostro (Hartford) and Mrs. Joseph D'Onofrio (Yonkers). Interment Holy Sepulchre Cemetery.",
+   "note_de": "Auf dem Seitenbild gelesen, Dezember 2026. Requiem um 10 Uhr an diesem Morgen, Holy Name Church, für Mary D. Belfiore, 55 Potter Avenue, seit 45 Jahren hier wohnhaft, die in der Sonntagnacht in ihrem Haus starb. Ihr Sohn Joseph diente als Messdiener; sechs Enkel trugen den Sarg: Leonard, Donald und Anthony D'Onofrio aus Yonkers, Dominic und Anthony Paternostro aus Hartford und Edward Belfiore aus New Rochelle. Hinterbliebene: ihr Mann Antonio; die Söhne Michael und Frank (New Rochelle) und Samuel (Minnesota); die Töchter Rose, Carolyn und Mollie, Mrs. Angelo Paternostro (Hartford) und Mrs. Joseph D'Onofrio (Yonkers). Beisetzung auf dem Holy Sepulchre Cemetery."
+  },
+  {
+   "id": "standard-star-1938-07-11-anthony-death-notice",
+   "title": "Death notice \"Anthony Belfiore\", The Standard-Star (New Rochelle), Monday 11 July 1938, page 2",
+   "type": "newspaper",
+   "repository": "Newspapers.com, The Standard-Star (New Rochelle, N.Y.), image 925245479",
+   "date": "1938-07-11",
+   "url": "https://www.newspapers.com/image/925245479/",
+   "file": "images/standard-star-1938-07-11-anthony-belfiore-death-notice.jpg",
+   "note": "Read on the page image, December 2026. \"Anthony Belfiore, of 55 Potter Avenue, died in New Rochelle Hospital early this afternoon. He was admitted to the hospital a month ago with a thrombosis condition. He was 76 years old.\"",
+   "note_de": "Auf dem Seitenbild gelesen, Dezember 2026. „Anthony Belfiore, of 55 Potter Avenue, died in New Rochelle Hospital early this afternoon. He was admitted to the hospital a month ago with a thrombosis condition. He was 76 years old.“"
+  },
+  {
+   "id": "standard-star-1938-07-12-anthony-obit",
+   "title": "Obituary \"Anthony Belfiore\", The Standard-Star (New Rochelle), Tuesday 12 July 1938, page 2",
+   "type": "newspaper",
+   "repository": "Newspapers.com, The Standard-Star (New Rochelle, N.Y.), image 925246027",
+   "date": "1938-07-12",
+   "url": "https://www.newspapers.com/image/925246027/",
+   "file": "images/standard-star-1938-07-12-anthony-belfiore-obit.jpg",
+   "note": "Read on the page image, December 2026. Of 55 Potter Avenue, a resident of the city for 48 years, died yesterday in New Rochelle Hospital, aged 76, ill since last August. \"The son of the late Anthony and Caroline Belfiore, he was born July 23, 1862 in San Bartolomeo in Galdo Province, Benevento, Italy. His wife, the former Marie Circelli, died last September.\" He is survived by nine children (eight are named). Member of Holy Name Church. The wife and children identify him as Leonardantonio.",
+   "note_de": "Auf dem Seitenbild gelesen, Dezember 2026. Wohnhaft 55 Potter Avenue, seit 48 Jahren in der Stadt, starb gestern im New Rochelle Hospital, 76 Jahre alt, seit dem August zuvor krank. „The son of the late Anthony and Caroline Belfiore, he was born July 23, 1862 in San Bartolomeo in Galdo Province, Benevento, Italy. His wife, the former Marie Circelli, died last September.“ Er hinterlässt neun Kinder (acht werden genannt). Mitglied der Holy Name Church. Frau und Kinder weisen ihn als Leonardantonio aus."
+  },
+  {
+   "id": "hartford-courant-1938-07-13-anthony-obit",
+   "title": "Death notice \"Anthony Belfiore\", The Hartford Daily Courant, Wednesday 13 July 1938, page 4",
+   "type": "newspaper",
+   "repository": "Newspapers.com, The Hartford Daily Courant, image 370198693",
+   "date": "1938-07-13",
+   "url": "https://www.newspapers.com/image/370198693/",
+   "note": "Read on the page image, December 2026. \"Anthony Belfiore of New Rochelle, N. Y., father of Mrs. Philomena Paternostro of [Hartford street address, left out here], died at the New Rochelle Hospital Monday. The funeral and burial will be in New Rochelle Thursday.\" Monday was 11 July and Thursday 14 July 1938, the interment date in the Holy Sepulchre books. The image is not shown on this site because it prints the daughter's street address.",
+   "note_de": "Auf dem Seitenbild gelesen, Dezember 2026. „Anthony Belfiore of New Rochelle, N. Y., father of Mrs. Philomena Paternostro of [Straßenadresse in Hartford, hier weggelassen], died at the New Rochelle Hospital Monday. The funeral and burial will be in New Rochelle Thursday.“ Montag war der 11. Juli und Donnerstag der 14. Juli 1938, das Beisetzungsdatum in den Büchern von Holy Sepulchre. Das Bild wird auf dieser Website nicht gezeigt, weil es die Straßenadresse der Tochter nennt."
+  },
+  {
+   "id": "standard-star-1952-01-17-michael-obit",
+   "title": "Obituary \"Michael Belfiore\", The Standard-Star (New Rochelle), Thursday 17 January 1952, page 2, Obituary News and Notes",
+   "type": "newspaper",
+   "repository": "Newspapers.com, The Standard-Star (New Rochelle, N.Y.), image 926241470",
+   "date": "1952-01-17",
+   "url": "https://www.newspapers.com/image/926241470/",
+   "note": "Read on the page image, December 2026. The page header reads \"THE STANDARD-STAR, NEW ROCHELLE, N. Y., THURSDAY, JANUARY 17, 1952\". It prints Michael's full obituary (painter, 46 Mechanic Street, died yesterday in New Rochelle Hospital after a long illness, sixty-eight; born in Italy Dec. 15, 1884, son of the late Anthony and Maria Circelli Belfiore) and, in the Deaths column, his death notice with the Requiem Mass at Holy Family Church at 10 A. M. Saturday. The clipping shared by Sebastian is a clipping of this page: the same boxed notice, the same continuation at the top of the next column, and the same notice below it.",
+   "note_de": "Auf dem Seitenbild gelesen, Dezember 2026. Die Kopfzeile der Seite lautet „THE STANDARD-STAR, NEW ROCHELLE, N. Y., THURSDAY, JANUARY 17, 1952“. Sie druckt Michaels vollständigen Nachruf (Maler, 46 Mechanic Street, starb gestern im New Rochelle Hospital nach langer Krankheit, achtundsechzig; geboren in Italien am 15. Dezember 1884, Sohn der verstorbenen Anthony und Maria Circelli Belfiore) und in der Spalte Deaths seine Todesanzeige mit dem Requiem in der Holy Family Church um 10 Uhr am Samstag. Der von Sebastian weitergegebene Ausschnitt ist ein Ausschnitt dieser Seite: derselbe umrahmte Nachruf, dieselbe Fortsetzung am Anfang der nächsten Spalte und dieselbe Notiz darunter."
+  },
+  {
+   "id": "standard-star-1952-01-18-michael-death-notice",
+   "title": "Death notice for Michael Belfiore, The Standard-Star (New Rochelle), Friday 18 January 1952, page 2, Deaths column",
+   "type": "newspaper",
+   "repository": "Newspapers.com, The Standard-Star (New Rochelle, N.Y.), image 926242077",
+   "date": "1952-01-18",
+   "url": "https://www.newspapers.com/image/926242077/",
+   "note": "Read on the page image, December 2026. Repeats the notice: \"BELFIORE, Michael, beloved husband of Frances Towey\", father of Mrs. Joseph Racine, Edward J. and Joseph A., brother of his sisters and brothers; 46 Mechanic Street; died Jan. 16, 1952; reposing at the Geo. T. Davis Memorial, 14 LeCount Place; Requiem Mass at Holy Family Church, 10 A. M. Saturday (19 January, his burial date).",
+   "note_de": "Auf dem Seitenbild gelesen, Dezember 2026. Wiederholt die Anzeige: „BELFIORE, Michael, beloved husband of Frances Towey“, Vater von Mrs. Joseph Racine, Edward J. und Joseph A., Bruder seiner Schwestern und Brüder; 46 Mechanic Street; gestorben am 16. Januar 1952; aufgebahrt im Geo. T. Davis Memorial, 14 LeCount Place; Requiem in der Holy Family Church, 10 Uhr am Samstag (19. Januar, sein Beisetzungstag)."
+  },
+  {
+   "id": "detroit-free-press-1963-10-23-joe-obit",
+   "title": "\"Cancer Claims Another Golf Pro: Funeral Rites Set for Belfore\", Detroit Free Press, Wednesday 23 October 1963, page 3-D",
+   "type": "newspaper",
+   "repository": "Newspapers.com, Detroit Free Press, image 98673444",
+   "date": "1963-10-23",
+   "url": "https://www.newspapers.com/image/98673444/",
+   "note": "Read on the page image, December 2026. Joe Belfore, 59, longtime golf professional at the Country Club of Detroit, died late Monday (21 October) of cancer; funeral 10 a.m. Friday at St. Paul's Catholic church, Grosse Pointe. Took over at the Country Club in 1933 after two years as assistant to Fred Rigden; born in New Rochelle. Former state PGA champion, former president of the Michigan PGA section, club professional of the year 1963. Names his widow and two sons. The image is not shown on this site because it names a living son.",
+   "note_de": "Auf dem Seitenbild gelesen, Dezember 2026. Joe Belfore, 59, langjähriger Golfprofi im Country Club of Detroit, starb am späten Montag (21. Oktober) an Krebs; Begräbnis am Freitag um 10 Uhr in der katholischen Kirche St. Paul, Grosse Pointe. Übernahm 1933 den Country Club nach zwei Jahren als Assistent von Fred Rigden; geboren in New Rochelle. Früherer Staatsmeister der PGA, früherer Präsident der Michigan-PGA-Sektion, Clubprofi des Jahres 1963. Nennt seine Witwe und zwei Söhne. Das Bild wird auf dieser Website nicht gezeigt, weil es einen lebenden Sohn nennt."
+  },
+  {
+   "id": "standard-star-1963-10-23-joseph-obit",
+   "title": "Obituary \"Joseph Belfore, 3 Sisters Survive\", The Standard-Star (New Rochelle), Wednesday 23 October 1963, page 2",
+   "type": "newspaper",
+   "repository": "Newspapers.com, The Standard-Star (New Rochelle, N.Y.), image 926328288",
+   "date": "1963-10-23",
+   "url": "https://www.newspapers.com/image/926328288/",
+   "note": "Read on the page image, December 2026. Golf professional at the Detroit Country Club, died Oct. 21 at his home in Grosse Pointe; survived by three New Rochelle sisters, his wife and two sons, two brothers and two married sisters. Says he was \"in his early 50's\" (the Detroit Free Press says 59, which fits his birth in 1904), a native of this city, and left as a golf pro at 21. The image is not shown on this site because it prints a street address and names a living son.",
+   "note_de": "Auf dem Seitenbild gelesen, Dezember 2026. Golfprofi im Detroit Country Club, starb am 21. Oktober in seinem Haus in Grosse Pointe; hinterlässt drei Schwestern in New Rochelle, seine Frau und zwei Söhne, zwei Brüder und zwei verheiratete Schwestern. Sagt, er sei „in his early 50's“ gewesen (die Detroit Free Press sagt 59, was zu seiner Geburt 1904 passt), in dieser Stadt geboren, und habe sie mit 21 als Golfprofi verlassen. Das Bild wird auf dieser Website nicht gezeigt, weil es eine Straßenadresse druckt und einen lebenden Sohn nennt."
+  },
+  {
+   "id": "nj-death-index-dorothy-h-belfiore",
+   "title": "New Jersey Death Index: Dorothy H Belfiore, died 5 January 2008",
+   "type": "death index",
+   "repository": "Ancestry, New Jersey, U.S., Death Index, 1848 to 1878, 1901 to 2017 (collection 61260), record 694124; original data New Jersey State Archives",
+   "date": "2008-01-05",
+   "url": "https://www.ancestry.com/search/collections/61260/records/694124",
+   "note": "Index entry read December 2026: age 85; birth date 20 Feb 1922; birth place New Rochelle, New York, USA; death date 5 Jan 2008; death place New Jersey, USA. Fits Dorothy Hennessey Belfiore (born 20 February 1922, died 5 January 2008, Princeton).",
+   "note_de": "Indexeintrag gelesen im Dezember 2026: 85 Jahre; Geburtsdatum 20. Februar 1922; Geburtsort New Rochelle, New York, USA; Todestag 5. Januar 2008; Sterbeort New Jersey, USA. Passt zu Dorothy Hennessey Belfiore (geboren am 20. Februar 1922, gestorben am 5. Januar 2008, Princeton)."
+  },
+  {
+   "id": "ssdi-dorothy-h-belfiore",
+   "title": "U.S. Social Security Death Index: Dorothy H. Belfiore, died 5 January 2008",
+   "type": "death index",
+   "repository": "Ancestry, U.S., Social Security Death Index, 1935 to 2014 (collection 3693), record 81358978",
+   "date": "2008-01-05",
+   "url": "https://www.ancestry.com/search/collections/3693/records/81358978",
+   "note": "Index entry read December 2026: born 20 Feb 1922; Social Security number issued before 1951 in New York; last residence 08540, Princeton, Mercer, New Jersey; died 5 Jan 2008. The Social Security number is not recorded on this site. The image is kept in the research files and is not shown here.",
+   "note_de": "Indexeintrag gelesen im Dezember 2026: geboren am 20. Februar 1922; Social-Security-Nummer vor 1951 in New York ausgestellt; letzter Wohnort 08540, Princeton, Mercer, New Jersey; gestorben am 5. Januar 2008. Die Social-Security-Nummer wird auf dieser Website nicht festgehalten. Das Bild liegt in den Forschungsakten und wird hier nicht gezeigt."
   }
  ]
 }
