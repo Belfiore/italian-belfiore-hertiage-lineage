@@ -12143,8 +12143,8 @@
    "standsTodaySource": null,
    "todayNote": null,
    "status": "published",
-   "significance": "Port of departure of the Army transport Princess Matoika on 20 December 1918, on which an index lists a Michael K. Belfiore.",
-   "significance_de": "Abfahrtshafen des Armeetransporters Princess Matoika am 20. Dezember 1918, auf dem ein Index einen Michael K. Belfiore nennt.",
+   "significance": "An earlier index line gave Newport News as the departure port of the Army transport Princess Matoika on 20 December 1918, which carried a Michael K. Belfiore. The list itself shows the port of embarkation was St Nazaire in France.",
+   "significance_de": "Eine frühere Indexzeile nannte Newport News als Abfahrtshafen des Armeetransporters Princess Matoika am 20. Dezember 1918, auf dem ein Michael K. Belfiore fuhr. Die Liste selbst zeigt, dass der Einschiffungshafen St. Nazaire in Frankreich war.",
    "blurb": null,
    "blurbSourceIds": [],
    "boundary": null,
@@ -12173,10 +12173,10 @@
      ],
      "confidence": "probable",
      "familyStatement": false,
-     "summary": "Sailed from Newport News on the Army transport Princess Matoika.",
-     "note": "Index line only; the list image has not been opened. The contact, Toney Belfiore of New Rochelle, is almost certainly his father. A lead for his First World War service.",
-     "summary_de": "Ausgelaufen von Newport News auf dem Armeetransporter Princess Matoika.",
-     "note_de": "Nur eine Indexzeile; das Bild der Liste wurde nicht geöffnet. Der Kontakt, Toney Belfiore aus New Rochelle, ist fast sicher sein Vater. Ein Hinweis auf seinen Dienst im Ersten Weltkrieg."
+     "summary": "An index line said he sailed from Newport News on the Army transport Princess Matoika; the list itself shows the ship sailed from St Nazaire, France.",
+     "note": "The list image, read in December 2026, gives \"Port of Embarkation St Nazaire, Date of Sailing 12/20/1918\". Newport News is kept on the map only as the earlier reading. The contact, Toney Belfiore of 42 Brook Street, New Rochelle, is his father.",
+     "summary_de": "Eine Indexzeile sagte, er sei von Newport News auf dem Armeetransporter Princess Matoika ausgelaufen; die Liste selbst zeigt, dass das Schiff aus St. Nazaire in Frankreich auslief.",
+     "note_de": "Das Bild der Liste, im Dezember 2026 gelesen, nennt „Port of Embarkation St Nazaire, Date of Sailing 12/20/1918“. Newport News bleibt auf der Karte nur als frühere Lesart. Der Kontakt, Toney Belfiore, 42 Brook Street, New Rochelle, ist sein Vater."
     }
    ]
   }
