@@ -10670,6 +10670,17 @@
    ],
    "media": [
     {
+     "id": "joseph-donofrio-portrait",
+     "file": "images/joseph-donofrio-portrait-familysearch.jpg",
+     "thumb": "images/thumbs/joseph-donofrio-portrait.jpg",
+     "caption": "Joseph D'Onofrio, Mary Belfiore's husband, in a studio portrait. Not dated; the suit and tie suggest about 1915 to 1925. Shared on FamilySearch by SusanD'Onofrio, with no caption.",
+     "caption_de": "Joseph D'Onofrio, der Ehemann von Mary Belfiore, in einem Atelierporträt. Undatiert; Anzug und Krawatte deuten auf etwa 1915 bis 1925. Auf FamilySearch geteilt von SusanD'Onofrio, ohne Bildunterschrift.",
+     "type": "photo",
+     "sourceId": "familysearch-joseph-donofrio-portrait",
+     "alt": "Black and white studio portrait of a young man with short dark wavy hair, seated in a dark pinstriped suit, light shirt and patterned tie, in front of a painted backdrop.",
+     "alt_de": "Schwarzweißes Atelierporträt eines jungen Mannes mit kurzem dunklem, welligem Haar, sitzend, in dunklem Nadelstreifenanzug, hellem Hemd und gemusterter Krawatte, vor einem gemalten Hintergrund."
+    },
+    {
      "id": "census-1920-donofrio",
      "file": "images/census-1920-donofrio-yonkers.jpg",
      "thumb": "images/thumbs/census-1920-donofrio-yonkers.jpg",
@@ -10728,8 +10739,8 @@
     }
    ],
    "isDirectLine": false,
-   "photo": "images/thumbs/census-1920-donofrio-yonkers.jpg",
-   "portrait": null,
+   "photo": "images/thumbs/avatar-joseph-donofrio.jpg",
+   "portrait": "images/thumbs/portrait-joseph-donofrio.jpg",
    "isLiving": false,
    "summary_de": "Ehemann von Mary Belfiore, aus Hollywood, Florida.",
    "story_de": "Joseph D'Onofrio ist als Marys Ehemann aus dem Nachruf auf Sammy von 1972 bekannt, der sie als Mrs. Joseph (Mary) D'Onofrio aus Hollywood, Florida, führt.[^standard-star-obit]\n\nNachtrag, November 2026. Joseph heiratete Mary Belfiore am 10. Dezember 1911 in New Rochelle.[^marriage-index-1911] Seine Familie erinnert sich an ihn als den Sohn von Leonard und Angela Maria D'Onofrio aus Alberona, in der Provinz Foggia, der als Junge nach America kam.[^donofrio-post-2010]\n\n1920 war Joseph Gärtner bei einem Floristen in Yonkers, und sein jüngerer Bruder Anthony, 21, frisch aus Italien angekommen, lebte bei der Familie. 1930 hatte er sein eigenes Baumschulgeschäft und besaß das Haus der Familie; er war eingebürgerter Staatsbürger.[^census-1920-donofrio][^census-1930-donofrio]\n\nAktualisierung, 27. November 2026. Das Büro des Holy Sepulchre Cemetery führt einen Joseph D'Onofrio, beigesetzt am 22. Dezember 1945 im Grabfeld von Mary D'Onofrio, Section E-South, Ranges X and W, Plot 1, wo auch Michael und Frances Belfiore liegen. Das passt zu Marys Mann. Die Identifizierung ist eine Folgerung aus dem Namen, der Grabfeldeigentümerin und der Familie, die auf dieser Seite schon steht. Das Beisetzungsdatum ist kein Todestag; keiner ist hier für ihn bisher verzeichnet.[^holy-sepulchre-office-2026-11-27]\n",
