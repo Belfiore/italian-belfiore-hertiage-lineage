@@ -1575,6 +1575,28 @@
    "image": "images/census-1920-towey-mechanic-street.jpg",
    "imageAlt": "1920 census page with the Towey household at 46 Mechanic Street, New Rochelle",
    "imageAlt_de": "Volkszählungsseite von 1920 mit dem Haushalt Towey in der 46 Mechanic Street, New Rochelle"
+  },
+  {
+   "id": "photo-2026-12-05-maria-and-mary",
+   "covers": [],
+   "personIds": [
+    "maria-donata-circelli",
+    "mary-donofrio"
+   ],
+   "placeIds": [],
+   "found": "2026-12-05",
+   "findType": "photo",
+   "headline": "A studio portrait of Maria Donata Circelli with her daughter Mary, taken about 1907 to 1912, is the first known photograph of Maria. It was shared by Ed Saggio.",
+   "headline_de": "Ein Atelierporträt von Maria Donata Circelli mit ihrer Tochter Mary, aufgenommen etwa 1907 bis 1912, ist das erste bekannte Foto von Maria. Geteilt hat es Ed Saggio.",
+   "foundBy": "Stuart - Italian",
+   "source": {
+    "text": "Family photograph shared by Ed Saggio, December 2026",
+    "text_de": "Familienfoto, geteilt von Ed Saggio, Dezember 2026"
+   },
+   "confidence": "family tradition",
+   "image": "images/maria-circelli-and-mary-belfiore-circa-1910.jpg",
+   "imageAlt": "Studio photograph of Maria Donata Circelli seated and her daughter Mary standing",
+   "imageAlt_de": "Atelierfoto von Maria Donata Circelli sitzend und ihrer Tochter Mary stehend"
   }
  ]
 }
