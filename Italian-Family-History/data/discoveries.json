@@ -1352,16 +1352,16 @@
    "placeIds": [],
    "found": "2026-12-04",
    "findType": "record",
-   "headline": "Antonio's 1938 obituary calls him \"the son of the late Anthony and Caroline Belfiore\", born 23 July 1862 in San Bartolomeo in Galdo, while his 1884 marriage act says his parents were unknown.",
-   "headline_de": "Antonios Nachruf von 1938 nennt ihn „the son of the late Anthony and Caroline Belfiore“, geboren am 23. Juli 1862 in San Bartolomeo in Galdo, während sein Heiratsakt von 1884 sagt, seine Eltern seien unbekannt.",
+   "headline": "Antonio's 1938 obituary calls him \"the son of the late Anthony and Caroline Belfiore\", born 23 July 1862 in San Bartolomeo in Galdo. The 1884 marriage act lists his parents as unknown, he is treated as a foundling, and the names in the obituary are an unproven family claim.",
+   "headline_de": "Antonios Nachruf von 1938 nennt ihn „the son of the late Anthony and Caroline Belfiore“, geboren am 23. Juli 1862 in San Bartolomeo in Galdo. Der Heiratsakt von 1884 führt seine Eltern als unbekannt, er wird als Findelkind behandelt, und die Namen im Nachruf sind eine unbewiesene Familienangabe.",
    "foundBy": "Stuart - Italian",
    "source": {
     "text": "Obituary of Anthony Belfiore, The Standard-Star (New Rochelle), 12 July 1938, page 2",
     "text_de": "Nachruf auf Anthony Belfiore, The Standard-Star (New Rochelle), 12. Juli 1938, Seite 2"
    },
    "confidence": "unverified",
-   "changeNote": "Both readings are kept. The obituary is a family account written 76 years later.",
-   "changeNote_de": "Beide Lesarten bleiben stehen. Der Nachruf ist ein Familienbericht, 76 Jahre später geschrieben."
+   "changeNote": "The 1884 marriage record is the primary fact: his parents were unknown, and he is treated as a foundling. The names in the obituary are an unproven family claim written 76 years later.",
+   "changeNote_de": "Der Heiratsakt von 1884 ist die Hauptquelle: seine Eltern waren unbekannt, und er wird als Findelkind behandelt. Die Namen im Nachruf sind eine unbewiesene Familienangabe, 76 Jahre später geschrieben."
   },
   {
    "id": "b1204-maria-1937-obituary",
