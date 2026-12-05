@@ -1597,6 +1597,27 @@
    "image": "images/maria-circelli-and-mary-belfiore-circa-1910.jpg",
    "imageAlt": "Studio photograph of Maria Donata Circelli seated and her daughter Mary standing",
    "imageAlt_de": "Atelierfoto von Maria Donata Circelli sitzend und ihrer Tochter Mary stehend"
+  },
+  {
+   "id": "photo-2026-12-05-joseph-donofrio",
+   "covers": [],
+   "personIds": [
+    "joseph-donofrio"
+   ],
+   "placeIds": [],
+   "found": "2026-12-05",
+   "findType": "photo",
+   "headline": "A studio portrait of Joseph D'Onofrio, Mary Belfiore's husband, turned up on FamilySearch while searching for copies of the photo of Maria and Mary.",
+   "headline_de": "Ein Atelierporträt von Joseph D'Onofrio, dem Ehemann von Mary Belfiore, tauchte auf FamilySearch auf, als nach Kopien des Fotos von Maria und Mary gesucht wurde.",
+   "foundBy": "Stuart - Italian",
+   "source": {
+    "text": "FamilySearch Family Tree G9XX-MYL, Memories",
+    "text_de": "FamilySearch-Stammbaum G9XX-MYL, Erinnerungen"
+   },
+   "confidence": "probable",
+   "image": "images/joseph-donofrio-portrait-familysearch.jpg",
+   "imageAlt": "Studio portrait of Joseph D'Onofrio",
+   "imageAlt_de": "Atelierporträt von Joseph D'Onofrio"
   }
  ]
 }
