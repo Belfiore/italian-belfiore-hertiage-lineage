@@ -565,20 +565,22 @@
   "enabled": true,
   "list": [
    {
-    "id": "belfiore",
-    "label": "The Belfiores",
+    "id": "joe",
+    "label": "Grandpa Joe's family (Belfiore)",
     "roots": [
-     "leonardantonio-belfiore"
+     "joseph-belfiore"
     ],
-    "label_de": "Die Belfiores"
+    "label_de": "Großvater Joes Familie (Belfiore)"
    },
    {
-    "id": "circelli",
-    "label": "The Circellis",
+    "id": "dorothy",
+    "label": "Grandma Dorothy's family (Hennessy)",
     "roots": [
-     "maria-donata-circelli"
+     "dorothy-hennessey-belfiore",
+     "patrick-hennessy",
+     "annie-hussey-hennessy"
     ],
-    "label_de": "Die Circellis"
+    "label_de": "Großmutter Dorothys Familie (Hennessy)"
    }
   ]
  }
