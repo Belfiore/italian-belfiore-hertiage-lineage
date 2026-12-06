@@ -560,5 +560,26 @@
  },
  "media": {
   "viewer": true
+ },
+ "sides": {
+  "enabled": true,
+  "list": [
+   {
+    "id": "belfiore",
+    "label": "The Belfiores",
+    "roots": [
+     "leonardantonio-belfiore"
+    ],
+    "label_de": "Die Belfiores"
+   },
+   {
+    "id": "circelli",
+    "label": "The Circellis",
+    "roots": [
+     "maria-donata-circelli"
+    ],
+    "label_de": "Die Circellis"
+   }
+  ]
  }
 }
