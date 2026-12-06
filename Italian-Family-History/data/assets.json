@@ -1,0 +1,2566 @@
+{
+ "assets": [
+  {
+   "id": "images-census-1900-belfiore",
+   "file": "images/census-1900-belfiore.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Belfiore household, 1900 (Mary to Samuel)",
+     "region": {
+      "type": "rect",
+      "x": 0.025,
+      "y": 0.0,
+      "w": 0.9125,
+      "h": 0.4983
+     },
+     "supports": {
+      "personId": "leonardantonio-belfiore"
+     },
+     "transcription": "Mary, wife; Michael; Filomena; Mary; Frank; Samuel, all Belfiore",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-census-1920-belfiore",
+   "file": "images/census-1920-belfiore.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Belfiore household, 1920, lines 51 to 62",
+     "region": {
+      "type": "rect",
+      "x": 0.1031,
+      "y": 0.0797,
+      "w": 0.8938,
+      "h": 0.7101
+     },
+     "supports": {
+      "personId": "leonardantonio-belfiore"
+     },
+     "transcription": "Befusio, Anthony, head; Marie, wife; Mike; Wilhemina; Mary; Frank; Rosa; Leo; Samuel; Joseph; Mollie; Elmer, Margrett M., niece",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-census-1930-belfiore",
+   "file": "images/census-1930-belfiore.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Belfiore household, 1930, lines 47 to 50",
+     "region": {
+      "type": "rect",
+      "x": 0.0938,
+      "y": 0.3125,
+      "w": 0.8812,
+      "h": 0.125
+     },
+     "supports": {
+      "personId": "leonardantonio-belfiore"
+     },
+     "transcription": "Belfiore, Antonio, head, 68; Marie, wife, 66; Rose R., daughter, 37; Carolyn, daughter, 34",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-census-1910-belfiore",
+   "file": "images/census-1910-belfiore.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Belfiore household, 1910, lines 13 to 21",
+     "region": {
+      "type": "rect",
+      "x": 0.1887,
+      "y": 0.4516,
+      "w": 0.8082,
+      "h": 0.171
+     },
+     "supports": {
+      "personId": "leonardantonio-belfiore"
+     },
+     "transcription": "Belfiore, Antonio, head; Marie, wife; Frank; Samuel; Rose; Leon; Joseph; Marie; Mattie",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-census-1905-belfiore",
+   "file": "images/census-1905-belfiore.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Belfiore household, 1905, lines 43 to 50",
+     "region": {
+      "type": "rect",
+      "x": 0.1187,
+      "y": 0.2788,
+      "w": 0.52,
+      "h": 0.5697
+     },
+     "supports": {
+      "personId": "leonardantonio-belfiore"
+     },
+     "transcription": "Belfiore, Tony, head, 48; Mary, wife; Michael; Philmenia; Mary; Frank; Samuel; Rose",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-census-1915-belfore",
+   "file": "images/census-1915-belfore.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Belfiore household, 1915, lines 25 to 32",
+     "region": {
+      "type": "rect",
+      "x": 0.0375,
+      "y": 0.4539,
+      "w": 0.9563,
+      "h": 0.3355
+     },
+     "supports": {
+      "personId": "leonardantonio-belfiore"
+     },
+     "transcription": "Belfore, Tony, head; Marie, wife; Frank; Samuel; Joseph; Rose; Lena; Mollie",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-census-1925-belfore",
+   "file": "images/census-1925-belfore.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Belfiore household, 1925, lines 13 to 19",
+     "region": {
+      "type": "rect",
+      "x": 0.1031,
+      "y": 0.2402,
+      "w": 0.8938,
+      "h": 0.409
+     },
+     "supports": {
+      "personId": "leonardantonio-belfiore"
+     },
+     "transcription": "Belfore, Anthony, head; Mary, wife; Frank; Joseph; Rose; Carolyn; Mollie",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-census-1900-belfiore-page",
+   "file": "images/census-1900-belfiore-page.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Belfiore household, 1900, New Rochelle",
+     "region": {
+      "type": "rect",
+      "x": 0.025,
+      "y": 0.591,
+      "w": 0.9125,
+      "h": 0.1142
+     },
+     "supports": {
+      "personId": "leonardantonio-belfiore"
+     },
+     "transcription": "Belfiore, Antonio, head, 38, Italy; Mary, wife; Michael; Filomena; Mary; Frank; Samuel",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-census-1920-belfiore-page",
+   "file": "images/census-1920-belfiore-page.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Belfiore household, 1920, lines 51 to 62",
+     "region": {
+      "type": "rect",
+      "x": 0.1031,
+      "y": 0.22,
+      "w": 0.8938,
+      "h": 0.1818
+     },
+     "supports": {
+      "personId": "leonardantonio-belfiore"
+     },
+     "transcription": "Befusio, Anthony, head; Marie, wife; Mike; Wilhemina; Mary; Frank; Rosa; Leo; Samuel; Joseph; Mollie; Elmer, Margrett M., niece",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-census-1930-belfiore-page-8a",
+   "file": "images/census-1930-belfiore-page-8a.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Belfiore household, 1930, lines 47 to 50",
+     "region": {
+      "type": "rect",
+      "x": 0.0937,
+      "y": 0.8663,
+      "w": 0.8813,
+      "h": 0.0585
+     },
+     "supports": {
+      "personId": "leonardantonio-belfiore"
+     },
+     "transcription": "Belfiore, Antonio, head, 68; Marie, wife, 66; Rose R., daughter, 37; Carolyn, daughter, 34",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-census-1905-belfiore-page",
+   "file": "images/census-1905-belfiore-page.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Belfiore household, 1905, lines 43 to 50",
+     "region": {
+      "type": "rect",
+      "x": 0.103,
+      "y": 0.814,
+      "w": 0.3641,
+      "h": 0.134
+     },
+     "supports": {
+      "personId": "leonardantonio-belfiore"
+     },
+     "transcription": "Belfiore, Tony, head, 48; Mary, wife; Michael; Philmenia; Mary; Frank; Samuel; Rose",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-census-1915-belfore-page",
+   "file": "images/census-1915-belfore-page.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Belfiore household, 1915, lines 25 to 32",
+     "region": {
+      "type": "rect",
+      "x": 0.0667,
+      "y": 0.516,
+      "w": 0.4303,
+      "h": 0.1095
+     },
+     "supports": {
+      "personId": "leonardantonio-belfiore"
+     },
+     "transcription": "Belfore, Tony, head; Marie, wife; Frank; Samuel; Joseph; Rose; Lena; Mollie",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-census-1925-belfore-page",
+   "file": "images/census-1925-belfore-page.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Belfiore household, 1925, lines 13 to 19",
+     "region": {
+      "type": "rect",
+      "x": 0.0873,
+      "y": 0.3525,
+      "w": 0.4112,
+      "h": 0.0901
+     },
+     "supports": {
+      "personId": "leonardantonio-belfiore"
+     },
+     "transcription": "Belfore, Anthony, head; Mary, wife; Frank; Joseph; Rose; Carolyn; Mollie",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-michael-belfiore-census-1940-painter",
+   "file": "images/Michael-Belfiore-Census-1940-painter.jpeg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Belfiore household, 1940, lines 29 to 32",
+     "region": {
+      "type": "rect",
+      "x": 0.1175,
+      "y": 0.5994,
+      "w": 0.825,
+      "h": 0.055
+     },
+     "supports": {
+      "personId": "michael-belfiore"
+     },
+     "transcription": "Belfiore, Michael, head, 55; Frances, wife, 42; Edward, son; Joseph, son",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-census-1920-michael-lodger",
+   "file": "images/census-1920-michael-lodger.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Michael Belfiore, lodger, 1920",
+     "region": {
+      "type": "rect",
+      "x": 0.1739,
+      "y": 0.8226,
+      "w": 0.8261,
+      "h": 0.0472
+     },
+     "supports": {
+      "personId": "michael-belfiore"
+     },
+     "transcription": "Belfiore, Michael, lodger, 34, Italy; bowling alley manager",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-census-1930-michael-frances",
+   "file": "images/census-1930-michael-frances.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Belfiore household, 1930, 52 Brook Street",
+     "region": {
+      "type": "rect",
+      "x": 0.217,
+      "y": 0.8719,
+      "w": 0.783,
+      "h": 0.1281
+     },
+     "supports": {
+      "personId": "michael-belfiore"
+     },
+     "transcription": "Belfiore, Michael, head, 52; Frances, wife; Dorothy; Edward; Joseph",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-census-1950-frances-michael-edward",
+   "file": "images/census-1950-frances-michael-edward.jpg",
+   "recordType": "census",
+   "highlightsNeeded": false,
+   "highlightNote": "Strip crop of the household lines only: Frances, Michael and Edward, nothing else on the picture"
+  },
+  {
+   "id": "images-census-1900-towey",
+   "file": "images/census-1900-towey.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Towey household, 1900, 200 Horton Avenue",
+     "region": {
+      "type": "rect",
+      "x": 0.2655,
+      "y": 0.8472,
+      "w": 0.5207,
+      "h": 0.0806
+     },
+     "supports": {
+      "personId": "frances-towey"
+     },
+     "transcription": "Towey, James, head; Margaret, wife; Frances, daughter",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-census-1910-towey",
+   "file": "images/census-1910-towey.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Towey household, 1910, 47 Oak Street",
+     "region": {
+      "type": "rect",
+      "x": 0.1546,
+      "y": 0.7714,
+      "w": 0.6546,
+      "h": 0.1029
+     },
+     "supports": {
+      "personId": "frances-towey"
+     },
+     "transcription": "Towey, James, head; Margaret, wife; Fannie; James; Mary; John",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-census-1950-john-towey-ida",
+   "file": "images/census-1950-john-towey-ida.jpg",
+   "recordType": "census",
+   "highlightsNeeded": false,
+   "highlightNote": "Strip crop of one household: John J. Towey and Ida, nothing else on the picture"
+  },
+  {
+   "id": "images-census-1950-joseph-c-dorothy",
+   "file": "images/census-1950-joseph-c-dorothy.jpg",
+   "recordType": "census",
+   "highlightsNeeded": false,
+   "highlightNote": "Strip crop of one household: Joseph C. and Dorothy, nothing else on the picture"
+  },
+  {
+   "id": "images-hennessy-census-1930-household",
+   "file": "images/hennessy-census-1930-household.jpg",
+   "recordType": "census",
+   "highlightsNeeded": false,
+   "highlightNote": "Crop of the one household, rows already tinted by Ancestry; no other household shown"
+  },
+  {
+   "id": "images-hennessy-census-1940-household",
+   "file": "images/hennessy-census-1940-household.jpg",
+   "recordType": "census",
+   "highlightsNeeded": false,
+   "highlightNote": "Crop of the one household, rows already tinted by Ancestry; no other household shown"
+  },
+  {
+   "id": "images-census-1950-joe-ruth-beulah",
+   "file": "images/census-1950-joe-ruth-beulah.jpg",
+   "recordType": "census",
+   "highlightsNeeded": false,
+   "highlightNote": "Strip crop of one household: Beulah, Joseph F. and Ruth, nothing else on the picture"
+  },
+  {
+   "id": "images-census-1950-samuel-louisa",
+   "file": "images/census-1950-samuel-louisa.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Samuel and Louisa Belfore, 1950, Daytona Beach",
+     "region": {
+      "type": "rect",
+      "x": 0.1031,
+      "y": 0.5636,
+      "w": 0.8969,
+      "h": 0.4364
+     },
+     "supports": {
+      "personId": "sammy-belfore"
+     },
+     "transcription": "Belfore, Samuel, head, 52; Louisa, wife",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-census-1950-rose-carolyn",
+   "file": "images/census-1950-rose-carolyn.jpg",
+   "recordType": "census",
+   "highlightsNeeded": false,
+   "highlightNote": "Strip crop of one household: Rose and Carolyn, nothing else on the picture"
+  },
+  {
+   "id": "images-census-1920-paternostro-hartford",
+   "file": "images/census-1920-paternostro-hartford.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Paternostro household, 1920, lines 19 to 25",
+     "region": {
+      "type": "rect",
+      "x": 0.1277,
+      "y": 0.4759,
+      "w": 0.8677,
+      "h": 0.2245
+     },
+     "supports": {
+      "personId": "angelo-paternostro"
+     },
+     "transcription": "Paternostro, Angelo, head; Philomena, wife; Marian; Dominick; Dorothy; Anthony; Carl",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-census-1910-paternostro-bridgeport",
+   "file": "images/census-1910-paternostro-bridgeport.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Paternostro household, 1910, 35 Hallett Street",
+     "region": {
+      "type": "rect",
+      "x": 0.0594,
+      "y": 0.6397,
+      "w": 0.9406,
+      "h": 0.1214
+     },
+     "supports": {
+      "personId": "angelo-paternostro"
+     },
+     "transcription": "Angelo Paternostro, head; Filomena, wife; Marianna, daughter; Domenik, son",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-census-1940-paternostro-hartford",
+   "file": "images/census-1940-paternostro-hartford.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Paternostro household, 1940, 397 Woodland Street",
+     "region": {
+      "type": "rect",
+      "x": 0.0936,
+      "y": 0.8294,
+      "w": 0.798,
+      "h": 0.0647
+     },
+     "supports": {
+      "personId": "phyl-paternostro"
+     },
+     "transcription": "Paternostro, Angelo, head; Philomena; and children (highlighted lines)",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-census-1920-donofrio-yonkers",
+   "file": "images/census-1920-donofrio-yonkers.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "D'Onofrio household, 1920, 23 Lockwood Avenue",
+     "region": {
+      "type": "rect",
+      "x": 0.1748,
+      "y": 0.8385,
+      "w": 0.8252,
+      "h": 0.1327
+     },
+     "supports": {
+      "personId": "joseph-donofrio"
+     },
+     "transcription": "Donofrio, Joseph, head; Mary, wife; their children; Anthony",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-census-1930-donofrio-yonkers",
+   "file": "images/census-1930-donofrio-yonkers.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "D'Onofrio household, 1930, 91 Buckingham Road",
+     "region": {
+      "type": "rect",
+      "x": 0.1667,
+      "y": 0.8291,
+      "w": 0.8333,
+      "h": 0.1673
+     },
+     "supports": {
+      "personId": "joseph-donofrio"
+     },
+     "transcription": "Donofrio, Joseph, head; Mary, wife; Leonard; Angelina; Donald; Francis; Raymond",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-hennessy-census-1920",
+   "file": "images/hennessy-census-1920.jpg",
+   "recordType": "census",
+   "highlightsNeeded": false,
+   "highlightNote": "An Ancestry record page that lists the transcribed fields; it is not a scan of the original and has no line to mark"
+  },
+  {
+   "id": "images-hussey-census-1900",
+   "file": "images/hussey-census-1900.jpg",
+   "recordType": "census",
+   "highlightsNeeded": false,
+   "highlightNote": "An Ancestry record page that lists the transcribed fields; it is not a scan of the original and has no line to mark"
+  },
+  {
+   "id": "images-hennessy-census-1915",
+   "file": "images/hennessy-census-1915.jpg",
+   "recordType": "census",
+   "highlightsNeeded": false,
+   "highlightNote": "An Ancestry record page that lists the transcribed fields; it is not a scan of the original and has no line to mark"
+  },
+  {
+   "id": "images-census-1910-elmer-bronx",
+   "file": "images/census-1910-elmer-bronx.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Elmer household, 1910, lines 55 to 59",
+     "region": {
+      "type": "rect",
+      "x": 0.1561,
+      "y": 0.2309,
+      "w": 0.8439,
+      "h": 0.1545
+     },
+     "supports": {
+      "personId": "leonardantonio-belfiore"
+     },
+     "transcription": "Elmer, Thomas J., head, 28; Annie A., wife; Margaret M., daughter, 2; Julia, mother; Robert G., brother",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-hennessy-census-1910",
+   "file": "images/hennessy-census-1910.jpg",
+   "recordType": "census",
+   "highlightsNeeded": false,
+   "highlightNote": "An Ancestry record page that lists the transcribed fields; it is not a scan of the original and has no line to mark"
+  },
+  {
+   "id": "images-hennessy-census-1925",
+   "file": "images/hennessy-census-1925.jpg",
+   "recordType": "census",
+   "highlightsNeeded": false,
+   "highlightNote": "An Ancestry record page that lists the transcribed fields; it is not a scan of the original and has no line to mark"
+  },
+  {
+   "id": "images-hennessy-census-1930",
+   "file": "images/hennessy-census-1930.jpg",
+   "recordType": "census",
+   "highlightsNeeded": false,
+   "highlightNote": "An Ancestry record page that lists the transcribed fields; it is not a scan of the original and has no line to mark"
+  },
+  {
+   "id": "images-hennessy-census-1940",
+   "file": "images/hennessy-census-1940.jpg",
+   "recordType": "census",
+   "highlightsNeeded": false,
+   "highlightNote": "An Ancestry record page that lists the transcribed fields; it is not a scan of the original and has no line to mark"
+  },
+  {
+   "id": "images-hussey-census-1910",
+   "file": "images/hussey-census-1910.jpg",
+   "recordType": "census",
+   "highlightsNeeded": false,
+   "highlightNote": "An Ancestry record page that lists the transcribed fields; it is not a scan of the original and has no line to mark"
+  },
+  {
+   "id": "images-census-1920-towey-mechanic-street",
+   "file": "images/census-1920-towey-mechanic-street.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Towey household, 1920, Mechanic Street",
+     "region": {
+      "type": "rect",
+      "x": 0.2784,
+      "y": 0.2883,
+      "w": 0.7216,
+      "h": 0.4036
+     },
+     "supports": {
+      "personId": "frances-towey"
+     },
+     "transcription": "Towey, James, head; Margaret; Frances; James; Mary; John",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-hindoustan-1890-leonardo",
+   "file": "images/hindoustan-1890-leonardo.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Line 36: Belfiori Leonardo, 29",
+     "region": {
+      "type": "rect",
+      "x": 0.0363,
+      "y": 0.8494,
+      "w": 0.8715,
+      "h": 0.0175
+     },
+     "supports": {
+      "personId": "leonardantonio-belfiore"
+     },
+     "transcription": "36 Belfiori Leonardo 29",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-maria-doreta-circelli",
+   "file": "images/maria doreta circelli.png",
+   "recordType": "manifest",
+   "highlightsNeeded": false,
+   "highlightNote": "Ellis Island index card for one passenger; the card is the single entry"
+  },
+  {
+   "id": "images-maria-doreta-circelli-immigration-ship-paper",
+   "file": "images/maria-doreta-circelli-immigration-ship-paper.png",
+   "recordType": "manifest",
+   "highlightsNeeded": false,
+   "highlightNote": "A Customs List of Passengers page shared as the SS Oregon list; Maria Doreta's own line (413) is not on this page, so there is no entry to mark"
+  },
+  {
+   "id": "images-oregon-1896-manifest",
+   "file": "images/oregon-1896-manifest.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Line 13: Maria Doreta Circelli, 34, wife, S. Bartolomeo",
+     "region": {
+      "type": "rect",
+      "x": 0.0388,
+      "y": 0.6881,
+      "w": 0.9581,
+      "h": 0.0194
+     },
+     "supports": {
+      "personId": "maria-donata-circelli"
+     },
+     "transcription": "13 Circelli Maria Doreta 34 female wife S. Bartolomeo Italy",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h2",
+     "label": "Line 14: Michele Belfiore, 12, male, S. Bartolomeo",
+     "region": {
+      "type": "rect",
+      "x": 0.0388,
+      "y": 0.7075,
+      "w": 0.9581,
+      "h": 0.0194
+     },
+     "supports": {
+      "personId": "michael-belfiore"
+     },
+     "transcription": "14 Belfiore Michele 12 male none S. Bartolomeo Italy",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h3",
+     "label": "Line 15: Francesca Belfiore, 9, female",
+     "region": {
+      "type": "rect",
+      "x": 0.0388,
+      "y": 0.7269,
+      "w": 0.9581,
+      "h": 0.0194
+     },
+     "supports": {
+      "personId": "phyl-paternostro"
+     },
+     "transcription": "15 Belfiore Francesca 9 female none S. Bartolomeo Italy",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h4",
+     "label": "Line 16: Anna Belfiore, 6, female",
+     "region": {
+      "type": "rect",
+      "x": 0.0388,
+      "y": 0.7462,
+      "w": 0.9581,
+      "h": 0.0194
+     },
+     "supports": {
+      "personId": "mary-donofrio"
+     },
+     "transcription": "16 Belfiore Anna 6 female none S. Bartolomeo Italy",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-salvatore-circelli-alsatia-1898-index",
+   "file": "images/salvatore-circelli-alsatia-1898-index.png",
+   "recordType": "manifest",
+   "highlightsNeeded": false,
+   "highlightNote": "Ellis Island index card for one passenger; the card is the single entry"
+  },
+  {
+   "id": "images-alsatia-1898-passenger-list-text",
+   "file": "images/alsatia-1898-passenger-list-text.png",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Line 8: Circelli, Salvatore, S.Dartolomeo in Calor",
+     "region": {
+      "type": "rect",
+      "x": 0.0094,
+      "y": 0.6718,
+      "w": 0.9847,
+      "h": 0.0768
+     },
+     "supports": {
+      "personId": "salvatore-circelli"
+     },
+     "transcription": "8 Circelli Salvatore S.Dartolomeo in Calor Italian",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h2",
+     "label": "Line 9: Circelli, Michele, S.Dartolomeo in Calor",
+     "region": {
+      "type": "rect",
+      "x": 0.0094,
+      "y": 0.7505,
+      "w": 0.9847,
+      "h": 0.0768
+     },
+     "supports": {
+      "personId": "michele-circelli"
+     },
+     "transcription": "9 Circelli Michele S.Dartolomeo in Calor Italian",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-salvatore-circelli-santanna-1911-manifest",
+   "file": "images/salvatore-circelli-santanna-1911-manifest.png",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Line 20: Circelli Salvatore, 42, bound for New Rochelle",
+     "region": {
+      "type": "rect",
+      "x": 0.0406,
+      "y": 0.6573,
+      "w": 0.9423,
+      "h": 0.0263
+     },
+     "supports": {
+      "personId": "salvatore-circelli"
+     },
+     "transcription": "Circelli Salvatore, 42, male, married, N.Y., New Rochelle",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ],
+   "bakedHighlight": true,
+   "highlightNote": "Boxes are painted into this picture; the regions record where they are. Needs a clean file before any overlay is drawn."
+  },
+  {
+   "id": "images-michele-circelli",
+   "file": "images/Michele Circelli.png",
+   "recordType": "manifest",
+   "highlightsNeeded": false,
+   "highlightNote": "Ellis Island index card for one passenger; the card is the single entry"
+  },
+  {
+   "id": "images-duca-di-genova-1909-page1",
+   "file": "images/duca-di-genova-1909-page1.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Line 12: Belfiore, Antonio (returning US citizen stamp)",
+     "region": {
+      "type": "rect",
+      "x": 0.05,
+      "y": 0.4831,
+      "w": 0.9256,
+      "h": 0.02
+     },
+     "supports": {
+      "personId": "leonardantonio-belfiore"
+     },
+     "transcription": "12 Belfiore Antonio ... discharged on pier",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-army-transport-princess-matoika-1918",
+   "file": "images/army-transport-princess-matoika-1918.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Belfiore, Michael K., serial 1111; nearest relative Toney Belfiore, 42 Brook St, New Rochelle, father",
+     "region": {
+      "type": "rect",
+      "x": 0.075,
+      "y": 0.7022,
+      "w": 0.8429,
+      "h": 0.0381
+     },
+     "supports": {
+      "personId": "michael-belfiore"
+     },
+     "transcription": "Belfiore, Michael K. 1111 ... Toney Belfiore, 42 Brook St, New Rochelle, N.Y., Father",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-birth-giuseppe-circelli-1827-act48",
+   "file": "images/birth-giuseppe-circelli-1827-act48.jpg",
+   "bakedHighlight": true,
+   "highlightNote": "Boxes are painted into this picture, so no overlay is drawn on it; regions will be placed on a clean copy when one replaces it."
+  },
+  {
+   "id": "images-attodi-nascita-maria-circelli-marriage-certificate2",
+   "file": "images/attodi-nascita-maria-circelli-marriage-certificate2.png",
+   "recordType": "register",
+   "highlightsNeeded": false,
+   "highlightNote": "Screenshot of the Antenati viewer with the act small inside a browser frame; the clean register page with regions is marriage-belfiore-circelli-1884-act16"
+  },
+  {
+   "id": "images-marriage-circelli-mansolino-1850",
+   "file": "images/marriage-circelli-mansolino-1850.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Date: 17 January 1850, marriage promise act 1",
+     "region": {
+      "type": "rect",
+      "x": 0.5469,
+      "y": 0.2216,
+      "w": 0.2393,
+      "h": 0.0858
+     },
+     "supports": {
+      "personId": "giuseppe-circelli"
+     },
+     "transcription": "L'anno mille ottocento cinquanta il di diciasette del mese di Gennaro",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h2",
+     "label": "Groom: Giuseppe Circelli, 23, son of Donato (dead) and Vincenza Minichilli",
+     "region": {
+      "type": "rect",
+      "x": 0.5469,
+      "y": 0.3602,
+      "w": 0.2393,
+      "h": 0.1715
+     },
+     "supports": {
+      "personId": "giuseppe-circelli"
+     },
+     "transcription": "Giuseppe Circelli di anni ventitre ... figlio maggiore di Donato defunto ... e di Vincenza Minichilli",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h3",
+     "label": "Bride: Anna Rita Mansolino, 21, daughter of Francesco and Brigida Mansolino",
+     "region": {
+      "type": "rect",
+      "x": 0.5371,
+      "y": 0.5318,
+      "w": 0.249,
+      "h": 0.1901
+     },
+     "supports": {
+      "personId": "marianna-mita"
+     },
+     "transcription": "Anna Rita Mansolino di anni ventuno ... figlia maggiore di Francesco ... e di Brigida Mansolino",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-birth-maria-donata-circelli-1863",
+   "file": "images/birth-maria-donata-circelli-1863.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Date: 25 September 1863, act 191",
+     "region": {
+      "type": "rect",
+      "x": 0.1788,
+      "y": 0.1855,
+      "w": 0.3993,
+      "h": 0.0439
+     },
+     "supports": {
+      "personId": "maria-donata-circelli"
+     },
+     "transcription": "L'anno milleottocentosessantatre il di venticinque del mese di Settembre",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h2",
+     "label": "Declarant: Giuseppe Circelli, son of the late Donato, 36, contadino",
+     "region": {
+      "type": "rect",
+      "x": 0.1788,
+      "y": 0.2715,
+      "w": 0.3993,
+      "h": 0.0586
+     },
+     "supports": {
+      "personId": "giuseppe-circelli"
+     },
+     "transcription": "e comparso Giuseppe Circelli figlio di Donato defunto di anni trentasei di professione contadino",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h3",
+     "label": "A female child, born of Rita Mansolino, his wife",
+     "region": {
+      "type": "rect",
+      "x": 0.1788,
+      "y": 0.3301,
+      "w": 0.3993,
+      "h": 0.0781
+     },
+     "supports": {
+      "personId": "maria-donata-circelli"
+     },
+     "transcription": "ci a presentato una femina ... La stessa e nata da Rita Mansolino",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h4",
+     "label": "The name given: Maria Donata",
+     "region": {
+      "type": "rect",
+      "x": 0.1788,
+      "y": 0.5078,
+      "w": 0.3993,
+      "h": 0.041
+     },
+     "supports": {
+      "personId": "maria-donata-circelli"
+     },
+     "transcription": "il nome di Maria Donata",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h5",
+     "label": "Margin: baptised Maria Donata Circelli on 25 September",
+     "region": {
+      "type": "rect",
+      "x": 0.584,
+      "y": 0.3857,
+      "w": 0.2503,
+      "h": 0.0732
+     },
+     "supports": {
+      "personId": "maria-donata-circelli"
+     },
+     "transcription": "battesimo e stato amministrato a Maria Donata Circelli nel giorno venticinque Settembre",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-birth-vincenzo-antonio-circelli-1816-act16",
+   "file": "images/birth-vincenzo-antonio-circelli-1816-act16.jpg",
+   "bakedHighlight": true,
+   "highlightNote": "Boxes are painted into this picture, so no overlay is drawn on it; regions will be placed on a clean copy when one replaces it."
+  },
+  {
+   "id": "images-birth-giovanniangelo-circelli-1830-act51",
+   "file": "images/birth-giovanniangelo-circelli-1830-act51.jpg",
+   "bakedHighlight": true,
+   "highlightNote": "Boxes are painted into this picture, so no overlay is drawn on it; regions will be placed on a clean copy when one replaces it."
+  },
+  {
+   "id": "images-marriage-giovanniangelo-circelli-1855-act44",
+   "file": "images/marriage-giovanniangelo-circelli-1855-act44.jpg",
+   "bakedHighlight": true,
+   "highlightNote": "Boxes are painted into this picture, so no overlay is drawn on it; regions will be placed on a clean copy when one replaces it."
+  },
+  {
+   "id": "images-birth-pasqualantonio-circelli-1862-act90",
+   "file": "images/birth-pasqualantonio-circelli-1862-act90.jpg",
+   "bakedHighlight": true,
+   "highlightNote": "Boxes are painted into this picture, so no overlay is drawn on it; regions will be placed on a clean copy when one replaces it."
+  },
+  {
+   "id": "images-birth-maria-bartolomea-circelli-1867-act220",
+   "file": "images/birth-maria-bartolomea-circelli-1867-act220.jpg",
+   "bakedHighlight": true,
+   "highlightNote": "Boxes are painted into this picture, so no overlay is drawn on it; regions will be placed on a clean copy when one replaces it."
+  },
+  {
+   "id": "images-marriage-circelli-circelli-1890-act20",
+   "file": "images/marriage-circelli-circelli-1890-act20.jpg",
+   "bakedHighlight": true,
+   "highlightNote": "Boxes are painted into this picture, so no overlay is drawn on it; regions will be placed on a clean copy when one replaces it."
+  },
+  {
+   "id": "images-birth-anna-rita-mansolino-1829-act49",
+   "file": "images/birth-anna-rita-mansolino-1829-act49.jpg",
+   "bakedHighlight": true,
+   "highlightNote": "Boxes are painted into this picture, so no overlay is drawn on it; regions will be placed on a clean copy when one replaces it."
+  },
+  {
+   "id": "images-marriage-belfiore-circelli-1884-act16",
+   "file": "images/marriage-belfiore-circelli-1884-act16.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Groom entry: Belfiore Lionardantonio, 23, contadino, father unknown, mother unknown",
+     "region": {
+      "type": "rect",
+      "x": 0.1527,
+      "y": 0.2247,
+      "w": 0.4781,
+      "h": 0.0684
+     },
+     "supports": {
+      "personId": "leonardantonio-belfiore"
+     },
+     "transcription": "1. Belfiore Lionardantonio, di anni ventitre, contadino ... figlio di padre ignoto ... e di madre ignota",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h2",
+     "label": "Bride entry: Circelli Maria Donata, 21, contadina, daughter of the late Giuseppe",
+     "region": {
+      "type": "rect",
+      "x": 0.1527,
+      "y": 0.2785,
+      "w": 0.4781,
+      "h": 0.0655
+     },
+     "supports": {
+      "personId": "maria-donata-circelli"
+     },
+     "transcription": "2. Circelli Maria Donata, di anni ventuno, contadina ... figlia del fu Giuseppe",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h3",
+     "label": "Margin index: Numero 16, Belfiore Lionardantonio, Circelli Maria Donata",
+     "region": {
+      "type": "rect",
+      "x": 0.6349,
+      "y": 0.1251,
+      "w": 0.2218,
+      "h": 0.0664
+     },
+     "supports": {
+      "personId": "leonardantonio-belfiore"
+     },
+     "transcription": "Numero 16. Belfiore Lionardantonio / Circelli Maria Donata",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-index-births-1860-l-m",
+   "file": "images/index-births-1860-l-m.jpg",
+   "recordType": "register",
+   "highlightsNeeded": false,
+   "highlightNote": "Negative search: the picture is cited for a name that is not in the index, so there is no line to mark"
+  },
+  {
+   "id": "images-nysdi-1938-anthony-belfiore",
+   "file": "images/nysdi-1938-anthony-belfiore.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Anthony, 11 Jul, New Rochelle, certificate 42184 (listed under Belfiore)",
+     "region": {
+      "type": "rect",
+      "x": 0.2426,
+      "y": 0.7555,
+      "w": 0.6853,
+      "h": 0.0618
+     },
+     "supports": {
+      "personId": "leonardantonio-belfiore"
+     },
+     "transcription": "Belfiore Anthony / 11 Jul New Rochelle 42184",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-nysdi-1937-marie-d-belfiore",
+   "file": "images/nysdi-1937-marie-d-belfiore.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Belfiore, Marie D., 26 Sep, New Rochelle, certificate 56678",
+     "region": {
+      "type": "rect",
+      "x": 0.1482,
+      "y": 0.3953,
+      "w": 0.7477,
+      "h": 0.0659
+     },
+     "supports": {
+      "personId": "maria-donata-circelli"
+     },
+     "transcription": "Belfiore Marie D. / 26 Sep New Rochelle 56678",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-index-births-1863-tavola-m",
+   "file": "images/index-births-1863-tavola-m.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Table entry: act 191, Maria Donata Circelli",
+     "region": {
+      "type": "rect",
+      "x": 0.4817,
+      "y": 0.8263,
+      "w": 0.3239,
+      "h": 0.035
+     },
+     "supports": {
+      "personId": "maria-donata-circelli"
+     },
+     "transcription": "191 Ma Donata Circelli",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-marriage-circelli-petrilli-1893-act25",
+   "file": "images/marriage-circelli-petrilli-1893-act25.jpg",
+   "bakedHighlight": true,
+   "highlightNote": "Boxes are painted into this picture, so no overlay is drawn on it; regions will be placed on a clean copy when one replaces it."
+  },
+  {
+   "id": "images-index-michele-antonio-belfiore-1884",
+   "file": "images/index-michele-antonio-belfiore-1884.jpg",
+   "recordType": "register",
+   "highlightsNeeded": false,
+   "highlightNote": "Tight crop of the single index entry cited, with a few words of its neighbours at the edges"
+  },
+  {
+   "id": "images-index-births-1884-page319",
+   "file": "images/index-births-1884-page319.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Index entry: act 440, Belfiore Michele Antonio, di Leonardantonio",
+     "region": {
+      "type": "rect",
+      "x": 0.459,
+      "y": 0.5075,
+      "w": 0.3513,
+      "h": 0.0462
+     },
+     "supports": {
+      "personId": "michael-belfiore"
+     },
+     "transcription": "440 Belfiore Michele Antonio di Leonardantonio",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-births-1884-register-closing-note",
+   "file": "images/births-1884-register-closing-note.jpg",
+   "recordType": "register",
+   "highlightsNeeded": false,
+   "highlightNote": "The single closing note of the register is the item cited; nothing else on the page is used"
+  },
+  {
+   "id": "images-index-births-1885-b",
+   "file": "images/index-births-1885-b.jpg",
+   "recordType": "register",
+   "highlightsNeeded": false,
+   "highlightNote": "Negative search: the picture is cited because no Belfiore appears under B, so there is no line to mark"
+  },
+  {
+   "id": "images-nysdi-1952-michael-belfiore",
+   "file": "images/nysdi-1952-michael-belfiore.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Belfiore, Michael, N Rochelle, certificate 6429 (age figure faint)",
+     "region": {
+      "type": "rect",
+      "x": 0.0238,
+      "y": 0.4121,
+      "w": 0.9712,
+      "h": 0.1658
+     },
+     "supports": {
+      "personId": "michael-belfiore"
+     },
+     "transcription": "BELFIORE MICHAEL N ROCHELLE ... 6429",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-birth-michele-1884-act440",
+   "file": "images/birth-michele-1884-act440.jpg",
+   "bakedHighlight": true,
+   "highlightNote": "Boxes are painted into this picture, so no overlay is drawn on it; regions will be placed on a clean copy when one replaces it."
+  },
+  {
+   "id": "images-birth-michele-1884-act440-witnesses",
+   "file": "images/birth-michele-1884-act440-witnesses.jpg",
+   "bakedHighlight": true,
+   "highlightNote": "Boxes are painted into this picture, so no overlay is drawn on it; regions will be placed on a clean copy when one replaces it."
+  },
+  {
+   "id": "images-nj-death-index-1994-joseph-c-belfiore",
+   "file": "images/nj-death-index-1994-joseph-c-belfiore.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Belfiore, Joseph C., certificate 0058761, Princeton, age 71, died 19 Oct 1994",
+     "region": {
+      "type": "rect",
+      "x": 0.0625,
+      "y": 0.2473,
+      "w": 0.8063,
+      "h": 0.0213
+     },
+     "supports": {
+      "personId": "joseph-belfiore"
+     },
+     "transcription": "BELFIORE,JOSEPH C. 0058761 MERC PRINC MIDD PLAIT 71 10/19/94",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-marriage-index-1906-belfiore-paternoster",
+   "file": "images/marriage-index-1906-belfiore-paternoster.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Belfiore, Filomina, 20 Jan, New Rochelle, certificate 1348",
+     "region": {
+      "type": "rect",
+      "x": 0.0187,
+      "y": 0.2314,
+      "w": 0.4813,
+      "h": 0.1157
+     },
+     "supports": {
+      "personId": "phyl-paternostro"
+     },
+     "transcription": "Belfiore Filomina 20 Jan New Rochelle 1348",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h2",
+     "label": "Paternoster, Angelo, 20 Jan, New Rochelle, certificate 1348",
+     "region": {
+      "type": "rect",
+      "x": 0.0625,
+      "y": 0.6975,
+      "w": 0.4375,
+      "h": 0.124
+     },
+     "supports": {
+      "personId": "angelo-paternostro"
+     },
+     "transcription": "Paternoster Angelo 20 Jan New Rochelle 1348",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-marriage-index-1906-ancestry-page",
+   "file": "images/marriage-index-1906-ancestry-page.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Belfiore, Filomina, 20 Jan, New Rochelle, certificate 1348",
+     "region": {
+      "type": "rect",
+      "x": 0.1031,
+      "y": 0.5212,
+      "w": 0.4044,
+      "h": 0.035
+     },
+     "supports": {
+      "personId": "phyl-paternostro"
+     },
+     "transcription": "Belfiore Filomina 20 Jan New Rochelle 1348",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-marriage-index-1911-belfiore-donofrio",
+   "file": "images/marriage-index-1911-belfiore-donofrio.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Belfiore, Maria, N Rochelle, 10 Dec, certificate 44565",
+     "region": {
+      "type": "rect",
+      "x": 0.1053,
+      "y": 0.4713,
+      "w": 0.7965,
+      "h": 0.0175
+     },
+     "supports": {
+      "personId": "mary-donofrio"
+     },
+     "transcription": "416 BELFIORE MARIA N ROCHELLE 12 10 44565",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-marriage-circelli-palumbo-1855",
+   "file": "images/marriage-circelli-palumbo-1855.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Date: 7 January 1855, marriage promise act 1",
+     "region": {
+      "type": "rect",
+      "x": 0.1112,
+      "y": 0.2783,
+      "w": 0.4966,
+      "h": 0.0342
+     },
+     "supports": {
+      "personId": "matteo-circelli"
+     },
+     "transcription": "L'anno milleottocentocinquanta cinque il di sette di Gennaro",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h2",
+     "label": "Groom: Matteo Circelli, son of Donato (dead) and Lucia Catalano",
+     "region": {
+      "type": "rect",
+      "x": 0.1038,
+      "y": 0.3418,
+      "w": 0.504,
+      "h": 0.1445
+     },
+     "supports": {
+      "personId": "matteo-circelli"
+     },
+     "transcription": "Matteo Circelli di anni ... figlio di Donato defunto ... e di Lucia Catalano",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-birth-circelli-lucia-1856",
+   "file": "images/birth-circelli-lucia-1856.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Date: 5 January 1856, act 12",
+     "region": {
+      "type": "rect",
+      "x": 0.157,
+      "y": 0.2197,
+      "w": 0.5428,
+      "h": 0.0488
+     },
+     "supports": {
+      "personId": "lucia-circelli-1856"
+     },
+     "transcription": "L'anno mille ottocento cinquanta sei il di cinque del mese di Gennaro",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h2",
+     "label": "Declarant: Matteo Circelli, son of the late Donato",
+     "region": {
+      "type": "rect",
+      "x": 0.157,
+      "y": 0.3145,
+      "w": 0.5428,
+      "h": 0.0693
+     },
+     "supports": {
+      "personId": "matteo-circelli"
+     },
+     "transcription": "e comparso Matteo Circelli figlio di Donato defunto",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h3",
+     "label": "The name given: Lucia",
+     "region": {
+      "type": "rect",
+      "x": 0.157,
+      "y": 0.5742,
+      "w": 0.5428,
+      "h": 0.043
+     },
+     "supports": {
+      "personId": "lucia-circelli-1856"
+     },
+     "transcription": "il nome di Lucia",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h4",
+     "label": "Margin: baptised Lucia Circelli",
+     "region": {
+      "type": "rect",
+      "x": 0.7057,
+      "y": 0.4297,
+      "w": 0.2632,
+      "h": 0.0781
+     },
+     "supports": {
+      "personId": "lucia-circelli-1856"
+     },
+     "transcription": "battesimo amministrato a Lucia Circelli",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-index-births-1856-l-m",
+   "file": "images/index-births-1856-l-m.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Index entry: act 12, Lucia Circelli, father Matteo",
+     "region": {
+      "type": "rect",
+      "x": 0.1406,
+      "y": 0.3331,
+      "w": 0.3531,
+      "h": 0.0267
+     },
+     "supports": {
+      "personId": "lucia-circelli-1856"
+     },
+     "transcription": "12 Lucia Circelli Matteo detto",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h2",
+     "label": "Index entry: act 20, Michele Circelli",
+     "region": {
+      "type": "rect",
+      "x": 0.1406,
+      "y": 0.8748,
+      "w": 0.3531,
+      "h": 0.025
+     },
+     "supports": {
+      "personId": "michele-circelli-1856"
+     },
+     "transcription": "20 Michele Circelli Vincenzo 7 detto",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-birth-antonia-circelli-1851-act13",
+   "file": "images/birth-antonia-circelli-1851-act13.jpg",
+   "bakedHighlight": true,
+   "highlightNote": "Boxes are painted into this picture, so no overlay is drawn on it; regions will be placed on a clean copy when one replaces it."
+  },
+  {
+   "id": "images-birth-circelli-twins-1860-a",
+   "file": "images/birth-circelli-twins-1860-a.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Date: 3 January 1860, act 3",
+     "region": {
+      "type": "rect",
+      "x": 0.5713,
+      "y": 0.1702,
+      "w": 0.2441,
+      "h": 0.0492
+     },
+     "supports": {
+      "personId": "maria-filomena-circelli"
+     },
+     "transcription": "L'anno mille ottocento sessanta il di tre del mese di Gennaro",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h2",
+     "label": "The name given: Maria Filomena Circelli",
+     "region": {
+      "type": "rect",
+      "x": 0.5713,
+      "y": 0.5585,
+      "w": 0.2441,
+      "h": 0.0332
+     },
+     "supports": {
+      "personId": "maria-filomena-circelli"
+     },
+     "transcription": "il nome di Maria Filomena Circelli",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h3",
+     "label": "Margin: baptised Maria Filomena Circelli",
+     "region": {
+      "type": "rect",
+      "x": 0.8281,
+      "y": 0.4388,
+      "w": 0.1387,
+      "h": 0.0332
+     },
+     "supports": {
+      "personId": "maria-filomena-circelli"
+     },
+     "transcription": "battesimo amministrato a Maria Filomena Circelli",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-birth-circelli-twins-1860-b",
+   "file": "images/birth-circelli-twins-1860-b.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Date: 3 January 1860, act 4",
+     "region": {
+      "type": "rect",
+      "x": 0.1758,
+      "y": 0.1709,
+      "w": 0.2393,
+      "h": 0.0561
+     },
+     "supports": {
+      "personId": "maria-lucia-circelli"
+     },
+     "transcription": "L'anno mille ottocento sessanta il di tre del mese di Gennaro",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h2",
+     "label": "The name given: Maria Lucia Circelli",
+     "region": {
+      "type": "rect",
+      "x": 0.1758,
+      "y": 0.5542,
+      "w": 0.2393,
+      "h": 0.0334
+     },
+     "supports": {
+      "personId": "maria-lucia-circelli"
+     },
+     "transcription": "il nome di Maria Lucia Circelli",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h3",
+     "label": "Margin: baptised Maria Lucia Circelli",
+     "region": {
+      "type": "rect",
+      "x": 0.4219,
+      "y": 0.4113,
+      "w": 0.1152,
+      "h": 0.0628
+     },
+     "supports": {
+      "personId": "maria-lucia-circelli"
+     },
+     "transcription": "battesimo amministrato a Maria Lucia Circelli",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-birth-circelli-michele-1856",
+   "file": "images/birth-circelli-michele-1856.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Date: 7 January 1856, act 20",
+     "region": {
+      "type": "rect",
+      "x": 0.1564,
+      "y": 0.2227,
+      "w": 0.5407,
+      "h": 0.0459
+     },
+     "supports": {
+      "personId": "michele-circelli-1856"
+     },
+     "transcription": "L'anno mille ottocento cinquanta sei il di sette del mese di Gennaro",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h2",
+     "label": "The name given: Michele",
+     "region": {
+      "type": "rect",
+      "x": 0.1564,
+      "y": 0.5742,
+      "w": 0.5407,
+      "h": 0.043
+     },
+     "supports": {
+      "personId": "michele-circelli-1856"
+     },
+     "transcription": "il nome di Michele",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h3",
+     "label": "Margin: baptised Michele Circelli",
+     "region": {
+      "type": "rect",
+      "x": 0.7031,
+      "y": 0.4443,
+      "w": 0.2681,
+      "h": 0.0684
+     },
+     "supports": {
+      "personId": "michele-circelli-1856"
+     },
+     "transcription": "battesimo amministrato a Michele Circelli",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-hennessy-baptism-1874-patrick",
+   "file": "images/hennessy-baptism-1874-patrick.jpg",
+   "recordType": "register",
+   "highlightsNeeded": false,
+   "highlightNote": "An Ancestry record page that lists the transcribed fields; it is not a scan of the original and has no line to mark"
+  },
+  {
+   "id": "images-nysdi-1947-patrick-j-hennessy",
+   "file": "images/nysdi-1947-patrick-j-hennessy.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Patrick J. Hennessy, 27 Jun 1947, New Rochelle, age 70, certificate 38983",
+     "region": {
+      "type": "rect",
+      "x": 0.0157,
+      "y": 0.5366,
+      "w": 0.9693,
+      "h": 0.3008
+     },
+     "supports": {
+      "personId": "patrick-hennessy"
+     },
+     "transcription": "PATRICK J HENNESSY 70 27 Jun 1947 New Rochelle 38983",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ],
+   "bakedHighlight": true,
+   "highlightNote": "Boxes are painted into this picture; the regions record where they are. Needs a clean file before any overlay is drawn."
+  },
+  {
+   "id": "images-nysdi-1925-1956-hennessy-new-rochelle",
+   "file": "images/nysdi-1925-1956-hennessy-new-rochelle.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Joseph W. Hennessy, 22 Mar 1930, New Rochelle, certificate 16632",
+     "region": {
+      "type": "rect",
+      "x": 0.0165,
+      "y": 0.4508,
+      "w": 0.9681,
+      "h": 0.061
+     },
+     "supports": {
+      "personId": "joseph-hennessy-1898"
+     },
+     "transcription": "Joseph W. Hennessy 22 Mar 1930 New Rochelle 16632",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ],
+   "bakedHighlight": true,
+   "highlightNote": "Boxes are painted into this picture; the regions record where they are. Needs a clean file before any overlay is drawn."
+  },
+  {
+   "id": "images-attodi-nascita-maria-circelli-marriage-certificate",
+   "file": "images/attodi-nascita-maria-circelli-marriage-certificate.png",
+   "recordType": "register",
+   "highlightsNeeded": false,
+   "highlightNote": "Screenshot of the Antenati viewer with the act small inside a browser frame; a single act, no separate lines cited"
+  },
+  {
+   "id": "images-birth-cirelli-1855-act45",
+   "file": "images/birth-cirelli-1855-act45.jpg",
+   "recordType": "register",
+   "highlightsNeeded": false,
+   "highlightNote": "Single birth act page of an unidentified Cirelli child (no person on the tree yet), so there is no person to attach a region to"
+  },
+  {
+   "id": "images-marriage-index-1922-kathryn-hennessy",
+   "file": "images/marriage-index-1922-kathryn-hennessy.jpg",
+   "bakedHighlight": true,
+   "highlightNote": "Boxes are painted into this picture, so no overlay is drawn on it; regions will be placed on a clean copy when one replaces it."
+  },
+  {
+   "id": "images-michael-kirtus-belfiore-registration-card",
+   "file": "images/michael-kirtus-belfiore-registration-card.jpeg",
+   "recordType": "service",
+   "highlightsNeeded": false,
+   "highlightNote": "Registration card for one man, a single entry record; the whole card is the entry cited"
+  },
+  {
+   "id": "images-michael-belfiore-ww2-draft-card",
+   "file": "images/Michael-Belfiore-WW2-Draft-Card.jpeg",
+   "recordType": "service",
+   "highlightsNeeded": false,
+   "highlightNote": "Registration card for one man, a single entry record; the whole card is the entry cited"
+  },
+  {
+   "id": "images-ww2-edward-belfiore-draft",
+   "file": "images/ww2-edward-belfiore-draft.jpg",
+   "recordType": "service",
+   "highlightsNeeded": false,
+   "highlightNote": "Registration card for one man, a single entry record; the whole card is the entry cited"
+  },
+  {
+   "id": "images-ww2-joseph-curties-belfiore-draft",
+   "file": "images/ww2-joseph-curties-belfiore-draft.jpg",
+   "recordType": "service",
+   "highlightsNeeded": false,
+   "highlightNote": "Registration card for one man, a single entry record; the whole card is the entry cited"
+  },
+  {
+   "id": "images-ww2-frank-belfiore-1942",
+   "file": "images/ww2-frank-belfiore-1942.jpg",
+   "recordType": "service",
+   "highlightsNeeded": false,
+   "highlightNote": "Registration card for one man, a single entry record; the whole card is the entry cited"
+  },
+  {
+   "id": "images-ww2-frank-belfiore-1942-back",
+   "file": "images/ww2-frank-belfiore-1942-back.jpg",
+   "recordType": "service",
+   "highlightsNeeded": false,
+   "highlightNote": "Back of the registration card, the registrar's report on one man; the whole card is the one entry"
+  },
+  {
+   "id": "images-ww2-joe-belfore-1942",
+   "file": "images/ww2-joe-belfore-1942.jpg",
+   "recordType": "service",
+   "highlightsNeeded": false,
+   "highlightNote": "Registration card for one man, a single entry record; the whole card is the entry cited"
+  },
+  {
+   "id": "images-ww2-joe-belfore-1942-back",
+   "file": "images/ww2-joe-belfore-1942-back.jpg",
+   "recordType": "service",
+   "highlightsNeeded": false,
+   "highlightNote": "Back of the registration card, the registrar's report on one man; the whole card is the one entry"
+  },
+  {
+   "id": "images-ww1-samuel-belfiore-1918",
+   "file": "images/ww1-samuel-belfiore-1918.jpg",
+   "recordType": "service",
+   "highlightsNeeded": false,
+   "highlightNote": "Registration card for one man, a single entry record; the whole card is the entry cited"
+  },
+  {
+   "id": "images-ww2-samuel-belfore-1942",
+   "file": "images/ww2-samuel-belfore-1942.jpg",
+   "recordType": "service",
+   "highlightsNeeded": false,
+   "highlightNote": "Registration card for one man, a single entry record; the whole card is the entry cited"
+  },
+  {
+   "id": "images-ww2-samuel-belfore-1942-back",
+   "file": "images/ww2-samuel-belfore-1942-back.jpg",
+   "recordType": "service",
+   "highlightsNeeded": false,
+   "highlightNote": "Back of the registration card, the registrar's report on one man; the whole card is the one entry"
+  },
+  {
+   "id": "images-ww1-patrick-hennessy-draft",
+   "file": "images/ww1-patrick-hennessy-draft.jpg",
+   "recordType": "service",
+   "highlightsNeeded": false,
+   "highlightNote": "Registration card for one man, a single entry record; the whole card is the entry cited"
+  },
+  {
+   "id": "images-standard-star-1938-07-12-anthony-belfiore-obit",
+   "file": "images/standard-star-1938-07-12-anthony-belfiore-obit.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Obituary: born 23 July 1862 in San Bartolomeo in Galdo; the parent names as printed",
+     "region": {
+      "type": "rect",
+      "x": 0.0888,
+      "y": 0.3866,
+      "w": 0.9112,
+      "h": 0.1582
+     },
+     "supports": {
+      "personId": "leonardantonio-belfiore"
+     },
+     "transcription": "The son of the late Anthony and Caroline Belfiore, he was born July 23, 1862 in San Bartolomeo in Galdo Province, Benevento, Italy.",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-standard-star-1938-07-11-anthony-belfiore-death-notice",
+   "file": "images/standard-star-1938-07-11-anthony-belfiore-death-notice.jpg",
+   "recordType": "newspaper",
+   "highlightsNeeded": false,
+   "highlightNote": "Tight crop of the single death notice; the heading at the foot belongs to the next item and is not cited"
+  },
+  {
+   "id": "images-samme-belfiore-golfer",
+   "file": "images/samme-belfiore-golfer.jpeg",
+   "recordType": "newspaper",
+   "highlightsNeeded": false,
+   "highlightNote": "Photograph of one obituary article; the whole article is the item cited"
+  },
+  {
+   "id": "images-michael-belfiore-obituary-1952",
+   "file": "images/michael-belfiore-obituary-1952.jpg",
+   "bakedHighlight": true,
+   "highlightNote": "Boxes are painted into this picture, so no overlay is drawn on it; regions will be placed on a clean copy when one replaces it."
+  },
+  {
+   "id": "images-hennessy-marriage-1946-patrick",
+   "file": "images/hennessy-marriage-1946-patrick.jpg",
+   "recordType": "certificate",
+   "highlightsNeeded": false,
+   "highlightNote": "An Ancestry record page that lists the transcribed fields; it is not a scan of the original and has no line to mark"
+  },
+  {
+   "id": "images-thumbs-golfdom-1948-02",
+   "file": "images/thumbs/golfdom-1948-02.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Photo caption: Sammy Belfore and brother Frank in the Seabreeze shop",
+     "region": {
+      "type": "rect",
+      "x": 0.4964,
+      "y": 0.2466,
+      "w": 0.4429,
+      "h": 0.0441
+     },
+     "supports": {
+      "personId": "sammy-belfore"
+     },
+     "transcription": "Sammy Belfore and (R) brother Frank in Seabreeze shop where resort pro shop merchandising runs pre-season tests.",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-golfdom-1964-joe-belfore",
+   "file": "images/golfdom-1964-joe-belfore.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Joe Belfore obituary paragraph, Golfdom Jan 1964",
+     "region": {
+      "type": "rect",
+      "x": 0.4925,
+      "y": 0.3171,
+      "w": 0.4493,
+      "h": 0.2383
+     },
+     "supports": {
+      "personId": "joe-belfore"
+     },
+     "transcription": "Joe Belfore, 32 years at the CC of Detroit, 30 of them as head pro, died in November after a long illness ... A native of New Rochelle, N.Y. ... He is survived by his wife and two sons.",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-golfdom-1941-belfore-baby",
+   "file": "images/golfdom-1941-belfore-baby.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Michigan PGA Section: the Joe Belfores admiring baby boys, Golfdom Apr 1941",
+     "region": {
+      "type": "rect",
+      "x": 0.0585,
+      "y": 0.2404,
+      "w": 0.4,
+      "h": 0.0819
+     },
+     "supports": {
+      "personId": "joe-belfore"
+     },
+     "transcription": "The stork has been on overtime duty here. The Joe Belfores (CC of Detroit) ... are admiring baby boys.",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-nyt-1927-09-17-joe-belfore-sunningdale",
+   "file": "images/nyt-1927-09-17-joe-belfore-sunningdale.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Joe Belfore, Sunningdale, score 81, NYT 17 Sep 1927",
+     "region": {
+      "type": "rect",
+      "x": 0.025,
+      "y": 0.389,
+      "w": 0.9725,
+      "h": 0.1045
+     },
+     "supports": {
+      "personId": "joe-belfore"
+     },
+     "transcription": "Joe Belfore, Sunningdale ......... 81",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-nyt-1929-09-26-joe-belfore-pat-circelli",
+   "file": "images/nyt-1929-09-26-joe-belfore-pat-circelli.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Joe Belfore, Sunningdale, and the next line Pat Circelli, unattached, NYT 26 Sep 1929",
+     "region": {
+      "type": "rect",
+      "x": 0.0275,
+      "y": 0.4734,
+      "w": 0.9725,
+      "h": 0.1891
+     },
+     "supports": {
+      "personId": "joe-belfore"
+     },
+     "transcription": "Joe Belfore, Sunningdale ...... 154; Pat Circelli, unattached ...... 132",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-thumbs-golfdom-1948-01",
+   "file": "images/thumbs/golfdom-1948-01.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Sammy Belfore, pro-manager for winter at Seabreeze GC, Daytona Beach",
+     "region": {
+      "type": "rect",
+      "x": 0.525,
+      "y": 0.673,
+      "w": 0.4054,
+      "h": 0.0291
+     },
+     "supports": {
+      "personId": "sammy-belfore"
+     },
+     "transcription": "Sammy Belfore is pro-mgr. for winter at Seabreeze GC, Daytona Beach,",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-hennessy-marriage-1946-joseph-p",
+   "file": "images/hennessy-marriage-1946-joseph-p.jpg",
+   "recordType": "certificate",
+   "highlightsNeeded": false,
+   "highlightNote": "An Ancestry record page that lists the transcribed fields; it is not a scan of the original and has no line to mark"
+  },
+  {
+   "id": "images-standard-star-1937-09-27-marie-d-belfiore-obit",
+   "file": "images/standard-star-1937-09-27-marie-d-belfiore-obit.jpg",
+   "recordType": "newspaper",
+   "highlightsNeeded": false,
+   "highlightNote": "Tight crop of the single obituary article; the whole clipping is the article cited"
+  },
+  {
+   "id": "images-standard-star-1937-09-29-mary-d-belfiore-funeral-notes",
+   "file": "images/standard-star-1937-09-29-mary-d-belfiore-funeral-notes.jpg",
+   "recordType": "newspaper",
+   "highlightsNeeded": false,
+   "highlightNote": "Tight crop of the single Funeral Notes article; the whole article is the item cited"
+  },
+  {
+   "id": "images-joseph-c-belfiore-headstone",
+   "file": "images/joseph-c-belfiore-headstone.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Inscription: the name JOSEPH C BELFIORE",
+     "region": {
+      "type": "rect",
+      "x": 0.25,
+      "y": 0.2601,
+      "w": 0.447,
+      "h": 0.1201
+     },
+     "supports": {
+      "personId": "joseph-belfiore"
+     },
+     "transcription": "JOSEPH C BELFIORE",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h2",
+     "label": "Inscription: the dates DEC 1 1922 and OCT 19 1994",
+     "region": {
+      "type": "rect",
+      "x": 0.2576,
+      "y": 0.6003,
+      "w": 0.4242,
+      "h": 0.1151
+     },
+     "supports": {
+      "personId": "joseph-belfiore"
+     },
+     "transcription": "DEC 1 1922 OCT 19 1994",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-joe-book-6",
+   "file": "images/joe-book-6.jpeg",
+   "recordType": "papers",
+   "highlightsNeeded": false,
+   "highlightNote": "Letter of provenance; the whole letter is the item cited"
+  },
+  {
+   "id": "images-hennessy-naturalization-1905",
+   "file": "images/hennessy-naturalization-1905.jpg",
+   "recordType": "papers",
+   "highlightsNeeded": false,
+   "highlightNote": "An Ancestry record page that lists the transcribed fields; it is not a scan of the original and has no line to mark"
+  },
+  {
+   "id": "images-map-san-bartolomeo-in-galdo",
+   "file": "images/map-san-bartolomeo-in-galdo.jpg",
+   "recordType": "other",
+   "highlightsNeeded": false,
+   "highlightNote": "A map of the province, not a record with lines to mark"
+  },
+  {
+   "id": "images-joe-book-1",
+   "file": "images/joe-book-1.jpeg",
+   "recordType": "other",
+   "highlightsNeeded": false,
+   "highlightNote": "Photograph of the cover or title page of a book; no line is cited from it"
+  },
+  {
+   "id": "images-joe-book-3",
+   "file": "images/joe-book-3.jpeg",
+   "recordType": "other",
+   "highlightsNeeded": false,
+   "highlightNote": "Photograph of the cover or title page of a book; no line is cited from it"
+  },
+  {
+   "id": "images-joe-book-2",
+   "file": "images/joe-book-2.jpeg",
+   "recordType": "other",
+   "highlightsNeeded": false,
+   "highlightNote": "Photograph of the cover or title page of a book; no line is cited from it"
+  },
+  {
+   "id": "images-frank-belfore-michigan-golfcourse2",
+   "file": "images/frank-belfore-michigan-golfcourse2.jpg",
+   "recordType": "papers",
+   "highlightsNeeded": false,
+   "highlightNote": "Phone photograph of the first page of the minutes; the lines cited about Joe Belfore are on later pages that are not shown"
+  },
+  {
+   "id": "images-golfdom-1934-01-joe-belfore",
+   "file": "images/golfdom-1934-01-joe-belfore.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Watrous day at Oakland Hills: Joe Belfore of Detroit CC partnering Watrous",
+     "region": {
+      "type": "rect",
+      "x": 0.5239,
+      "y": 0.802,
+      "w": 0.4474,
+      "h": 0.0634
+     },
+     "supports": {
+      "personId": "joe-belfore"
+     },
+     "transcription": "Horton Smith and Frank Walsh of Chicago took a tight match from Al [Watrous] and Joe Belfore of Detroit CC on the 18th green, to be one up.",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h2",
+     "label": "Evening dinner guests list naming Joe Belfore",
+     "region": {
+      "type": "rect",
+      "x": 0.5263,
+      "y": 0.9234,
+      "w": 0.4462,
+      "h": 0.0464
+     },
+     "supports": {
+      "personId": "joe-belfore"
+     },
+     "transcription": "Al himself, Horton Smith, Frank Walsh, Joe Belfore, Jimmy Anderson, Lee Higgins, Ellis Berry, and Charley Lively",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-golfdom-1960-01-pro-of-year-nominees",
+   "file": "images/golfdom-1960-01-pro-of-year-nominees.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Michigan nominee for Golf Professional of the Year, Golfdom Jan 1960",
+     "region": {
+      "type": "rect",
+      "x": 0.0574,
+      "y": 0.2989,
+      "w": 0.4354,
+      "h": 0.0277
+     },
+     "supports": {
+      "personId": "joe-belfore"
+     },
+     "transcription": "Michigan - Joe Belfore, Country Club of Detroit;",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-golfdom-1960-06-belfore-clinic",
+   "file": "images/golfdom-1960-06-belfore-clinic.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Belfore Addresses Michigan Publinx, Golfdom Jun 1960",
+     "region": {
+      "type": "rect",
+      "x": 0.4934,
+      "y": 0.2583,
+      "w": 0.4934,
+      "h": 0.0826
+     },
+     "supports": {
+      "personId": "joe-belfore"
+     },
+     "transcription": "Belfore Addresses Michigan Publinx. Joe Belfore, pro at CC of Detroit and pres., Michigan PGA, put on a class lesson and clinic for 300 pay-play course golfers",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-vogue-1935-belfore-odonnell",
+   "file": "images/vogue-1935-belfore-odonnell.jpg",
+   "recordType": "newspaper",
+   "highlightsNeeded": false,
+   "highlightNote": "Tight crop of the single Belfore-O'Donnell notice; nothing else is on the picture"
+  },
+  {
+   "id": "images-thumbs-ouse-russell",
+   "file": "images/thumbs/ouse-russell.jpg",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Sammy Belfore gives Clint Russell golf lessons at Ridgeview CC",
+     "region": {
+      "type": "rect",
+      "x": 0.1107,
+      "y": 0.2828,
+      "w": 0.775,
+      "h": 0.0414
+     },
+     "supports": {
+      "personId": "sammy-belfore"
+     },
+     "transcription": "A few years later Ridgeview Country Club pro Sammy Belfore gave him some golf lessons",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the page, then crop checked against the contact sheet"
+    }
+   ]
+  },
+  {
+   "id": "images-hussey-marriage-1914",
+   "file": "images/hussey-marriage-1914.jpg",
+   "recordType": "certificate",
+   "highlightsNeeded": false,
+   "highlightNote": "An Ancestry record page that lists the transcribed fields; it is not a scan of the original and has no line to mark"
+  }
+ ]
+}
