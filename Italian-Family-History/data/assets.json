@@ -1014,8 +1014,85 @@
   {
    "id": "images-birth-giuseppe-circelli-1827-act48",
    "file": "images/birth-giuseppe-circelli-1827-act48.jpg",
-   "bakedHighlight": true,
-   "highlightNote": "Boxes are painted into this picture, so no overlay is drawn on it; regions will be placed on a clean copy when one replaces it."
+   "replaces": "de43cb69b1",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Date: 13 February 1827, act 48",
+     "region": {
+      "type": "rect",
+      "x": 0.5146,
+      "y": 0.1675,
+      "w": 0.2354,
+      "h": 0.0547
+     },
+     "supports": {
+      "personId": "giuseppe-circelli"
+     },
+     "transcription": "L'anno mille ottocento ventisette il di tredici del mese di Febbraio alle ore quattordici",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h2",
+     "label": "Declarant: Donato Circelli, 42, contadino",
+     "region": {
+      "type": "rect",
+      "x": 0.5146,
+      "y": 0.2764,
+      "w": 0.2354,
+      "h": 0.0865
+     },
+     "supports": {
+      "personId": "donato-circelli"
+     },
+     "transcription": "e comparso Donato Circelli di anni quarantadue di professione contadino",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h3",
+     "label": "A male child, born of Vincenza Minichillo, his wife",
+     "region": {
+      "type": "rect",
+      "x": 0.5167,
+      "y": 0.416,
+      "w": 0.2333,
+      "h": 0.1535
+     },
+     "supports": {
+      "personId": "giuseppe-circelli"
+     },
+     "transcription": "un maschio ... nato da esso dichiarante e da Vincenza Minichillo sua moglie legittima",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h4",
+     "label": "Margin: baptised Giuseppe Circelli",
+     "region": {
+      "type": "rect",
+      "x": 0.75,
+      "y": 0.416,
+      "w": 0.1292,
+      "h": 0.1089
+     },
+     "supports": {
+      "personId": "giuseppe-circelli"
+     },
+     "transcription": "il sagramento del battesimo e stato amministrato a Giuseppe Circelli",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    }
+   ]
   },
   {
    "id": "images-attodi-nascita-maria-circelli-marriage-certificate2",
@@ -1199,38 +1276,367 @@
   {
    "id": "images-birth-vincenzo-antonio-circelli-1816-act16",
    "file": "images/birth-vincenzo-antonio-circelli-1816-act16.jpg",
-   "bakedHighlight": true,
-   "highlightNote": "Boxes are painted into this picture, so no overlay is drawn on it; regions will be placed on a clean copy when one replaces it."
+   "replaces": "44f24bd961",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Date: 17 January 1816, act 16",
+     "region": {
+      "type": "rect",
+      "x": 0.2042,
+      "y": 0.1857,
+      "w": 0.3125,
+      "h": 0.0499
+     },
+     "supports": {
+      "personId": "vincenzo-antonio-circelli"
+     },
+     "transcription": "L'anno mille ottocento sedici a 17 Gennaro ad ore 16",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h2",
+     "label": "Declarant: Donato Circelli, 26, contadino",
+     "region": {
+      "type": "rect",
+      "x": 0.2042,
+      "y": 0.2439,
+      "w": 0.3125,
+      "h": 0.0499
+     },
+     "supports": {
+      "personId": "vincenzo-antonio-circelli"
+     },
+     "transcription": "e comparso Donato Circelli di anni 26 di professione contadino",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h3",
+     "label": "A male child, born of Vincenza Minichello, his wife",
+     "region": {
+      "type": "rect",
+      "x": 0.2042,
+      "y": 0.2871,
+      "w": 0.3125,
+      "h": 0.0704
+     },
+     "supports": {
+      "personId": "vincenzo-antonio-circelli"
+     },
+     "transcription": "e nato in sua casa da Vincenza Minichello sua moglie legittima un maschio",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h4",
+     "label": "The name given: Vincenzo Antonio",
+     "region": {
+      "type": "rect",
+      "x": 0.2042,
+      "y": 0.5055,
+      "w": 0.1583,
+      "h": 0.0277
+     },
+     "supports": {
+      "personId": "vincenzo-antonio-circelli"
+     },
+     "transcription": "a cui si e dato il nome di Vincenzo Antonio",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    }
+   ]
   },
   {
    "id": "images-birth-giovanniangelo-circelli-1830-act51",
    "file": "images/birth-giovanniangelo-circelli-1830-act51.jpg",
-   "bakedHighlight": true,
-   "highlightNote": "Boxes are painted into this picture, so no overlay is drawn on it; regions will be placed on a clean copy when one replaces it."
+   "replaces": "604b9e49e9",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Date: February 1830, act 51",
+     "region": {
+      "type": "rect",
+      "x": 0.5654,
+      "y": 0.1298,
+      "w": 0.2192,
+      "h": 0.0501
+     },
+     "supports": {
+      "personId": "giovanniangelo-circelli"
+     },
+     "transcription": "L'anno mille ottocento trenta il di ... del mese di febbraro",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h2",
+     "label": "Declarant: Donato Circelli, contadino",
+     "region": {
+      "type": "rect",
+      "x": 0.5654,
+      "y": 0.2403,
+      "w": 0.2192,
+      "h": 0.1027
+     },
+     "supports": {
+      "personId": "giovanniangelo-circelli"
+     },
+     "transcription": "e comparso Donato Circelli di anni quaranta ... di professione contadino",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h3",
+     "label": "A male child, born of Vincenza Minichiello, his wife",
+     "region": {
+      "type": "rect",
+      "x": 0.5654,
+      "y": 0.4215,
+      "w": 0.2192,
+      "h": 0.163
+     },
+     "supports": {
+      "personId": "giovanniangelo-circelli"
+     },
+     "transcription": "un maschio ... nato da ... Vincenza Minichiello sua moglie legittima",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h4",
+     "label": "The name given: Giovanniangelo",
+     "region": {
+      "type": "rect",
+      "x": 0.5654,
+      "y": 0.7911,
+      "w": 0.1538,
+      "h": 0.0453
+     },
+     "supports": {
+      "personId": "giovanniangelo-circelli"
+     },
+     "transcription": "il nome di Giovanniangelo",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h5",
+     "label": "Margin: baptised Giovanniangelo Circelli",
+     "region": {
+      "type": "rect",
+      "x": 0.7827,
+      "y": 0.4136,
+      "w": 0.1404,
+      "h": 0.1117
+     },
+     "supports": {
+      "personId": "giovanniangelo-circelli"
+     },
+     "transcription": "il Sagramento del Battesimo e stato amministrato a Giovanniangelo Circelli",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    }
+   ]
   },
   {
    "id": "images-marriage-giovanniangelo-circelli-1855-act44",
    "file": "images/marriage-giovanniangelo-circelli-1855-act44.jpg",
-   "bakedHighlight": true,
-   "highlightNote": "Boxes are painted into this picture, so no overlay is drawn on it; regions will be placed on a clean copy when one replaces it."
+   "replaces": "6fe1a416b9",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Marriage promise no. 44: Giovanniangelo Circelli and Maria d'Andrea",
+     "region": {
+      "type": "rect",
+      "x": 0.5171,
+      "y": 0.0968,
+      "w": 0.4763,
+      "h": 0.607
+     },
+     "supports": {
+      "personId": "giovanniangelo-circelli"
+     },
+     "transcription": "Atto di promessa di matrimonio no. 44, 1 November 1855",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    }
+   ]
   },
   {
    "id": "images-birth-pasqualantonio-circelli-1862-act90",
    "file": "images/birth-pasqualantonio-circelli-1862-act90.jpg",
-   "bakedHighlight": true,
-   "highlightNote": "Boxes are painted into this picture, so no overlay is drawn on it; regions will be placed on a clean copy when one replaces it."
+   "replaces": "65aae45e1b",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Birth act no. 90, 16 March 1862: Pasqualantonio, son of Giovanni Circelli and Maria d'Andrea",
+     "region": {
+      "type": "rect",
+      "x": 0.1671,
+      "y": 0.0726,
+      "w": 0.4667,
+      "h": 0.6799
+     },
+     "supports": {
+      "personId": "giovanniangelo-circelli"
+     },
+     "transcription": "Atto di nascita no. 90, 16 March 1862",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    }
+   ]
   },
   {
    "id": "images-birth-maria-bartolomea-circelli-1867-act220",
    "file": "images/birth-maria-bartolomea-circelli-1867-act220.jpg",
-   "bakedHighlight": true,
-   "highlightNote": "Boxes are painted into this picture, so no overlay is drawn on it; regions will be placed on a clean copy when one replaces it."
+   "replaces": "32adfd634c",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Birth act no. 220, 24 September 1867: Maria Bartolomea, daughter of Giovanni Circelli and Maria d'Andrea",
+     "region": {
+      "type": "rect",
+      "x": 0.0663,
+      "y": 0.4669,
+      "w": 0.7379,
+      "h": 0.4556
+     },
+     "supports": {
+      "personId": "giovanniangelo-circelli"
+     },
+     "transcription": "Atto di nascita no. 220, 24 September 1867",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    }
+   ]
   },
   {
    "id": "images-marriage-circelli-circelli-1890-act20",
    "file": "images/marriage-circelli-circelli-1890-act20.jpg",
-   "bakedHighlight": true,
-   "highlightNote": "Boxes are painted into this picture, so no overlay is drawn on it; regions will be placed on a clean copy when one replaces it."
+   "replaces": "eac00f27f0",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Margin index: Numero 20, Circelli Michele and Circelli Maria Bartolomea",
+     "region": {
+      "type": "rect",
+      "x": 0.6167,
+      "y": 0.1522,
+      "w": 0.2542,
+      "h": 0.0654
+     },
+     "supports": {
+      "personId": "giovanniangelo-circelli"
+     },
+     "transcription": "Numero 20. Circelli Michele / Circelli Maria Bartolomea",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h2",
+     "label": "Date: 8 February 1890, act 20",
+     "region": {
+      "type": "rect",
+      "x": 0.1583,
+      "y": 0.14,
+      "w": 0.4542,
+      "h": 0.0518
+     },
+     "supports": {
+      "personId": "giovanniangelo-circelli"
+     },
+     "transcription": "L'anno milleottocento novanta addi otto di febbraio",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h3",
+     "label": "Groom: Circelli Michele, 21, contadino, son of Giuseppe",
+     "region": {
+      "type": "rect",
+      "x": 0.1583,
+      "y": 0.242,
+      "w": 0.4542,
+      "h": 0.0746
+     },
+     "supports": {
+      "personId": "giovanniangelo-circelli"
+     },
+     "transcription": "1. Circelli Michele, di anni ventuno compiuti, contadino ... figlio di Giuseppe",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h4",
+     "label": "Bride: Circelli Maria Bartolomea, 22, contadina, daughter of Giovanni and Andrea Mansolino",
+     "region": {
+      "type": "rect",
+      "x": 0.1292,
+      "y": 0.3014,
+      "w": 0.4958,
+      "h": 0.0868
+     },
+     "supports": {
+      "personId": "giovanniangelo-circelli"
+     },
+     "transcription": "2. Circelli Maria Bartolomea, di anni ventidue, contadina ... figlia di Giovanni",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h5",
+     "label": "The spouses consent: Circelli Maria Bartolomea and Circelli Michele",
+     "region": {
+      "type": "rect",
+      "x": 0.1292,
+      "y": 0.4734,
+      "w": 0.4958,
+      "h": 0.0411
+     },
+     "supports": {
+      "personId": "giovanniangelo-circelli"
+     },
+     "transcription": "la qui presente Circelli Maria Bartolomea ... il qui presente Circelli Michele",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    }
+   ]
   },
   {
    "id": "images-birth-anna-rita-mansolino-1829-act49",
@@ -1389,8 +1795,85 @@
   {
    "id": "images-marriage-circelli-petrilli-1893-act25",
    "file": "images/marriage-circelli-petrilli-1893-act25.jpg",
-   "bakedHighlight": true,
-   "highlightNote": "Boxes are painted into this picture, so no overlay is drawn on it; regions will be placed on a clean copy when one replaces it."
+   "replaces": "9db285cb22",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Margin index: Numero 25, Circelli Salvatore and Petilli Maria Carmela",
+     "region": {
+      "type": "rect",
+      "x": 0.1694,
+      "y": 0.1017,
+      "w": 0.2194,
+      "h": 0.0636
+     },
+     "supports": {
+      "personId": "salvatore-circelli"
+     },
+     "transcription": "Numero 25. Circelli Salvatore / Petilli Maria Carmela",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h2",
+     "label": "Date: 25 March 1893, act 25",
+     "region": {
+      "type": "rect",
+      "x": 0.375,
+      "y": 0.0911,
+      "w": 0.5083,
+      "h": 0.0521
+     },
+     "supports": {
+      "personId": "salvatore-circelli"
+     },
+     "transcription": "L'anno milleottocentonovantatre addi venticinque di Marzo",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h3",
+     "label": "Groom: Circelli Salvatore, 24, contadino, son of Leonardo",
+     "region": {
+      "type": "rect",
+      "x": 0.375,
+      "y": 0.1971,
+      "w": 0.5083,
+      "h": 0.0666
+     },
+     "supports": {
+      "personId": "salvatore-circelli"
+     },
+     "transcription": "Circelli Salvatore, di anni ventiquattro, contadino ... figlio di Leonardo",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h4",
+     "label": "Bride: Petilli Maria Carmela, contadina, daughter of Michele",
+     "region": {
+      "type": "rect",
+      "x": 0.375,
+      "y": 0.2594,
+      "w": 0.5083,
+      "h": 0.0691
+     },
+     "supports": {
+      "personId": "salvatore-circelli"
+     },
+     "transcription": "Petilli Maria Carmela ... contadina ... figlia di Michele",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    }
+   ]
   },
   {
    "id": "images-index-michele-antonio-belfiore-1884",
@@ -1467,14 +1950,54 @@
   {
    "id": "images-birth-michele-1884-act440",
    "file": "images/birth-michele-1884-act440.jpg",
-   "bakedHighlight": true,
-   "highlightNote": "Boxes are painted into this picture, so no overlay is drawn on it; regions will be placed on a clean copy when one replaces it."
+   "replaces": "e56add5786",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Birth act no. 440, 17 December 1884: Michele Antonio Belfiore",
+     "region": {
+      "type": "rect",
+      "x": 0.1261,
+      "y": 0.652,
+      "w": 0.7883,
+      "h": 0.3363
+     },
+     "supports": {
+      "personId": "michael-belfiore"
+     },
+     "transcription": "Atto di nascita no. 440, 17 December 1884",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    }
+   ]
   },
   {
    "id": "images-birth-michele-1884-act440-witnesses",
    "file": "images/birth-michele-1884-act440-witnesses.jpg",
-   "bakedHighlight": true,
-   "highlightNote": "Boxes are painted into this picture, so no overlay is drawn on it; regions will be placed on a clean copy when one replaces it."
+   "replaces": "ae38d953cc",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Witnesses of act 440: Antonia Circelli and Antonio Popolillo",
+     "region": {
+      "type": "rect",
+      "x": 0.1061,
+      "y": 0.1319,
+      "w": 0.4583,
+      "h": 0.1162
+     },
+     "supports": {
+      "personId": "michael-belfiore"
+     },
+     "transcription": "testimoni Antonia Circelli e Antonio Popolillo",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    }
+   ]
   },
   {
    "id": "images-nj-death-index-1994-joseph-c-belfiore",
@@ -1776,8 +2299,85 @@
   {
    "id": "images-birth-antonia-circelli-1851-act13",
    "file": "images/birth-antonia-circelli-1851-act13.jpg",
-   "bakedHighlight": true,
-   "highlightNote": "Boxes are painted into this picture, so no overlay is drawn on it; regions will be placed on a clean copy when one replaces it."
+   "replaces": "15da4beff0",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Date: 18 January 1851, act 13",
+     "region": {
+      "type": "rect",
+      "x": 0.5028,
+      "y": 0.1239,
+      "w": 0.2472,
+      "h": 0.0537
+     },
+     "supports": {
+      "personId": "antonia-circelli"
+     },
+     "transcription": "L'anno mille ottocento cinquantuno il di Diciotto del mese di Gennaro",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h2",
+     "label": "Declarant: Giuseppe Circelli, son of Donato, 24, contadino",
+     "region": {
+      "type": "rect",
+      "x": 0.5028,
+      "y": 0.2353,
+      "w": 0.2472,
+      "h": 0.1197
+     },
+     "supports": {
+      "personId": "giuseppe-circelli"
+     },
+     "transcription": "e comparso Giuseppe Circelli fu Donato di anni ventiquattro di professione contadino",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h3",
+     "label": "A female child, born of Margarita Mansolino, his wife",
+     "region": {
+      "type": "rect",
+      "x": 0.5028,
+      "y": 0.3782,
+      "w": 0.2472,
+      "h": 0.1833
+     },
+     "supports": {
+      "personId": "antonia-circelli"
+     },
+     "transcription": "una femmina ... nata da esso dichiarante e da Margarita Mansolino sua moglie legittima",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h4",
+     "label": "The name given: Antonia",
+     "region": {
+      "type": "rect",
+      "x": 0.5028,
+      "y": 0.7556,
+      "w": 0.1361,
+      "h": 0.0372
+     },
+     "supports": {
+      "personId": "antonia-circelli"
+     },
+     "transcription": "il nome di Antonia",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    }
+   ]
   },
   {
    "id": "images-birth-circelli-twins-1860-a",
@@ -1987,33 +2587,33 @@
   {
    "id": "images-nysdi-1947-patrick-j-hennessy",
    "file": "images/nysdi-1947-patrick-j-hennessy.jpg",
+   "replaces": "9a5f758c75",
    "highlights": [
     {
      "id": "h1",
      "label": "Patrick J. Hennessy, 27 Jun 1947, New Rochelle, age 70, certificate 38983",
      "region": {
       "type": "rect",
-      "x": 0.0157,
-      "y": 0.5366,
-      "w": 0.9693,
-      "h": 0.3008
+      "x": 0.0,
+      "y": 0.431,
+      "w": 1.0,
+      "h": 0.2672
      },
      "supports": {
       "personId": "patrick-hennessy"
      },
-     "transcription": "PATRICK J HENNESSY 70 27 Jun 1947 New Rochelle 38983",
+     "transcription": "PATRICK J HENNESSY N ROCHELLE 70Y 6 27 38983",
      "verification": "verified",
      "locatedBy": "stuart",
      "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
-     "method": "placed by reading the page, then crop checked against the contact sheet"
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
     }
-   ],
-   "bakedHighlight": true,
-   "highlightNote": "Boxes are painted into this picture; the regions record where they are. Needs a clean file before any overlay is drawn."
+   ]
   },
   {
    "id": "images-nysdi-1925-1956-hennessy-new-rochelle",
    "file": "images/nysdi-1925-1956-hennessy-new-rochelle.jpg",
+   "replaces": "e0051f4389",
    "highlights": [
     {
      "id": "h1",
@@ -2021,9 +2621,9 @@
      "region": {
       "type": "rect",
       "x": 0.0165,
-      "y": 0.4508,
+      "y": 0.4488,
       "w": 0.9681,
-      "h": 0.061
+      "h": 0.063
      },
      "supports": {
       "personId": "joseph-hennessy-1898"
@@ -2032,11 +2632,28 @@
      "verification": "verified",
      "locatedBy": "stuart",
      "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
-     "method": "placed by reading the page, then crop checked against the contact sheet"
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h2",
+     "label": "Patrick J. Hennessy, 27 Jun 1947, age 70, certificate 38983",
+     "region": {
+      "type": "rect",
+      "x": 0.0165,
+      "y": 0.7795,
+      "w": 0.9681,
+      "h": 0.0669
+     },
+     "supports": {
+      "personId": "patrick-hennessy"
+     },
+     "transcription": "PATRICK J HENNESSY 70 27 Jun 1947 New Rochelle 38983",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
     }
-   ],
-   "bakedHighlight": true,
-   "highlightNote": "Boxes are painted into this picture; the regions record where they are. Needs a clean file before any overlay is drawn."
+   ]
   },
   {
    "id": "images-attodi-nascita-maria-circelli-marriage-certificate",
@@ -2055,8 +2672,9 @@
   {
    "id": "images-marriage-index-1922-kathryn-hennessy",
    "file": "images/marriage-index-1922-kathryn-hennessy.jpg",
-   "bakedHighlight": true,
-   "highlightNote": "Boxes are painted into this picture, so no overlay is drawn on it; regions will be placed on a clean copy when one replaces it."
+   "replaces": "b7b0334534",
+   "highlightsNeeded": false,
+   "highlightNote": "Index crop for a possible lead: Kathryn Hennessy (19 Sep 1922, New Rochelle, certificate 31341) is not on the tree yet, so there is no person to attach a region to"
   },
   {
    "id": "images-michael-kirtus-belfiore-registration-card",
@@ -2184,8 +2802,85 @@
   {
    "id": "images-michael-belfiore-obituary-1952",
    "file": "images/michael-belfiore-obituary-1952.jpg",
-   "bakedHighlight": true,
-   "highlightNote": "Boxes are painted into this picture, so no overlay is drawn on it; regions will be placed on a clean copy when one replaces it."
+   "replaces": "07a6ae9c88",
+   "highlights": [
+    {
+     "id": "h1",
+     "label": "Michael Belfiore, painter, 46 Mechanic Street, died yesterday, aged 68",
+     "region": {
+      "type": "rect",
+      "x": 0.0947,
+      "y": 0.0562,
+      "w": 0.3977,
+      "h": 0.189
+     },
+     "supports": {
+      "personId": "michael-belfiore"
+     },
+     "transcription": "Michael Belfiore, a painter, of 46 Mechanic Street, died yesterday in New Rochelle Hospital after a long illness. He was sixty-eight.",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h2",
+     "label": "Born in Italy, 15 Dec 1884, son of Anthony and Maria Circelli Belfiore",
+     "region": {
+      "type": "rect",
+      "x": 0.0947,
+      "y": 0.2533,
+      "w": 0.3977,
+      "h": 0.1757
+     },
+     "supports": {
+      "personId": "michael-belfiore"
+     },
+     "transcription": "Born in Italy, Dec. 15, 1884, son of the late Anthony and Maria Circelli Belfiore, he had been a resident of New Rochelle for 58 years.",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h3",
+     "label": "Survivors: his wife Frances Tower, a daughter, two sons",
+     "region": {
+      "type": "rect",
+      "x": 0.0947,
+      "y": 0.7048,
+      "w": 0.3977,
+      "h": 0.1788
+     },
+     "supports": {
+      "personId": "michael-belfiore"
+     },
+     "transcription": "Besides his wife, the former Frances Tower, he is survived by a daughter, Mrs. Joseph Racine of Yonkers; two sons, Joseph A. of New Rochelle and Edward J. Bel-",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    },
+    {
+     "id": "h4",
+     "label": "Survivors: brothers Frank, Joseph and Sammy; five sisters; three grandchildren",
+     "region": {
+      "type": "rect",
+      "x": 0.4962,
+      "y": 0.0562,
+      "w": 0.4129,
+      "h": 0.3575
+     },
+     "supports": {
+      "personId": "michael-belfiore"
+     },
+     "transcription": "brothers, Frank and Joseph of Detroit, and Sammy of Daytona Beach, Fla.; five sisters ... and three grandchildren",
+     "verification": "verified",
+     "locatedBy": "stuart",
+     "verifiedBy": "Stuart (Italian research bot), on the owner's instruction to place and check highlights; owner approves by merging",
+     "method": "placed by reading the clean file, then crop checked against the contact sheet"
+    }
+   ]
   },
   {
    "id": "images-hennessy-marriage-1946-patrick",
