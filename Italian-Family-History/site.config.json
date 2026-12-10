@@ -291,6 +291,7 @@
   "exclude": []
  },
  "map": {
+  "followBar": true,
   "home": {
    "name": "New Rochelle and New York",
    "bounds": [
