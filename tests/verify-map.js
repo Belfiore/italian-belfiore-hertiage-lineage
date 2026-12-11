@@ -193,7 +193,8 @@ function serve() {
     const tray = await page.evaluate(() => ({ shown: !document.getElementById('tray').hidden, n: document.querySelectorAll('#trayList li').length }));
     check(tray.shown && tray.n > 0, `"Not yet on the map" lists events with no place (${tray.n})`);
     await page.keyboard.press('Escape'); await page.waitForTimeout(300);
-    await page.click('#listOpen'); await page.waitForTimeout(400);
+    // with the follow bar, "View as list" shows only while focused, so open it as a keyboard user does
+    await page.focus('#listOpen'); await page.keyboard.press('Enter'); await page.waitForTimeout(400);
     const list = await page.evaluate(() => document.getElementById('listView').innerText);
     const listMissing = drawable.filter(id => !list.includes(PL[id].name));
     check(!listMissing.length, 'the list view names every place', listMissing.join(', '));
