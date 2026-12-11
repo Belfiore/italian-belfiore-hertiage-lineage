@@ -87,7 +87,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 41.409303,
+    "targetLng": 15.015241,
+    "panoLat": 41.409236,
+    "panoLng": 15.015045,
+    "heading": 65,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2020-05",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 18 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [],
    "country_de": "Italien",
@@ -126,7 +137,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 41.409107,
+    "targetLng": 15.014757,
+    "panoLat": 41.409196,
+    "panoLng": 15.014729,
+    "heading": 167,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2024-06",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 10 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [],
    "country_de": "Italien",
@@ -438,7 +460,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 40.841284,
+    "targetLng": 14.289644,
+    "panoLat": 40.841307,
+    "panoLng": 14.289669,
+    "heading": 220,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2026-06",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 3 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -1640,7 +1673,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 41.409692,
+    "targetLng": 15.015343,
+    "panoLat": 41.409699,
+    "panoLng": 15.015206,
+    "heading": 94,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2024-06",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 11 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -1875,7 +1919,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 40.913416,
+    "targetLng": -73.778884,
+    "panoLat": 40.91334,
+    "panoLng": -73.778891,
+    "heading": 4,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2026-07",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 8 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -1941,7 +1996,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 29.22515,
+    "targetLng": -81.011676,
+    "panoLat": 29.225118,
+    "panoLng": -81.011766,
+    "heading": 68,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2025-02",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 9 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -2071,7 +2137,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 42.389457,
+    "targetLng": -82.921414,
+    "panoLat": 42.389475,
+    "panoLng": -82.921419,
+    "heading": null,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2026-07",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 2 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -2136,7 +2213,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 40.90938,
+    "targetLng": -73.781549,
+    "panoLat": 40.909328,
+    "panoLng": -73.781593,
+    "heading": 33,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2026-09",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 7 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -2215,7 +2303,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 40.922381,
+    "targetLng": -73.793694,
+    "panoLat": 40.922242,
+    "panoLng": -73.793604,
+    "heading": 334,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2022-01",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 17 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -2281,7 +2380,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 29.208512,
+    "targetLng": -80.99909,
+    "panoLat": 29.208501,
+    "panoLng": -80.999186,
+    "heading": 83,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2025-11",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 9 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -2345,7 +2455,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 40.91957,
+    "targetLng": -73.790646,
+    "panoLat": 40.919598,
+    "panoLng": -73.790597,
+    "heading": 233,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2026-09",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 5 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -2409,7 +2530,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 42.401682,
+    "targetLng": -82.901223,
+    "panoLat": 42.401627,
+    "panoLng": -82.901282,
+    "heading": 38,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2026-07",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 8 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -2474,7 +2606,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 41.182582,
+    "targetLng": -73.177073,
+    "panoLat": 41.182649,
+    "panoLng": -73.177017,
+    "heading": 212,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2026-07",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 9 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -2606,7 +2749,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 29.239017,
+    "targetLng": -81.019783,
+    "panoLat": 29.238851,
+    "panoLng": -81.0197,
+    "heading": 336,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2025-02",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 20 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -2694,7 +2848,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 40.947798,
+    "targetLng": -73.875195,
+    "panoLat": 40.947652,
+    "panoLng": -73.875118,
+    "heading": 338,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2024-06",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 17 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -2775,7 +2940,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 42.546578,
+    "targetLng": -83.216662,
+    "panoLat": 42.546579,
+    "panoLng": -83.216583,
+    "heading": 269,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2018-11",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 6 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -2956,7 +3132,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 42.40307,
+    "targetLng": -82.905377,
+    "panoLat": 42.403006,
+    "panoLng": -82.905422,
+    "heading": 27,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2007-10",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 8 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -3187,7 +3374,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 29.234132,
+    "targetLng": -81.015878,
+    "panoLat": 29.234152,
+    "panoLng": -81.015718,
+    "heading": 262,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2025-02",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 16 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -3252,7 +3450,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 41.182892,
+    "targetLng": -73.176508,
+    "panoLat": 41.182856,
+    "panoLng": -73.176402,
+    "heading": 294,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2026-07",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 10 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -3319,7 +3528,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 40.923165,
+    "targetLng": -73.77484,
+    "panoLat": 40.923218,
+    "panoLng": -73.774945,
+    "heading": 124,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2022-05",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 11 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -3397,7 +3617,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 41.780502,
+    "targetLng": -72.697273,
+    "panoLat": 41.780433,
+    "panoLng": -72.69699,
+    "heading": 288,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2024-07",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 25 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -3504,7 +3735,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 40.918448,
+    "targetLng": -73.788509,
+    "panoLat": 40.918424,
+    "panoLng": -73.788605,
+    "heading": 72,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2026-09",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 8 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -3658,7 +3900,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 40.911,
+    "targetLng": -73.783,
+    "panoLat": 40.910937,
+    "panoLng": -73.782896,
+    "heading": 309,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2026-09",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 11 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -3726,7 +3979,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 40.920458,
+    "targetLng": -73.775246,
+    "panoLat": 40.920497,
+    "panoLng": -73.775341,
+    "heading": 118,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2018-09",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 9 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -3793,7 +4057,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 40.920495,
+    "targetLng": -73.789734,
+    "panoLat": 40.920739,
+    "panoLng": -73.789828,
+    "heading": 164,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2026-09",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 28 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -3911,7 +4186,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 40.918707,
+    "targetLng": -73.786771,
+    "panoLat": 40.918779,
+    "panoLng": -73.786519,
+    "heading": 249,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2026-10",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 23 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -3982,7 +4268,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 40.920133,
+    "targetLng": -73.789312,
+    "panoLat": 40.920117,
+    "panoLng": -73.789175,
+    "heading": 279,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2026-09",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 12 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -4055,7 +4352,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 40.92014,
+    "targetLng": -73.789315,
+    "panoLat": 40.920204,
+    "panoLng": -73.789204,
+    "heading": 233,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2026-09",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 12 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -4142,7 +4450,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 40.926266,
+    "targetLng": -73.772811,
+    "panoLat": 40.926259,
+    "panoLng": -73.772681,
+    "heading": 274,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2026-09",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 11 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -4285,7 +4604,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 40.951616,
+    "targetLng": -73.869139,
+    "panoLat": 40.951456,
+    "panoLng": -73.869189,
+    "heading": 13,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2022-01",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 18 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -4625,7 +4955,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 40.906025,
+    "targetLng": -73.783293,
+    "panoLat": 40.906077,
+    "panoLng": -73.783153,
+    "heading": 244,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2025-08",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 13 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [],
    "country_de": "Vereinigte Staaten",
@@ -5105,7 +5446,7 @@
    "historicMap": null,
    "images": [],
    "streetView": null,
-   "streetViewReason": null,
+   "streetViewReason": "No Street View coverage near this place (checked 10 December 2026).",
    "events": [
     {
      "id": "pe-country-club-of-detroit-worked-joe-belfore",
@@ -5328,7 +5669,7 @@
    "historicMap": null,
    "images": [],
    "streetView": null,
-   "streetViewReason": null,
+   "streetViewReason": "No Street View coverage near this place (checked 10 December 2026).",
    "events": [
     {
      "id": "pe-daytona-beach-country-club-worked-sammy-belfore",
@@ -6164,7 +6505,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 29.200103,
+    "targetLng": -81.057347,
+    "panoLat": 29.200073,
+    "panoLng": -81.057357,
+    "heading": 17,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2025-03",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 3 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -6550,7 +6902,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 40.902357,
+    "targetLng": -73.794248,
+    "panoLat": 40.90246,
+    "panoLng": -73.794253,
+    "heading": 178,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2026-10",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 11 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -7160,7 +7523,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 40.88744,
+    "targetLng": -73.904315,
+    "panoLat": 40.887602,
+    "panoLng": -73.9041,
+    "heading": 225,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2026-08",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 26 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -7852,7 +8226,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 40.929891,
+    "targetLng": -73.794478,
+    "panoLat": 40.930461,
+    "panoLng": -73.794625,
+    "heading": 169,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2026-07",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 65 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -7918,7 +8303,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 40.913144,
+    "targetLng": -73.788059,
+    "panoLat": 40.913034,
+    "panoLng": -73.788589,
+    "heading": 75,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2026-07",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 46 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -9904,7 +10300,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 29.240937,
+    "targetLng": -81.02073,
+    "panoLat": 29.240394,
+    "panoLng": -81.020879,
+    "heading": 13,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2025-11",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 62 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -10033,7 +10440,7 @@
    "historicMap": null,
    "images": [],
    "streetView": null,
-   "streetViewReason": null,
+   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2500 metres. The panel offers the Then and Today maps instead.",
    "events": [
     {
      "id": "pe-port-of-new-york-sailed-leonardantonio-belfiore",
@@ -10473,7 +10880,7 @@
    "historicMap": null,
    "images": [],
    "streetView": null,
-   "streetViewReason": null,
+   "streetViewReason": "No Street View coverage near this place (checked 10 December 2026).",
    "events": [
     {
      "id": "pe-ridgeview-country-club-worked-sammy-belfore",
@@ -10539,7 +10946,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 41.32596,
+    "targetLng": -74.187267,
+    "panoLat": 41.32602,
+    "panoLng": -74.186963,
+    "heading": 255,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2025-05",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 26 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [],
    "country_de": "Vereinigte Staaten",
@@ -10576,7 +10994,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 29.232197,
+    "targetLng": -81.021248,
+    "panoLat": 29.232144,
+    "panoLng": -81.021273,
+    "heading": 22,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2025-03",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 6 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -10697,7 +11126,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 41.327264,
+    "targetLng": -72.065608,
+    "panoLat": 41.326914,
+    "panoLng": -72.065583,
+    "heading": 357,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2025-05",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 39 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -10763,7 +11203,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 35.944665,
+    "targetLng": -114.8482,
+    "panoLat": 35.944602,
+    "panoLng": -114.847882,
+    "heading": 284,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2013-06",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 30 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -10829,7 +11280,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 40.909551,
+    "targetLng": -73.797479,
+    "panoLat": 40.909639,
+    "panoLng": -73.797232,
+    "heading": 245,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2026-07",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 23 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [],
    "country_de": "Vereinigte Staaten",
@@ -11237,7 +11699,7 @@
    "historicMap": null,
    "images": [],
    "streetView": null,
-   "streetViewReason": null,
+   "streetViewReason": "No Street View coverage near this place (checked 10 December 2026).",
    "events": [
     {
      "id": "pe-wright-patterson-served-joseph-f-racine",
@@ -11301,7 +11763,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 40.943034,
+    "targetLng": -73.794753,
+    "panoLat": 40.942988,
+    "panoLng": -73.794797,
+    "heading": 36,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2026-09",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 6 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
@@ -11754,7 +12227,7 @@
    "historicMap": null,
    "images": [],
    "streetView": null,
-   "streetViewReason": null,
+   "streetViewReason": "No Street View coverage near this place (checked 10 December 2026).",
    "events": [
     {
      "id": "pe-saginaw-country-club-joe-belfore-1934",
@@ -11821,7 +12294,7 @@
    "historicMap": null,
    "images": [],
    "streetView": null,
-   "streetViewReason": null,
+   "streetViewReason": "No Street View coverage near this place (checked 10 December 2026).",
    "events": [
     {
      "id": "pe-sunningdale-country-club-worked-joe-belfore",
@@ -11890,7 +12363,7 @@
    "historicMap": null,
    "images": [],
    "streetView": null,
-   "streetViewReason": null,
+   "streetViewReason": "No Street View coverage near this place (checked 10 December 2026).",
    "events": [
     {
      "id": "pe-calverton-national-cemetery-buried-joseph-belfiore",
@@ -11954,7 +12427,18 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": null,
+   "streetView": {
+    "targetLat": 40.9133381,
+    "targetLng": -73.7762913,
+    "panoLat": 40.913441,
+    "panoLng": -73.776308,
+    "heading": 173,
+    "pitch": 5,
+    "fov": 80,
+    "checked": false,
+    "captureDate": "2018-09",
+    "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 11 m from the place; heading from the panorama to the place. Not yet checked by eye."
+   },
    "streetViewReason": null,
    "events": [
     {
