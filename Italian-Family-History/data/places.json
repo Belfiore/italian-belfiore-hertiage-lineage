@@ -186,17 +186,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 42.638426,
-    "targetLng": 12.674297,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -321,17 +311,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 41.409854,
-    "targetLng": 15.015397,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -634,17 +614,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 41.409854,
-    "targetLng": 15.015397,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -1606,17 +1576,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 41.409854,
-    "targetLng": 15.015397,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -1825,17 +1785,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 52.760388,
-    "targetLng": -7.28723,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -1902,17 +1852,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 52.56871,
-    "targetLng": -7.188983,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -2133,17 +2073,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 40.911539,
-    "targetLng": -73.782636,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -2751,17 +2681,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 40.911539,
-    "targetLng": -73.782636,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -3148,17 +3068,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 40.911539,
-    "targetLng": -73.782636,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -3298,17 +3208,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 42.443562,
-    "targetLng": -82.906951,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -3375,17 +3275,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 40.915366,
-    "targetLng": -73.76189,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -4650,17 +4540,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 40.911539,
-    "targetLng": -73.782636,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -4812,17 +4692,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 26.590902,
-    "targetLng": -80.100876,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -4885,17 +4755,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 40.695655,
-    "targetLng": -73.325675,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -4958,17 +4818,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 40.930214,
-    "targetLng": -73.889856,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -5035,17 +4885,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 42.546701,
-    "targetLng": -83.211319,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -5165,17 +5005,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 41.179269,
-    "targetLng": -73.188786,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -5240,17 +5070,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 42.546701,
-    "targetLng": -83.211319,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -5313,17 +5133,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 29.210815,
-    "targetLng": -81.022833,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -5385,17 +5195,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 40.900057,
-    "targetLng": -73.79741,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -5485,17 +5285,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 41.65002,
-    "targetLng": -72.734216,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -5655,18 +5445,8 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 42.417406,
-    "targetLng": -82.898748,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
-   "streetViewReason": null,
+   "streetView": null,
+   "streetViewReason": "No Street View coverage near this place (checked 10 December 2026).",
    "events": [
     {
      "id": "pe-country-club-of-detroit-worked-joe-belfore",
@@ -5821,17 +5601,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 40.905582,
-    "targetLng": -73.77177,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -5898,18 +5668,8 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 29.187206,
-    "targetLng": -81.017174,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
-   "streetViewReason": null,
+   "streetView": null,
+   "streetViewReason": "No Street View coverage near this place (checked 10 December 2026).",
    "events": [
     {
      "id": "pe-daytona-beach-country-club-worked-sammy-belfore",
@@ -5976,17 +5736,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 29.210815,
-    "targetLng": -81.022833,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -6206,17 +5956,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 29.210815,
-    "targetLng": -81.022833,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -6309,17 +6049,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 40.948731,
-    "targetLng": -73.733142,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -6386,17 +6116,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 42.331551,
-    "targetLng": -83.04664,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -6463,17 +6183,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 46.783829,
-    "targetLng": -92.105268,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -6560,17 +6270,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 41.761226,
-    "targetLng": -72.742083,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -6647,17 +6347,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 42.386148,
-    "targetLng": -82.911859,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -6721,17 +6411,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 42.386148,
-    "targetLng": -82.911859,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -6901,17 +6581,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 41.766162,
-    "targetLng": -72.673273,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -7162,17 +6832,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 26.011201,
-    "targetLng": -80.14949,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -7799,17 +7459,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 42.37369,
-    "targetLng": -82.96131,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -7946,17 +7596,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 43.621195,
-    "targetLng": -84.682435,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -8026,17 +7666,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 40.724444,
-    "targetLng": -74.306907,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -8098,17 +7728,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 45.989659,
-    "targetLng": -94.611329,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -8174,17 +7794,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 41.330477,
-    "targetLng": -74.186635,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -8271,17 +7881,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 40.798799,
-    "targetLng": -74.520847,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -8344,17 +7944,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 28.801497,
-    "targetLng": -81.533047,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -8421,17 +8011,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 40.075738,
-    "targetLng": -74.404162,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -8580,17 +8160,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 41.355619,
-    "targetLng": -72.09978,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -8809,17 +8379,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 40.911539,
-    "targetLng": -73.782636,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -10211,17 +9771,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 40.712728,
-    "targetLng": -74.006015,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -10536,17 +10086,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 41.697878,
-    "targetLng": -72.723706,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -10609,17 +10149,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 40.92727,
-    "targetLng": -73.789313,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -10683,17 +10213,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 29.285413,
-    "targetLng": -81.055792,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -10854,17 +10374,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 41.001764,
-    "targetLng": -73.665683,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -10929,18 +10439,8 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 40.698594,
-    "targetLng": -74.042013,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
-   "streetViewReason": null,
+   "streetView": null,
+   "streetViewReason": "Not precise enough for Street View: the place is known only to within about 2500 metres. The panel offers the Then and Today maps instead.",
    "events": [
     {
      "id": "pe-port-of-new-york-sailed-leonardantonio-belfiore",
@@ -11115,17 +10615,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 40.915366,
-    "targetLng": -73.76189,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -11273,17 +10763,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 40.349695,
-    "targetLng": -74.659738,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -11399,18 +10879,8 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 46.847733,
-    "targetLng": -92.105925,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
-   "streetViewReason": null,
+   "streetView": null,
+   "streetViewReason": "No Street View coverage near this place (checked 10 December 2026).",
    "events": [
     {
      "id": "pe-ridgeview-country-club-worked-sammy-belfore",
@@ -11858,17 +11328,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 40.695655,
-    "targetLng": -73.325675,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -11930,17 +11390,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 41.176314,
-    "targetLng": -73.790755,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -12058,17 +11508,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 41.714267,
-    "targetLng": -72.652592,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -12131,17 +11571,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 41.033986,
-    "targetLng": -73.76291,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -12203,17 +11633,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 37.796515,
-    "targetLng": -80.297573,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -12278,18 +11698,8 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 39.821905,
-    "targetLng": -84.049589,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
-   "streetViewReason": null,
+   "streetView": null,
+   "streetViewReason": "No Street View coverage near this place (checked 10 December 2026).",
    "events": [
     {
      "id": "pe-wright-patterson-served-joseph-f-racine",
@@ -12462,17 +11872,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 40.941488,
-    "targetLng": -73.799022,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -12567,17 +11967,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 40.93121,
-    "targetLng": -73.898747,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -12766,17 +12156,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 41.412689,
-    "targetLng": 15.018271,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -12846,18 +12226,8 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 43.417227,
-    "targetLng": -84.001285,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
-   "streetViewReason": null,
+   "streetView": null,
+   "streetViewReason": "No Street View coverage near this place (checked 10 December 2026).",
    "events": [
     {
      "id": "pe-saginaw-country-club-joe-belfore-1934",
@@ -12923,18 +12293,8 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 41.0105687,
-    "targetLng": -73.8197824,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
-   "streetViewReason": null,
+   "streetView": null,
+   "streetViewReason": "No Street View coverage near this place (checked 10 December 2026).",
    "events": [
     {
      "id": "pe-sunningdale-country-club-worked-joe-belfore",
@@ -13002,18 +12362,8 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 40.9317465,
-    "targetLng": -72.8143565,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
-   "streetViewReason": null,
+   "streetView": null,
+   "streetViewReason": "No Street View coverage near this place (checked 10 December 2026).",
    "events": [
     {
      "id": "pe-calverton-national-cemetery-buried-joseph-belfiore",
@@ -13155,17 +12505,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 41.28,
-    "targetLng": -73.87,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -13228,17 +12568,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 41.0461704,
-    "targetLng": -73.7900977,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
@@ -13304,17 +12634,7 @@
    "boundary": null,
    "historicMap": null,
    "images": [],
-   "streetView": {
-    "targetLat": 36.9775016,
-    "targetLng": -76.42977,
-    "panoLat": null,
-    "panoLng": null,
-    "heading": null,
-    "pitch": 5,
-    "fov": 80,
-    "checked": false,
-    "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
-   },
+   "streetView": null,
    "streetViewReason": null,
    "events": [
     {
