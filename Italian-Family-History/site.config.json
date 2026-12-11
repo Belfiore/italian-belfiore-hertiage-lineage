@@ -308,7 +308,7 @@
    ],
    "name_de": "New Rochelle und New York"
   },
-  "historicMaps": null,
+  "historicMaps": "vintage",
   "branches": [
    {
     "id": "belfiore",
