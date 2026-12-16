@@ -1618,6 +1618,182 @@
    "image": "images/joseph-donofrio-portrait-familysearch.jpg",
    "imageAlt": "Studio portrait of Joseph D'Onofrio",
    "imageAlt_de": "Atelierporträt von Joseph D'Onofrio"
+  },
+  {
+   "id": "photo-2026-12-16-sammy-golf-swing",
+   "covers": [
+    "photo:sammy-belfore:3ccb6754d4"
+   ],
+   "personIds": [
+    "sammy-belfore"
+   ],
+   "placeIds": [],
+   "found": "2026-12-16",
+   "findType": "photo",
+   "headline": "A family photograph shows Sammy Belfore on a golf course, in the follow-through of a swing, and it is now his profile picture.",
+   "headline_de": "Ein Familienfoto zeigt Sammy Belfore auf einem Golfplatz im Ausschwung, und es ist nun sein Profilbild.",
+   "foundBy": "Sebastian",
+   "source": {
+    "text": "Family collection, shared by Sebastian, 16 December 2026",
+    "text_de": "Familiensammlung, geteilt von Sebastian, 16. Dezember 2026"
+   },
+   "sourceId": "sammy-golf-swing-photo",
+   "confidence": "family tradition",
+   "image": "images/sammy-belfore-golf-swing.jpg",
+   "imageAlt": "Sammy Belfore on a golf course, club high in the follow-through.",
+   "imageAlt_de": "Sammy Belfore auf einem Golfplatz, der Schläger hoch im Ausschwung.",
+   "changeNote": "Sammy's profile picture is now this golf photograph.",
+   "changeNote_de": "Sammys Profilbild ist nun dieses Golffoto."
+  },
+  {
+   "id": "photo-2026-12-16-sam-june-1916-postcard",
+   "covers": [
+    "photo:sammy-belfore:76a018d59d"
+   ],
+   "personIds": [
+    "sammy-belfore"
+   ],
+   "placeIds": [],
+   "found": "2026-12-16",
+   "findType": "photo",
+   "headline": "A studio portrait, identified by the family as Sam's June 1916 postcard to his mother Maria, is now on Sammy's page.",
+   "headline_de": "Ein Atelierporträt, von der Familie als Sams Postkarte vom Juni 1916 an seine Mutter Maria erkannt, steht nun auf Sammys Seite.",
+   "foundBy": "Sebastian",
+   "source": {
+    "text": "Family collection, shared by Sebastian, 16 December 2026",
+    "text_de": "Familiensammlung, geteilt von Sebastian, 16. Dezember 2026"
+   },
+   "sourceId": "sam-june-1916-postcard",
+   "confidence": "family tradition",
+   "image": "images/sam-belfiore-june-1916-postcard-portrait.jpg",
+   "imageAlt": "Studio portrait of young Sam Belfiore, seated, one hand at his chin.",
+   "imageAlt_de": "Atelierporträt des jungen Sam Belfiore, sitzend, eine Hand am Kinn."
+  },
+  {
+   "id": "photo-2026-12-16-michael-miami-front",
+   "covers": [
+    "photo:michael-belfiore:84201daabb"
+   ],
+   "personIds": [
+    "michael-belfiore"
+   ],
+   "placeIds": [],
+   "found": "2026-12-16",
+   "findType": "photo",
+   "headline": "A real-photo postcard from Hardie's Casino, Miami Beach, about 1925, shows Michael Belfiore, the dark-haired man on the left, and it is now his profile picture.",
+   "headline_de": "Eine Echtfoto-Postkarte aus Hardie's Casino, Miami Beach, etwa 1925, zeigt Michael Belfiore, den dunkelhaarigen Mann links, und sie ist nun sein Profilbild.",
+   "foundBy": "Sebastian",
+   "source": {
+    "text": "Family collection, shared by Sebastian, 16 December 2026",
+    "text_de": "Familiensammlung, geteilt von Sebastian, 16. Dezember 2026"
+   },
+   "sourceId": "michael-miami-beach-1925-front",
+   "confidence": "family tradition",
+   "image": "images/michael-belfiore-miami-beach-postcard-front.jpg",
+   "imageAlt": "Miami Beach postcard. Michael Belfiore is the dark-haired man seated on the left.",
+   "imageAlt_de": "Postkarte aus Miami Beach. Michael Belfiore ist der dunkelhaarige Mann, der links sitzt.",
+   "changeNote": "Sebastian confirmed the dark-haired man on the left is Michael.",
+   "changeNote_de": "Sebastian hat bestätigt, dass der dunkelhaarige Mann links Michael ist."
+  },
+  {
+   "id": "photo-2026-12-16-michael-miami-back",
+   "covers": [
+    "document:michael-belfiore:9f0ae90b4b"
+   ],
+   "personIds": [
+    "michael-belfiore"
+   ],
+   "placeIds": [],
+   "found": "2026-12-16",
+   "findType": "record",
+   "headline": "The back of Michael's Miami Beach postcard is signed M. Belfiore and names H. H. Duncker, cameraman at Hardie's Casino.",
+   "headline_de": "Die Rückseite von Michaels Postkarte aus Miami Beach ist mit M. Belfiore unterschrieben und nennt H. H. Duncker, Cameraman in Hardie's Casino.",
+   "foundBy": "Sebastian",
+   "source": {
+    "text": "Family collection, shared by Sebastian, 16 December 2026",
+    "text_de": "Familiensammlung, geteilt von Sebastian, 16. Dezember 2026"
+   },
+   "sourceId": "michael-miami-beach-1925-back",
+   "confidence": "family tradition",
+   "image": "images/michael-belfiore-miami-beach-postcard-back.jpg",
+   "imageAlt": "Handwritten back of the Hardie's Casino postcard, signed M. Belfiore.",
+   "imageAlt_de": "Handschriftliche Rückseite der Postkarte aus Hardie's Casino, unterschrieben M. Belfiore."
+  },
+  {
+   "id": "photo-2026-12-16-maria-grandma-street",
+   "covers": [
+    "photo:maria-donata-circelli:cdf7d98317"
+   ],
+   "personIds": [
+    "maria-donata-circelli"
+   ],
+   "placeIds": [],
+   "found": "2026-12-16",
+   "findType": "photo",
+   "headline": "A street photograph labeled Grandma, with a dog beside her, is identified by the family as Maria Donata Circelli.",
+   "headline_de": "Ein Straßenfoto, mit Grandma beschriftet, mit einem Hund neben ihr, wird von der Familie als Maria Donata Circelli erkannt.",
+   "foundBy": "Sebastian",
+   "source": {
+    "text": "Family collection, shared by Sebastian, 16 December 2026",
+    "text_de": "Familiensammlung, geteilt von Sebastian, 16. Dezember 2026"
+   },
+   "sourceId": "maria-grandma-street-photo",
+   "confidence": "family tradition",
+   "image": "images/maria-circelli-grandma-street-photo.jpg",
+   "imageAlt": "Street photograph labeled Grandma, Maria Donata Circelli standing with a dog.",
+   "imageAlt_de": "Straßenfoto mit der Aufschrift Grandma, Maria Donata Circelli steht mit einem Hund."
+  },
+  {
+   "id": "photo-2026-12-16-frank-portrait",
+   "covers": [
+    "photo:frank-belfore:8bc6e11166"
+   ],
+   "personIds": [
+    "frank-belfore"
+   ],
+   "placeIds": [],
+   "found": "2026-12-16",
+   "findType": "photo",
+   "headline": "A studio portrait labeled Frank is Frank Belfore, the golfing brother, as Sebastian confirmed, and it is now his profile picture.",
+   "headline_de": "Ein Atelierporträt mit der Aufschrift Frank ist Frank Belfore, der Bruder, der Golf spielte, wie Sebastian bestätigt hat, und es ist nun sein Profilbild.",
+   "foundBy": "Sebastian",
+   "source": {
+    "text": "Family collection, shared by Sebastian, 16 December 2026",
+    "text_de": "Familiensammlung, geteilt von Sebastian, 16. Dezember 2026"
+   },
+   "sourceId": "frank-portrait",
+   "confidence": "family tradition",
+   "image": "images/frank-belfore-portrait.jpg",
+   "imageAlt": "Studio portrait of a young man, labeled Frank, confirmed as Frank Belfore.",
+   "imageAlt_de": "Atelierporträt eines jungen Mannes, beschriftet Frank, bestätigt als Frank Belfore.",
+   "changeNote": "Sebastian confirmed this portrait is Frank Belfore, the golfing brother.",
+   "changeNote_de": "Sebastian hat bestätigt, dass dieses Porträt Frank Belfore ist, der Bruder, der Golf spielte."
+  },
+  {
+   "id": "photo-2026-12-16-frank-portrait-back",
+   "covers": [
+    "document:frank-belfore:abbac5989b"
+   ],
+   "personIds": [
+    "frank-belfore"
+   ],
+   "placeIds": [],
+   "found": "2026-12-16",
+   "findType": "record",
+   "headline": "The back of Frank's portrait is a prize-winning studio card from San Severo, province of Foggia, printed by a Turin (Torino) card maker.",
+   "headline_de": "Die Rückseite von Franks Porträt ist eine preisgekrönte Atelierkarte aus San Severo, Provinz Foggia, gedruckt von einem Kartenmacher in Turin (Torino).",
+   "foundBy": "Sebastian",
+   "source": {
+    "text": "Family collection, shared by Sebastian, 16 December 2026",
+    "text_de": "Familiensammlung, geteilt von Sebastian, 16. Dezember 2026"
+   },
+   "sourceId": "frank-portrait-card-back",
+   "confidence": "family tradition",
+   "image": "images/frank-portrait-card-back-sansevero.jpg",
+   "imageAlt": "Back of Frank's portrait, a studio card printed Sansevero and Torino.",
+   "imageAlt_de": "Rückseite von Franks Porträt, eine Atelierkarte mit dem Aufdruck Sansevero und Torino.",
+   "changeNote": "Sebastian confirmed this San Severo card is the back of the Frank portrait.",
+   "changeNote_de": "Sebastian hat bestätigt, dass diese Karte aus San Severo die Rückseite des Frank-Porträts ist."
   }
  ]
 }
