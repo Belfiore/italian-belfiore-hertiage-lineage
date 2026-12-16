@@ -1794,6 +1794,30 @@
    "imageAlt_de": "Rückseite von Franks Porträt, eine Atelierkarte mit dem Aufdruck Sansevero und Torino.",
    "changeNote": "Sebastian confirmed this San Severo card is the back of the Frank portrait.",
    "changeNote_de": "Sebastian hat bestätigt, dass diese Karte aus San Severo die Rückseite des Frank-Porträts ist."
+  },
+  {
+   "id": "photo-2026-12-16-michael-beach",
+   "covers": [
+    "photo:michael-belfiore:82560894f2"
+   ],
+   "personIds": [
+    "michael-belfiore"
+   ],
+   "placeIds": [],
+   "found": "2026-12-16",
+   "findType": "photo",
+   "headline": "A family photograph shared by Sebastian shows a man standing in the sea, on a worn scalloped print.",
+   "headline_de": "Ein Familienfoto, geteilt von Sebastian, zeigt einen Mann, der im Meer steht, auf einem abgenutzten Abzug mit Bogenrand.",
+   "foundBy": "Sebastian",
+   "source": {
+    "text": "Family collection, shared by Sebastian, 16 December 2026",
+    "text_de": "Familiensammlung, geteilt von Sebastian, 16. Dezember 2026"
+   },
+   "sourceId": "michael-belfiore-beach",
+   "confidence": "family tradition",
+   "image": "images/michael-belfiore-beach.jpg",
+   "imageAlt": "A man standing in the sea, on a worn scalloped print.",
+   "imageAlt_de": "Ein Mann steht im Meer, auf einem abgenutzten Abzug mit Bogenrand."
   }
  ]
 }
