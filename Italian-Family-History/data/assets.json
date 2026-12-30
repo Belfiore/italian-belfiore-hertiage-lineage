@@ -3286,5 +3286,16 @@
    "highlightsNeeded": false,
    "highlightNote": "An Ancestry record page that lists the transcribed fields; it is not a scan of the original and has no line to mark"
   }
- ]
+ ],
+ "thumbs": {
+  "images/army-transport-princess-matoika-1918.jpg": "images/thumbs/army-transport-princess-matoika-1918.jpg",
+  "images/attodi-nascita-maria-circelli-marriage-certificate.png": "images/thumbs/attodi-nascita-maria-circelli-marriage-certificate.jpg",
+  "images/birth-cirelli-1855-act45.jpg": "images/thumbs/birth-cirelli-1855-act45.jpg",
+  "images/census-1910-elmer-bronx.jpg": "images/thumbs/census-1910-elmer-bronx.jpg",
+  "images/census-1920-towey-mechanic-street.jpg": "images/thumbs/census-1920-towey-mechanic-street.jpg",
+  "images/duca-di-genova-1909-page1.jpg": "images/thumbs/duca-di-genova-1909-page1.jpg",
+  "images/duca-di-genova-1909-page2.jpg": "images/thumbs/duca-di-genova-1909-page2.jpg",
+  "images/town-chiesa-annunziata.jpg": "images/thumbs/town-chiesa-annunziata.jpg",
+  "images/town-san-bartolomeo-main-street.jpg": "images/thumbs/town-san-bartolomeo-main-street.jpg"
+ }
 }

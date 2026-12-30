@@ -62,6 +62,20 @@
     "styles.css"
    ]
   },
+  "photos": {
+   "title": "Photos | Belfiore & Circelli",
+   "heading": "Photos",
+   "title_de": "Fotos | Belfiore & Circelli",
+   "heading_de": "Fotos",
+   "description": "Every photograph, document and newspaper cutting of the Belfiore and Circelli families on this site, by decade, with a search.",
+   "description_de": "Alle Fotos, Dokumente und Zeitungsausschnitte der Familien Belfiore und Circelli auf dieser Website, nach Jahrzehnten geordnet, mit Suche.",
+   "same": [
+        ["images/belfiore-golf-brothers-upright.jpg", "images/belfiore-golf-brothers.jpeg"],
+        ["images/Michael-Belfiore-WW2-Draft-Card.jpeg", "images/ww2-michael-belfiore-1942-ancestry.jpg"],
+        ["images/duca-di-genova-1909-page1.jpg", "images/duca-di-genova-1909-line-page1.jpg"],
+        ["images/duca-di-genova-1909-page2.jpg", "images/duca-di-genova-1909-line-page2.jpg"]
+      ]
+  },
   "ask": {
    "file": "ask.html",
    "title": "Ask Stuart | Belfiore & Circelli",
@@ -87,6 +101,11 @@
    "href": "map.html",
    "label": "Family Map",
    "label_de": "Familienkarte"
+  },
+  {
+   "href": "photos.html",
+   "label": "Photos",
+   "label_de": "Fotos"
   },
   {
    "href": "immigration.html",
